@@ -1,0 +1,124 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
+// jfield IndexedBasicArrayListCache commonStrings size index
+let IndexedBasicArrayListCache__sinit: i64 = 0;
+fn IndexedBasicArrayListCache__clinit() i64 = {
+	if ((IndexedBasicArrayListCache__sinit != 0)) {
+		return 0;
+	};
+	IndexedBasicArrayListCache__sinit = 1;
+	BaseBasicArrayListCache__clinit();
+	return 0;
+};
+fn IndexedBasicArrayListCache__initFields(this: i64) i64 = {
+	IndexedBasicArrayListCache__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IndexedBasicArrayListCache__uset_size(this, 0);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IndexedBasicArrayListCache__uset_index(this, 0);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IndexedBasicArrayListCache__s_createCache_1__pI(p_size: i64) i64 = {
+	IndexedBasicArrayListCache__clinit();
+	let l_size: i64 = p_size;
+	let l_indexedBasicArrayListCache: i64 = IndexedBasicArrayListCache__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_init_1__hI(l_indexedBasicArrayListCache, l_size);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_indexedBasicArrayListCache;
+};
+fn IndexedBasicArrayListCache__init_0(this: i64) i64 = {
+	BaseBasicArrayListCache__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IndexedBasicArrayListCache__initFields(this);
+	return 0;
+};
+fn IndexedBasicArrayListCache__new_0() i64 = {
+	IndexedBasicArrayListCache__clinit();
+	let this: i64 = jnew(jcid_IndexedBasicArrayListCache, jsize_IndexedBasicArrayListCache);
+	IndexedBasicArrayListCache__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn IndexedBasicArrayListCache__m_init_1__pI(this: i64, p_size: i64) i64 = {
+	let l_size: i64 = p_size;
+	if (jt(jb((IndexedBasicArrayListCache__uget_size(this) < l_size)))) {
+		jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this), l_size);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		{
+			let l_index: i64 = ji((l_size - 1));
+			let jfirst_N67157: bool = true;
+			for (true) {
+				if ((!jfirst_N67157)) {
+					l_index = ji((l_index - 1));
+				};
+				jfirst_N67157 = false;
+				if ((!jt(jb((l_index >= IndexedBasicArrayListCache__uget_size(this)))))) {
+					break;
+				};
+				jm_addDefault_0(this);
+				if ((jexc != 0)) {
+					break;
+				};
+			};
+		};
+		if ((jexc != 0)) {
+			return 0;
+		};
+		IndexedBasicArrayListCache__uset_size(this, l_size);
+	};
+	return 0;
+};
+fn IndexedBasicArrayListCache__m_getAt_1__pI(this: i64, p_index: i64) i64 = {
+	let l_index: i64 = p_index;
+	return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(this)), l_index);
+};
+fn IndexedBasicArrayListCache__m_addDefault_0(this: i64) i64 = {
+	return 0;
+};
+fn IndexedBasicArrayListCache__m_addObject_1__pO(this: i64, p_anyType: i64) i64 = {
+	let l_anyType: i64 = p_anyType;
+	jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IndexedBasicArrayListCache__m_add_1__pO(this: i64, p_cacheableInterface: i64) i64 = {
+	let l_cacheableInterface: i64 = p_cacheableInterface;
+	jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IndexedBasicArrayListCache__m_addArray_1__pA(this: i64, p_cacheableInterfaces: i64) i64 = {
+	let l_cacheableInterfaces: i64 = p_cacheableInterfaces;
+	jthrow(Exception__new_1(jr_str("No Imple")));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IndexedBasicArrayListCache__m_clear_0(this: i64) i64 = {
+	IndexedBasicArrayListCache__uset_index(this, 0);
+	return 0;
+};
+

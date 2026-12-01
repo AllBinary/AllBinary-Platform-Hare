@@ -1,0 +1,54 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass GameLimitedCommandTextItemArrayFactory extends Object
+// jfield GameLimitedCommandTextItemArrayFactory commandTextItemArrayFactory
+let GameLimitedCommandTextItemArrayFactory__sinit: i64 = 0;
+let GameLimitedCommandTextItemArrayFactory__sv_instance: i64 = 0;
+fn GameLimitedCommandTextItemArrayFactory__sget_instance() i64 = {
+	GameLimitedCommandTextItemArrayFactory__clinit();
+	return GameLimitedCommandTextItemArrayFactory__sv_instance;
+};
+fn GameLimitedCommandTextItemArrayFactory__sset_instance(v: i64) i64 = {
+	GameLimitedCommandTextItemArrayFactory__clinit();
+	GameLimitedCommandTextItemArrayFactory__sv_instance = v;
+	return v;
+};
+fn GameLimitedCommandTextItemArrayFactory__clinit() i64 = {
+	if ((GameLimitedCommandTextItemArrayFactory__sinit != 0)) {
+		return 0;
+	};
+	GameLimitedCommandTextItemArrayFactory__sinit = 1;
+	Object__clinit();
+	GameLimitedCommandTextItemArrayFactory__sv_instance = GameLimitedCommandTextItemArrayFactory__new_0();
+	return 0;
+};
+fn GameLimitedCommandTextItemArrayFactory__initFields(this: i64) i64 = {
+	GameLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(this, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn GameLimitedCommandTextItemArrayFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return GameLimitedCommandTextItemArrayFactory__initFields(this);
+};
+fn GameLimitedCommandTextItemArrayFactory__new_0() i64 = {
+	GameLimitedCommandTextItemArrayFactory__clinit();
+	let this: i64 = jnew(jcid_GameLimitedCommandTextItemArrayFactory, jsize_GameLimitedCommandTextItemArrayFactory);
+	GameLimitedCommandTextItemArrayFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn GameLimitedCommandTextItemArrayFactory__s_getInstance_0() i64 = {
+	GameLimitedCommandTextItemArrayFactory__clinit();
+	return GameLimitedCommandTextItemArrayFactory__sget_instance();
+};
+fn GameLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0(this: i64) i64 = {
+	return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this);
+};
+

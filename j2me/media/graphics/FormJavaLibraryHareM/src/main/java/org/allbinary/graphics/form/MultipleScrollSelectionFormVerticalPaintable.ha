@@ -1,0 +1,43 @@
+// jpackage org.allbinary.graphics.form
+// jclass MultipleScrollSelectionFormVerticalPaintable extends ItemIndexPaintable
+// jfield MultipleScrollSelectionFormVerticalPaintable multipleScrollSelectionForm
+let MultipleScrollSelectionFormVerticalPaintable__sinit: i64 = 0;
+fn MultipleScrollSelectionFormVerticalPaintable__clinit() i64 = {
+	if ((MultipleScrollSelectionFormVerticalPaintable__sinit != 0)) {
+		return 0;
+	};
+	MultipleScrollSelectionFormVerticalPaintable__sinit = 1;
+	ItemIndexPaintable__clinit();
+	return 0;
+};
+fn MultipleScrollSelectionFormVerticalPaintable__initFields(this: i64) i64 = {
+	return 0;
+};
+fn MultipleScrollSelectionFormVerticalPaintable__init_1(this: i64, p_multipleScrollSelectionForm: i64) i64 = {
+	let l_multipleScrollSelectionForm: i64 = p_multipleScrollSelectionForm;
+	ItemIndexPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	MultipleScrollSelectionFormVerticalPaintable__initFields(this);
+	MultipleScrollSelectionFormVerticalPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm);
+	return 0;
+};
+fn MultipleScrollSelectionFormVerticalPaintable__new_1(p_multipleScrollSelectionForm: i64) i64 = {
+	MultipleScrollSelectionFormVerticalPaintable__clinit();
+	let this: i64 = jnew(jcid_MultipleScrollSelectionFormVerticalPaintable, jsize_MultipleScrollSelectionFormVerticalPaintable);
+	MultipleScrollSelectionFormVerticalPaintable__init_1(this, p_multipleScrollSelectionForm);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_dx: i64 = p_dx;
+	let l_dy: i64 = p_dy;
+	return jm_paintVertical_5__hOIOII(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+};
+

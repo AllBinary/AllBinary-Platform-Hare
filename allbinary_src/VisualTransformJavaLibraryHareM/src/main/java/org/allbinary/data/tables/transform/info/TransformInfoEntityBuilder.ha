@@ -1,0 +1,35 @@
+// jpackage org.allbinary.data.tables.transform.info
+// jclass TransformInfoEntityBuilder extends Object
+let TransformInfoEntityBuilder__sinit: i64 = 0;
+fn TransformInfoEntityBuilder__clinit() i64 = {
+	if ((TransformInfoEntityBuilder__sinit != 0)) {
+		return 0;
+	};
+	TransformInfoEntityBuilder__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TransformInfoEntityBuilder__initFields(this: i64) i64 = {
+	return 0;
+};
+fn TransformInfoEntityBuilder__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return TransformInfoEntityBuilder__initFields(this);
+};
+fn TransformInfoEntityBuilder__new_0() i64 = {
+	TransformInfoEntityBuilder__clinit();
+	let this: i64 = jnew(jcid_TransformInfoEntityBuilder, jsize_TransformInfoEntityBuilder);
+	TransformInfoEntityBuilder__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TransformInfoEntityBuilder__s_getInstance_0() i64 = {
+	TransformInfoEntityBuilder__clinit();
+	return TransformInfoEntityFactory__s_getInstance_3__hUUU(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfoHttpStoreFactory__s_getInstance_0());
+};
+

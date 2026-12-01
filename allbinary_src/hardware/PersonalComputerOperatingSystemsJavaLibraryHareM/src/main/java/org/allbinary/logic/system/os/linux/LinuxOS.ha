@@ -1,0 +1,36 @@
+// jpackage org.allbinary.logic.system.os.linux
+// jclass LinuxOS extends GenericOperatingSystem
+let LinuxOS__sinit: i64 = 0;
+fn LinuxOS__clinit() i64 = {
+	if ((LinuxOS__sinit != 0)) {
+		return 0;
+	};
+	LinuxOS__sinit = 1;
+	GenericOperatingSystem__clinit();
+	return 0;
+};
+fn LinuxOS__initFields(this: i64) i64 = {
+	return 0;
+};
+fn LinuxOS__init_0(this: i64) i64 = {
+	GenericOperatingSystem__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	LinuxOS__initFields(this);
+	LinuxOS__uset_scalable(this, 1);
+	return 0;
+};
+fn LinuxOS__new_0() i64 = {
+	LinuxOS__clinit();
+	let this: i64 = jnew(jcid_LinuxOS, jsize_LinuxOS);
+	LinuxOS__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn LinuxOS__m_isAutoHide_0(this: i64) i64 = {
+	return 1;
+};
+

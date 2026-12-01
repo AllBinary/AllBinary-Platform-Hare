@@ -1,0 +1,31 @@
+// jpackage org.allbinary.util
+// jclass ABPriorityQueue extends PriorityQueue
+let ABPriorityQueue__sinit: i64 = 0;
+fn ABPriorityQueue__clinit() i64 = {
+	if ((ABPriorityQueue__sinit != 0)) {
+		return 0;
+	};
+	ABPriorityQueue__sinit = 1;
+	PriorityQueue__clinit();
+	return 0;
+};
+fn ABPriorityQueue__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ABPriorityQueue__init_0(this: i64) i64 = {
+	PriorityQueue__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ABPriorityQueue__initFields(this);
+};
+fn ABPriorityQueue__new_0() i64 = {
+	ABPriorityQueue__clinit();
+	let this: i64 = jnew(jcid_ABPriorityQueue, jsize_ABPriorityQueue);
+	ABPriorityQueue__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

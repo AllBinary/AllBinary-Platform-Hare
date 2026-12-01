@@ -1,0 +1,45 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>LicensingJavaLibraryPOMHare</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+  <name>LicensingJavaLibraryPOMHare</name>
+  <url>http://maven.apache.org</url>
+
+
+
+    <modules>
+
+        <!--<module>../../platform/android/AndroidResourcesTempJavaLibraryHareM</module>-->
+        <!--<module>../../../../allbinary_src/licensing/ClientInformationMobileLicensingRegistrationJavaLibraryHareM</module>-->
+
+        <!--
+        <module>../../../../../workinghare/allbinary_src/licensing/LicenseRegistrationJavaLibraryHareM</module>
+
+        <module>../LicensedGameDemoJavaLibraryHareM</module>
+        
+        <module>../../../../../workinghare/j2me/games/licensing/GameLicensingOnlyDemoJavaLibraryHareM</module>
+        <module>../../../../../workinghare/j2me/games/licensing/GameLicensingOnlyNormalJavaLibraryHareM</module>
+        -->
+        
+        <!--
+        <module>../StoreGameDemoJavaLibraryHareM</module>
+        -->
+        
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

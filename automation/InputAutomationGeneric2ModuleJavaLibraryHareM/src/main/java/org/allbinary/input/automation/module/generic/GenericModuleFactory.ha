@@ -1,0 +1,54 @@
+// jpackage org.allbinary.input.automation.module.generic
+// jclass GenericModuleFactory extends AbstractInputAutomationFactory
+let GenericModuleFactory__sinit: i64 = 0;
+let GenericModuleFactory__sv_NAME: i64 = 0;
+fn GenericModuleFactory__sget_NAME() i64 = {
+	GenericModuleFactory__clinit();
+	return GenericModuleFactory__sv_NAME;
+};
+fn GenericModuleFactory__sset_NAME(v: i64) i64 = {
+	GenericModuleFactory__clinit();
+	GenericModuleFactory__sv_NAME = v;
+	return v;
+};
+fn GenericModuleFactory__clinit() i64 = {
+	if ((GenericModuleFactory__sinit != 0)) {
+		return 0;
+	};
+	GenericModuleFactory__sinit = 1;
+	AbstractInputAutomationFactory__clinit();
+	GenericModuleFactory__sv_NAME = jr_concat(jr_str("Generic"), InputAutomationModuleData__sget_MODULE_NAME_END());
+	return 0;
+};
+fn GenericModuleFactory__initFields(this: i64) i64 = {
+	return 0;
+};
+fn GenericModuleFactory__init_0(this: i64) i64 = {
+	AbstractInputAutomationFactory__init_2(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	GenericModuleFactory__initFields(this);
+	return 0;
+};
+fn GenericModuleFactory__new_0() i64 = {
+	GenericModuleFactory__clinit();
+	let this: i64 = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
+	GenericModuleFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn GenericModuleFactory__m_getInstance_0(this: i64) i64 = {
+	let l_genericProfile: i64 = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_inputAutomationActionInterface: i64 = GenericInputAutomationAction__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());
+};
+

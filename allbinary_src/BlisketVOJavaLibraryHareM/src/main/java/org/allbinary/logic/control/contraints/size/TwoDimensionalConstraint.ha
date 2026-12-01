@@ -1,0 +1,50 @@
+// jpackage org.allbinary.logic.control.contraints.size
+// jclass TwoDimensionalConstraint extends Object implements TwoDimensionalConstraintInterface
+// jfield TwoDimensionalConstraint widthSizeConstraintInterface heightSizeConstraintInterface
+let TwoDimensionalConstraint__sinit: i64 = 0;
+fn TwoDimensionalConstraint__clinit() i64 = {
+	if ((TwoDimensionalConstraint__sinit != 0)) {
+		return 0;
+	};
+	TwoDimensionalConstraint__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TwoDimensionalConstraint__initFields(this: i64) i64 = {
+	return 0;
+};
+fn TwoDimensionalConstraint__init_1(this: i64, p_node: i64) i64 = {
+	let l_node: i64 = p_node;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TwoDimensionalConstraint__initFields(this);
+	return 0;
+};
+fn TwoDimensionalConstraint__new_1(p_node: i64) i64 = {
+	TwoDimensionalConstraint__clinit();
+	let this: i64 = jnew(jcid_TwoDimensionalConstraint, jsize_TwoDimensionalConstraint);
+	TwoDimensionalConstraint__init_1(this, p_node);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TwoDimensionalConstraint__m_getHeight_0(this: i64) i64 = {
+	return TwoDimensionalConstraint__uget_heightSizeConstraintInterface(this);
+};
+fn TwoDimensionalConstraint__m_getWidth_0(this: i64) i64 = {
+	return TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this);
+};
+fn TwoDimensionalConstraint__m_setHeight_1__pO(this: i64, p_heightSizeConstraintInterface: i64) i64 = {
+	let l_heightSizeConstraintInterface: i64 = p_heightSizeConstraintInterface;
+	TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface);
+	return 0;
+};
+fn TwoDimensionalConstraint__m_setWidth_1__pO(this: i64, p_widthSizeConstraintInterface: i64) i64 = {
+	let l_widthSizeConstraintInterface: i64 = p_widthSizeConstraintInterface;
+	TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this, l_widthSizeConstraintInterface);
+	return 0;
+};
+

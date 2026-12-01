@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass NullOpenGLTextureProcessor extends Object
+let NullOpenGLTextureProcessor__sinit: i64 = 0;
+let NullOpenGLTextureProcessor__sv_instance: i64 = 0;
+fn NullOpenGLTextureProcessor__sget_instance() i64 = {
+	NullOpenGLTextureProcessor__clinit();
+	return NullOpenGLTextureProcessor__sv_instance;
+};
+fn NullOpenGLTextureProcessor__sset_instance(v: i64) i64 = {
+	NullOpenGLTextureProcessor__clinit();
+	NullOpenGLTextureProcessor__sv_instance = v;
+	return v;
+};
+fn NullOpenGLTextureProcessor__clinit() i64 = {
+	if ((NullOpenGLTextureProcessor__sinit != 0)) {
+		return 0;
+	};
+	NullOpenGLTextureProcessor__sinit = 1;
+	Object__clinit();
+	NullOpenGLTextureProcessor__sv_instance = OpenGLObject3dProcessor__new_0();
+	return 0;
+};
+fn NullOpenGLTextureProcessor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NullOpenGLTextureProcessor__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return NullOpenGLTextureProcessor__initFields(this);
+};
+fn NullOpenGLTextureProcessor__new_0() i64 = {
+	NullOpenGLTextureProcessor__clinit();
+	let this: i64 = jnew(jcid_NullOpenGLTextureProcessor, jsize_NullOpenGLTextureProcessor);
+	NullOpenGLTextureProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn NullOpenGLTextureProcessor__s_getInstance_0() i64 = {
+	NullOpenGLTextureProcessor__clinit();
+	return NullOpenGLTextureProcessor__sget_instance();
+};
+

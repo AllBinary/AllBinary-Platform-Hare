@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass OrderItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+let OrderItemsRequestHelperFactory__sinit: i64 = 0;
+let OrderItemsRequestHelperFactory__sv_CLASSNAME: i64 = 0;
+fn OrderItemsRequestHelperFactory__sget_CLASSNAME() i64 = {
+	OrderItemsRequestHelperFactory__clinit();
+	return OrderItemsRequestHelperFactory__sv_CLASSNAME;
+};
+fn OrderItemsRequestHelperFactory__sset_CLASSNAME(v: i64) i64 = {
+	OrderItemsRequestHelperFactory__clinit();
+	OrderItemsRequestHelperFactory__sv_CLASSNAME = v;
+	return v;
+};
+let OrderItemsRequestHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn OrderItemsRequestHelperFactory__sget_FACTORYNAME() i64 = {
+	OrderItemsRequestHelperFactory__clinit();
+	return OrderItemsRequestHelperFactory__sv_FACTORYNAME;
+};
+fn OrderItemsRequestHelperFactory__sset_FACTORYNAME(v: i64) i64 = {
+	OrderItemsRequestHelperFactory__clinit();
+	OrderItemsRequestHelperFactory__sv_FACTORYNAME = v;
+	return v;
+};
+fn OrderItemsRequestHelperFactory__clinit() i64 = {
+	if ((OrderItemsRequestHelperFactory__sinit != 0)) {
+		return 0;
+	};
+	OrderItemsRequestHelperFactory__sinit = 1;
+	Object__clinit();
+	OrderItemsRequestHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.OrderItemsRequestHelper");
+	OrderItemsRequestHelperFactory__sv_FACTORYNAME = jr_str("OrderItemsRequestHelperFactory");
+	return 0;
+};
+fn OrderItemsRequestHelperFactory__initFields(this: i64) i64 = {
+	return 0;
+};
+fn OrderItemsRequestHelperFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	OrderItemsRequestHelperFactory__initFields(this);
+	return 0;
+};
+fn OrderItemsRequestHelperFactory__new_0() i64 = {
+	OrderItemsRequestHelperFactory__clinit();
+	let this: i64 = jnew(jcid_OrderItemsRequestHelperFactory, jsize_OrderItemsRequestHelperFactory);
+	OrderItemsRequestHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn OrderItemsRequestHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) i64 = {
+	let l_hashMap: i64 = p_hashMap;
+	let l_pageContext: i64 = p_pageContext;
+	return HelperFactory__s_getInstance_4__hSSOO(OrderItemsRequestHelperFactory__uget_FACTORYNAME(this), OrderItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+};
+

@@ -1,0 +1,35 @@
+// jpackage org.allbinary.business.advertisement.affiliate.sales
+// jclass AffiliateSales extends Object
+let AffiliateSales__sinit: i64 = 0;
+fn AffiliateSales__clinit() i64 = {
+	if ((AffiliateSales__sinit != 0)) {
+		return 0;
+	};
+	AffiliateSales__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn AffiliateSales__initFields(this: i64) i64 = {
+	return 0;
+};
+fn AffiliateSales__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	AffiliateSales__initFields(this);
+	return 0;
+};
+fn AffiliateSales__new_0() i64 = {
+	AffiliateSales__clinit();
+	let this: i64 = jnew(jcid_AffiliateSales, jsize_AffiliateSales);
+	AffiliateSales__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn AffiliateSales__m_isValid_0(this: i64) i64 = {
+	return 1;
+};
+

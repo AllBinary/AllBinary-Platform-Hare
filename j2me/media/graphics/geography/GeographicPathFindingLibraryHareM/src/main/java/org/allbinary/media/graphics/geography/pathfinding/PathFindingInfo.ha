@@ -1,0 +1,87 @@
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass PathFindingInfo extends Object implements PathFindingInfoInterface
+// jfield PathFindingInfo pathFinder startPathFindingNodeList endPathFindingNodeList pathFindingNodeCostInfoFactoryInterface
+let PathFindingInfo__sinit: i64 = 0;
+let PathFindingInfo__sv_NULL_PATH_FINDING_INFO: i64 = 0;
+fn PathFindingInfo__sget_NULL_PATH_FINDING_INFO() i64 = {
+	PathFindingInfo__clinit();
+	return PathFindingInfo__sv_NULL_PATH_FINDING_INFO;
+};
+fn PathFindingInfo__sset_NULL_PATH_FINDING_INFO(v: i64) i64 = {
+	PathFindingInfo__clinit();
+	PathFindingInfo__sv_NULL_PATH_FINDING_INFO = v;
+	return v;
+};
+fn PathFindingInfo__clinit() i64 = {
+	if ((PathFindingInfo__sinit != 0)) {
+		return 0;
+	};
+	PathFindingInfo__sinit = 1;
+	Object__clinit();
+	PathFindingInfo__sv_NULL_PATH_FINDING_INFO = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE(), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+	return 0;
+};
+fn PathFindingInfo__initFields(this: i64) i64 = {
+	PathFindingInfo__uset_pathFinder(this, GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn PathFindingInfo__init_3(this: i64, p_pathFindingNodeCostInfoFactoryInterface: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64) i64 = {
+	let l_pathFindingNodeCostInfoFactoryInterface: i64 = p_pathFindingNodeCostInfoFactoryInterface;
+	let l_startPathFindingNodeList: i64 = p_startPathFindingNodeList;
+	let l_endPathFindingNodeList: i64 = p_endPathFindingNodeList;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	PathFindingInfo__initFields(this);
+	PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface(this, l_pathFindingNodeCostInfoFactoryInterface);
+	PathFindingInfo__uset_startPathFindingNodeList(this, l_startPathFindingNodeList);
+	PathFindingInfo__uset_endPathFindingNodeList(this, l_endPathFindingNodeList);
+	return 0;
+};
+fn PathFindingInfo__new_3(p_pathFindingNodeCostInfoFactoryInterface: i64, p_startPathFindingNodeList: i64, p_endPathFindingNodeList: i64) i64 = {
+	PathFindingInfo__clinit();
+	let this: i64 = jnew(jcid_PathFindingInfo, jsize_PathFindingInfo);
+	PathFindingInfo__init_3(this, p_pathFindingNodeCostInfoFactoryInterface, p_startPathFindingNodeList, p_endPathFindingNodeList);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn PathFindingInfo__m_getStartPathFindingNodeList_0(this: i64) i64 = {
+	return PathFindingInfo__uget_startPathFindingNodeList(this);
+};
+fn PathFindingInfo__m_getEndPathFindingNodeList_0(this: i64) i64 = {
+	return PathFindingInfo__uget_endPathFindingNodeList(this);
+};
+fn PathFindingInfo__m_getPathFinder_0(this: i64) i64 = {
+	return PathFindingInfo__uget_pathFinder(this);
+};
+fn PathFindingInfo__m_addStartPathFindingNode_1__pO(this: i64, p_startPathFindingNode: i64) i64 = {
+	let l_startPathFindingNode: i64 = p_startPathFindingNode;
+	jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn PathFindingInfo__m_addEndPathFindingNode_1__pO(this: i64, p_endPathFindingNode: i64) i64 = {
+	let l_endPathFindingNode: i64 = p_endPathFindingNode;
+	jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn PathFindingInfo__m_setPathFinder_1__pO(this: i64, p_pathFinder: i64) i64 = {
+	let l_pathFinder: i64 = p_pathFinder;
+	PathFindingInfo__uset_pathFinder(this, l_pathFinder);
+	return 0;
+};
+fn PathFindingInfo__m_getPathFindingNodeCostInfoFactoryInterface_0(this: i64) i64 = {
+	return PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this);
+};
+

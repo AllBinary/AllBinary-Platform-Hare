@@ -1,0 +1,36 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonVisitor extends Object
+let TouchButtonVisitor__sinit: i64 = 0;
+fn TouchButtonVisitor__clinit() i64 = {
+	if ((TouchButtonVisitor__sinit != 0)) {
+		return 0;
+	};
+	TouchButtonVisitor__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TouchButtonVisitor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn TouchButtonVisitor__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return TouchButtonVisitor__initFields(this);
+};
+fn TouchButtonVisitor__new_0() i64 = {
+	TouchButtonVisitor__clinit();
+	let this: i64 = jnew(jcid_TouchButtonVisitor, jsize_TouchButtonVisitor);
+	TouchButtonVisitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TouchButtonVisitor__m_process_2__pOS(this: i64, p_touchButtonInput: i64, p_string: i64) i64 = {
+	let l_touchButtonInput: i64 = p_touchButtonInput;
+	let l_string: i64 = p_string;
+	return 0;
+};
+

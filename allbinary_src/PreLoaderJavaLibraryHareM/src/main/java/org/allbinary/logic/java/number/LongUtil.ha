@@ -1,0 +1,75 @@
+// jpackage org.allbinary.logic.java.number
+// jclass LongUtil extends Object
+let LongUtil__sinit: i64 = 0;
+fn LongUtil__clinit() i64 = {
+	if ((LongUtil__sinit != 0)) {
+		return 0;
+	};
+	LongUtil__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn LongUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn LongUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	LongUtil__initFields(this);
+	return 0;
+};
+fn LongUtil__new_0() i64 = {
+	LongUtil__clinit();
+	let this: i64 = jnew(jcid_LongUtil, jsize_LongUtil);
+	LongUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn LongUtil__s_fillIn_1__pS(p_end: i64) i64 = {
+	LongUtil__clinit();
+	let l_end: i64 = p_end;
+	let l_frameStringBuffer: i64 = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jb((jm_length_0(l_frameStringBuffer) < LongData__sget_MAX_LONG_LENGTH())))) {
+		let l_commonPhoneStrings: i64 = CommonPhoneStrings__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		let l_size: i64 = ji((LongData__sget_MAX_LONG_LENGTH() - jm_length_0(l_frameStringBuffer)));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		{
+			let l_index: i64 = 0;
+			let jfirst_N66401: bool = true;
+			for (true) {
+				if ((!jfirst_N66401)) {
+					l_index = ji((l_index + 1));
+				};
+				jfirst_N66401 = false;
+				if ((!jt(jb((l_index < l_size))))) {
+					break;
+				};
+				jm_append_1__hS(l_frameStringBuffer, jgetf_ZERO(l_commonPhoneStrings));
+				if ((jexc != 0)) {
+					break;
+				};
+			};
+		};
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	jm_append_1__hS(l_frameStringBuffer, l_end);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return jm_toString_0(l_frameStringBuffer);
+};
+

@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.score
+// jclass HighScoreCommands extends Object
+// jfield HighScoreCommands DISPLAY PERSONAL WORLD
+let HighScoreCommands__sinit: i64 = 0;
+let HighScoreCommands__sv_instance: i64 = 0;
+fn HighScoreCommands__sget_instance() i64 = {
+	HighScoreCommands__clinit();
+	return HighScoreCommands__sv_instance;
+};
+fn HighScoreCommands__sset_instance(v: i64) i64 = {
+	HighScoreCommands__clinit();
+	HighScoreCommands__sv_instance = v;
+	return v;
+};
+fn HighScoreCommands__clinit() i64 = {
+	if ((HighScoreCommands__sinit != 0)) {
+		return 0;
+	};
+	HighScoreCommands__sinit = 1;
+	Object__clinit();
+	HighScoreCommands__sv_instance = HighScoreCommands__new_0();
+	return 0;
+};
+fn HighScoreCommands__initFields(this: i64) i64 = {
+	HighScoreCommands__uset_DISPLAY(this, Command__new_4(jr_str("Scores"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	HighScoreCommands__uset_PERSONAL(this, Command__new_4(jr_str("Personal"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	HighScoreCommands__uset_WORLD(this, Command__new_4(jr_str("World"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn HighScoreCommands__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return HighScoreCommands__initFields(this);
+};
+fn HighScoreCommands__new_0() i64 = {
+	HighScoreCommands__clinit();
+	let this: i64 = jnew(jcid_HighScoreCommands, jsize_HighScoreCommands);
+	HighScoreCommands__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn HighScoreCommands__s_getInstance_0() i64 = {
+	HighScoreCommands__clinit();
+	return HighScoreCommands__sget_instance();
+};
+

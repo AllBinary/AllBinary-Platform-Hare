@@ -1,0 +1,218 @@
+// jpackage org.allbinary.game.input.mapping
+// jclass InputMapping extends Object
+// jfield InputMapping logUtil commonStrings hashtable mappedList
+let InputMapping__sinit: i64 = 0;
+fn InputMapping__clinit() i64 = {
+	if ((InputMapping__sinit != 0)) {
+		return 0;
+	};
+	InputMapping__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn InputMapping__initFields(this: i64) i64 = {
+	InputMapping__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	InputMapping__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	InputMapping__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	InputMapping__uset_mappedList(this, BasicArrayListD__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn InputMapping__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	InputMapping__initFields(this);
+	return 0;
+};
+fn InputMapping__new_0() i64 = {
+	InputMapping__clinit();
+	let this: i64 = jnew(jcid_InputMapping, jsize_InputMapping);
+	InputMapping__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn InputMapping__m_getTotalMapped_0(this: i64) i64 = {
+	return jm_size_0(InputMapping__uget_hashtable(this));
+};
+fn InputMapping__m_isDefaultNew_0(this: i64) i64 = {
+	return 0;
+};
+fn InputMapping__m_getDefault_0(this: i64) i64 = {
+	return InputToGameKeyMapping__s_getNullInstance_0();
+};
+fn InputMapping__m_removeAll_0(this: i64) i64 = {
+	jm_clear_0(InputMapping__uget_hashtable(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_clear_0(InputMapping__uget_mappedList(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
+	let l_input: i64 = p_input;
+	let l_mappedToInput: i64 = p_mappedToInput;
+	let l_stringBuffer: i64 = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_stringUtil: i64 = StringUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jm_contains_1__hO(l_list, l_mappedToInput))) {
+		jm_remove_1__hO(l_list, l_mappedToInput);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str("Removed: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str("Not Deleted: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str(" == "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+fn InputMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 = {
+	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
+	let l_input: i64 = p_input;
+	let l_mappedToInput: i64 = p_mappedToInput;
+	let l_list: i64 = jm_getMappedInput_1__hO(this, l_input);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput)))) {
+		jm_add_1__hO(l_list, l_mappedToInput);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+fn InputMapping__m_isMapped_1__pO(this: i64, p_input: i64) i64 = {
+	let l_input: i64 = p_input;
+	return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input);
+};
+fn InputMapping__m_getMappedInput_1__pO(this: i64, p_id: i64) i64 = {
+	let l_id: i64 = p_id;
+	let l_mappingInputCanBeNullList: i64 = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jb((l_mappingInputCanBeNullList == 0)))) {
+		let l_list: i64 = BasicArrayListD__new_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return l_list;
+	};
+	return l_mappingInputCanBeNullList;
+};
+fn InputMapping__m_getHashtable_0(this: i64) i64 = {
+	return InputMapping__uget_hashtable(this);
+};
+

@@ -1,0 +1,42 @@
+// jpackage org.allbinary.animation.transition.shake
+// jclass NoShakeAnimationListener extends ShakeAnimationListener
+let NoShakeAnimationListener__sinit: i64 = 0;
+let NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER: i64 = 0;
+fn NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER() i64 = {
+	NoShakeAnimationListener__clinit();
+	return NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER;
+};
+fn NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER(v: i64) i64 = {
+	NoShakeAnimationListener__clinit();
+	NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = v;
+	return v;
+};
+fn NoShakeAnimationListener__clinit() i64 = {
+	if ((NoShakeAnimationListener__sinit != 0)) {
+		return 0;
+	};
+	NoShakeAnimationListener__sinit = 1;
+	ShakeAnimationListener__clinit();
+	NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = NoShakeAnimationListener__new_0();
+	return 0;
+};
+fn NoShakeAnimationListener__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NoShakeAnimationListener__init_0(this: i64) i64 = {
+	ShakeAnimationListener__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return NoShakeAnimationListener__initFields(this);
+};
+fn NoShakeAnimationListener__new_0() i64 = {
+	NoShakeAnimationListener__clinit();
+	let this: i64 = jnew(jcid_NoShakeAnimationListener, jsize_NoShakeAnimationListener);
+	NoShakeAnimationListener__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

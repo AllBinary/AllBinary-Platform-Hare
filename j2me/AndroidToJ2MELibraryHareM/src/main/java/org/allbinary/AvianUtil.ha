@@ -1,0 +1,35 @@
+// jpackage org.allbinary
+// jclass AvianUtil extends Object
+let AvianUtil__sinit: i64 = 0;
+fn AvianUtil__clinit() i64 = {
+	if ((AvianUtil__sinit != 0)) {
+		return 0;
+	};
+	AvianUtil__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn AvianUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn AvianUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return AvianUtil__initFields(this);
+};
+fn AvianUtil__new_0() i64 = {
+	AvianUtil__clinit();
+	let this: i64 = jnew(jcid_AvianUtil, jsize_AvianUtil);
+	AvianUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn AvianUtil__s_isAvian_0() i64 = {
+	AvianUtil__clinit();
+	return 0;
+};
+

@@ -1,0 +1,33 @@
+// jpackage org.allbinary.logic.io
+// jclass AbDataOutputStream extends DataOutputStream
+let AbDataOutputStream__sinit: i64 = 0;
+fn AbDataOutputStream__clinit() i64 = {
+	if ((AbDataOutputStream__sinit != 0)) {
+		return 0;
+	};
+	AbDataOutputStream__sinit = 1;
+	DataOutputStream__clinit();
+	return 0;
+};
+fn AbDataOutputStream__initFields(this: i64) i64 = {
+	return 0;
+};
+fn AbDataOutputStream__init_1(this: i64, p_out: i64) i64 = {
+	let l_out: i64 = p_out;
+	DataOutputStream__init_1(this, l_out);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	AbDataOutputStream__initFields(this);
+	return 0;
+};
+fn AbDataOutputStream__new_1(p_out: i64) i64 = {
+	AbDataOutputStream__clinit();
+	let this: i64 = jnew(jcid_AbDataOutputStream, jsize_AbDataOutputStream);
+	AbDataOutputStream__init_1(this, p_out);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

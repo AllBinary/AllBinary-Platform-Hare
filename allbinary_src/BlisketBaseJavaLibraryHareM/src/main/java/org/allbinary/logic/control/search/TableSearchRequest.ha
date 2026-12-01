@@ -1,0 +1,90 @@
+// jpackage org.allbinary.logic.control.search
+// jclass TableSearchRequest extends Object
+// jfield TableSearchRequest xslFile pageName contentType keywords searchParams
+let TableSearchRequest__sinit: i64 = 0;
+fn TableSearchRequest__clinit() i64 = {
+	if ((TableSearchRequest__sinit != 0)) {
+		return 0;
+	};
+	TableSearchRequest__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TableSearchRequest__initFields(this: i64) i64 = {
+	return 0;
+};
+fn TableSearchRequest__init_4(this: i64, p_keywords: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64) i64 = {
+	let l_keywords: i64 = p_keywords;
+	let l_searchParams: i64 = p_searchParams;
+	let l_xslFile: i64 = p_xslFile;
+	let l_contentType: i64 = p_contentType;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TableSearchRequest__initFields(this);
+	TableSearchRequest__uset_keywords(this, l_keywords);
+	TableSearchRequest__uset_searchParams(this, l_searchParams);
+	TableSearchRequest__uset_xslFile(this, l_xslFile);
+	TableSearchRequest__uset_pageName(this, TableSearchRequest__uget_pageName(this));
+	TableSearchRequest__uset_contentType(this, l_contentType);
+	return 0;
+};
+fn TableSearchRequest__new_4(p_keywords: i64, p_searchParams: i64, p_xslFile: i64, p_contentType: i64) i64 = {
+	TableSearchRequest__clinit();
+	let this: i64 = jnew(jcid_TableSearchRequest, jsize_TableSearchRequest);
+	TableSearchRequest__init_4(this, p_keywords, p_searchParams, p_xslFile, p_contentType);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TableSearchRequest__m_setKeywords_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TableSearchRequest__uset_keywords(this, l_value);
+	return 0;
+};
+fn TableSearchRequest__m_setParams_1__pO(this: i64, p_searchParams: i64) i64 = {
+	let l_searchParams: i64 = p_searchParams;
+	TableSearchRequest__uset_searchParams(this, l_searchParams);
+	return 0;
+};
+fn TableSearchRequest__m_setXslFile_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TableSearchRequest__uset_xslFile(this, l_value);
+	return 0;
+};
+fn TableSearchRequest__m_setFileBaseName_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TableSearchRequest__uset_pageName(this, l_value);
+	return 0;
+};
+fn TableSearchRequest__m_setContentType_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TableSearchRequest__uset_contentType(this, l_value);
+	return 0;
+};
+fn TableSearchRequest__m_getKeywords_0(this: i64) i64 = {
+	return TableSearchRequest__uget_keywords(this);
+};
+fn TableSearchRequest__m_getParams_0(this: i64) i64 = {
+	return TableSearchRequest__uget_searchParams(this);
+};
+fn TableSearchRequest__m_getXslFile_0(this: i64) i64 = {
+	let l_path: i64 = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), TableSearchRequest__uget_xslFile(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_path;
+};
+fn TableSearchRequest__m_getFileBaseName_0(this: i64) i64 = {
+	return TableSearchRequest__uget_pageName(this);
+};
+fn TableSearchRequest__m_getContentType_0(this: i64) i64 = {
+	return TableSearchRequest__uget_contentType(this);
+};
+fn TableSearchRequest__m_getFileBaseNameNode_1__pO(this: i64, p_document: i64) i64 = {
+	let l_document: i64 = p_document;
+	return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this));
+};
+

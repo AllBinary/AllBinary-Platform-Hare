@@ -1,0 +1,31 @@
+// jpackage org.allbinary.media.audio
+// jclass NullControl extends Object implements Control
+let NullControl__sinit: i64 = 0;
+fn NullControl__clinit() i64 = {
+	if ((NullControl__sinit != 0)) {
+		return 0;
+	};
+	NullControl__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn NullControl__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NullControl__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return NullControl__initFields(this);
+};
+fn NullControl__new_0() i64 = {
+	NullControl__clinit();
+	let this: i64 = jnew(jcid_NullControl, jsize_NullControl);
+	NullControl__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

@@ -1,0 +1,40 @@
+// jpackage admin.tags
+// jclass CustomItemsTag extends TableTag
+let CustomItemsTag__sinit: i64 = 0;
+fn CustomItemsTag__clinit() i64 = {
+	if ((CustomItemsTag__sinit != 0)) {
+		return 0;
+	};
+	CustomItemsTag__sinit = 1;
+	TableTag__clinit();
+	return 0;
+};
+fn CustomItemsTag__initFields(this: i64) i64 = {
+	return 0;
+};
+fn CustomItemsTag__init_0(this: i64) i64 = {
+	TableTag__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	CustomItemsTag__initFields(this);
+	jm_setTagHelperFactory_1__hO(this, CustomItemsHelperFactory__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setTagRequestHelperFactory_1__hO(this, CustomItemsRequestHelperFactory__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CustomItemsTag__new_0() i64 = {
+	CustomItemsTag__clinit();
+	let this: i64 = jnew(jcid_CustomItemsTag, jsize_CustomItemsTag);
+	CustomItemsTag__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

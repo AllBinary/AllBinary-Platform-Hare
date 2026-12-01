@@ -1,0 +1,34 @@
+// jpackage org.allbinary.graphics.paint
+// jclass ProcessPaintable extends Paintable
+let ProcessPaintable__sinit: i64 = 0;
+fn ProcessPaintable__clinit() i64 = {
+	if ((ProcessPaintable__sinit != 0)) {
+		return 0;
+	};
+	ProcessPaintable__sinit = 1;
+	Paintable__clinit();
+	return 0;
+};
+fn ProcessPaintable__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ProcessPaintable__init_0(this: i64) i64 = {
+	Paintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ProcessPaintable__initFields(this);
+};
+fn ProcessPaintable__new_0() i64 = {
+	ProcessPaintable__clinit();
+	let this: i64 = jnew(jcid_ProcessPaintable, jsize_ProcessPaintable);
+	ProcessPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ProcessPaintable__m_process_0(this: i64) i64 = {
+	return 0;
+};
+

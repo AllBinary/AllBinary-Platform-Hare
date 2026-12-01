@@ -1,0 +1,43 @@
+// jpackage org.allbinary.data.tree.dom
+// jclass ToDomHelper extends Object
+let ToDomHelper__sinit: i64 = 0;
+fn ToDomHelper__clinit() i64 = {
+	if ((ToDomHelper__sinit != 0)) {
+		return 0;
+	};
+	ToDomHelper__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn ToDomHelper__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ToDomHelper__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ToDomHelper__initFields(this);
+	return 0;
+};
+fn ToDomHelper__new_0() i64 = {
+	ToDomHelper__clinit();
+	let this: i64 = jnew(jcid_ToDomHelper, jsize_ToDomHelper);
+	ToDomHelper__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ToDomHelper__s_convertNull_1__pS(p_value: i64) i64 = {
+	ToDomHelper__clinit();
+	let l_value: i64 = p_value;
+	if (jt(jb((l_value == 0)))) {
+		l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return l_value;
+};
+

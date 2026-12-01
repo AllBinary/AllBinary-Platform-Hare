@@ -1,0 +1,76 @@
+// jpackage org.allbinary.graphics.form.item.validation
+// jclass TextItemNumberVisitor extends Visitor
+// jfield TextItemNumberVisitor logUtil
+let TextItemNumberVisitor__sinit: i64 = 0;
+fn TextItemNumberVisitor__clinit() i64 = {
+	if ((TextItemNumberVisitor__sinit != 0)) {
+		return 0;
+	};
+	TextItemNumberVisitor__sinit = 1;
+	Visitor__clinit();
+	return 0;
+};
+fn TextItemNumberVisitor__initFields(this: i64) i64 = {
+	TextItemNumberVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TextItemNumberVisitor__init_0(this: i64) i64 = {
+	Visitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TextItemNumberVisitor__initFields(this);
+	return 0;
+};
+fn TextItemNumberVisitor__new_0() i64 = {
+	TextItemNumberVisitor__clinit();
+	let this: i64 = jnew(jcid_TextItemNumberVisitor, jsize_TextItemNumberVisitor);
+	TextItemNumberVisitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TextItemNumberVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+	let l_anyType: i64 = p_anyType;
+	let l_value: i64 = l_anyType;
+	if (jt(jb((jm_length_0(l_value) < 2)))) {
+		let l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		if (jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value))) {
+			return jgetf_TRUE(BooleanFactory__s_getInstance_0());
+		} else {
+			for (true) {
+				jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str("Numbers Only"));
+				if ((jexc != 0)) {
+					break;
+				};
+				break;
+			};
+			if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+				let l_e: i64 = jexc;
+				jexc = 0;
+				let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+				if ((jexc != 0)) {
+					return 0;
+				};
+				jm_put_4__hSOSU(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+				if ((jexc != 0)) {
+					return 0;
+				};
+			};
+			if ((jexc != 0)) {
+				return 0;
+			};
+			return jgetf_FALSE(BooleanFactory__s_getInstance_0());
+		};
+	} else {
+		return jgetf_FALSE(BooleanFactory__s_getInstance_0());
+	};
+};
+

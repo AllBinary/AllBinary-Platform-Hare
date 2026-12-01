@@ -1,0 +1,833 @@
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass TransformInfo extends Object implements TransformInfoInterface
+// jfield TransformInfo logUtil commonStrings abeClientInformation isChild name storeName objectFileName anyType objectConfigFileName objectConfigInterface template templateFileName dataFileName data
+let TransformInfo__sinit: i64 = 0;
+fn TransformInfo__clinit() i64 = {
+	if ((TransformInfo__sinit != 0)) {
+		return 0;
+	};
+	TransformInfo__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TransformInfo__initFields(this: i64) i64 = {
+	TransformInfo__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__uset_isChild(this, 0);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__uset_data(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformInfo__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__initFields(this);
+	return 0;
+};
+fn TransformInfo__new_0() i64 = {
+	TransformInfo__clinit();
+	let this: i64 = jnew(jcid_TransformInfo, jsize_TransformInfo);
+	TransformInfo__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TransformInfo__init_1(this: i64, p_name: i64) i64 = {
+	let l_name: i64 = p_name;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__initFields(this);
+	jm_setName_1__hS(this, l_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformInfo__new_1(p_name: i64) i64 = {
+	TransformInfo__clinit();
+	let this: i64 = jnew(jcid_TransformInfo, jsize_TransformInfo);
+	TransformInfo__init_1(this, p_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TransformInfo__init_5(this: i64, p_name: i64, p_objectFileName: i64, p_objectConfigFileName: i64, p_templateFileName: i64, p_dataFileName: i64) i64 = {
+	let l_name: i64 = p_name;
+	let l_objectFileName: i64 = p_objectFileName;
+	let l_objectConfigFileName: i64 = p_objectConfigFileName;
+	let l_templateFileName: i64 = p_templateFileName;
+	let l_dataFileName: i64 = p_dataFileName;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformInfo__initFields(this);
+	jm_setName_1__hS(this, l_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setObjectFile_1__hS(this, l_objectFileName);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setObjectConfigFile_1__hS(this, l_objectConfigFileName);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setTemplateFile_1__hS(this, l_templateFileName);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setDataFile_1__hS(this, l_dataFileName);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformInfo__new_5(p_name: i64, p_objectFileName: i64, p_objectConfigFileName: i64, p_templateFileName: i64, p_dataFileName: i64) i64 = {
+	TransformInfo__clinit();
+	let this: i64 = jnew(jcid_TransformInfo, jsize_TransformInfo);
+	TransformInfo__init_5(this, p_name, p_objectFileName, p_objectConfigFileName, p_templateFileName, p_dataFileName);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TransformInfo__m_override_1__pO(this: i64, p_hashMap: i64) i64 = {
+	let l_hashMap: i64 = p_hashMap;
+	let l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_aName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aName)))) {
+		TransformInfo__uset_name(this, l_aName);
+	};
+	if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+		let l_stringBuffer: i64 = StringMaker__new_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str("TransformInfo properties overridden for: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jr_str("\x0a properties: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("override(HashMap hashMap)"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	let l_aStoreName: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aStoreName)))) {
+		TransformInfo__uset_storeName(this, l_aStoreName);
+	};
+	let l_aObjectFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObjectFileName)))) {
+		TransformInfo__uset_objectFileName(this, l_aObjectFileName);
+	};
+	let l_stringBuffer_d1: i64 = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer_d1, URLGLOBALS__s_getMainPath_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer_d1, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer_d1, TransformInfo__uget_storeName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer_d1, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_fileAbPath: i64 = AbPath__new_2(jm_toString_0(l_stringBuffer_d1), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_aObject: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aObject)))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override view Object for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		let l_fileDataString: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		if (jt(jb((l_fileDataString != 0)))) {
+			TransformInfo__uset_anyType(this, l_fileDataString);
+		};
+	};
+	if (jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override ObjectConfig for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		jm_setObjectConfig_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	let l_objectConfigFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_objectConfigFileName)))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override ObjectConfig File for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		jm_setObjectConfigFile_1__hS(this, l_objectConfigFileName);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	let l_type: i64 = jm_get_1__hS(l_hashMap, jgetf_NAME(OutputTypeData__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_type)))) {
+		if (jt(jb((jm_getObjectConfigInterface_0(this) == 0)))) {
+			jm_setObjectConfigInterface_1__hO(this, TransformInfoObjectConfig__new_1(this));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		jm_setOutputTypeName_1__hS(jm_getObjectConfigInterface_0(this), l_type);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	let l_aTemplateFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplateFileName)))) {
+		TransformInfo__uset_templateFileName(this, l_aTemplateFileName);
+	};
+	let l_aTemplate: i64 = jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplate)))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override Template for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		let l_fileDataString_d1: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString_d1)))) {
+			TransformInfo__uset_template(this, l_fileDataString_d1);
+		};
+	};
+	let l_aDataFileName: i64 = jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aDataFileName)))) {
+		TransformInfo__uset_dataFileName(this, l_aDataFileName);
+	};
+	let l_aData: i64 = jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aData)))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("TransformInfo override Data for: "), jm_getName_0(this)), this, jr_str("override(HashMap hashMap)"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		let l_fileDataString_d2: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileDataString_d2)))) {
+			TransformInfo__uset_data(this, l_fileDataString_d2);
+		};
+	};
+	if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+		l_stringBuffer_d1 = StringMaker__new_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("Name: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, l_aName);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aTemp Object File: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, l_aObject);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aTemp Object Config File: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jm_toString_0(jm_getObjectConfigFilePath_0(this)));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aTemp Template File: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, l_aTemplate);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aTemp Data File: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, l_aData);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aStore Name: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, l_aStoreName);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("\x0aObjectFile: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1(l_stringBuffer_d1, jr_strOf(jm_getObjectFile_0(this)));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hS(l_stringBuffer_d1, jr_str("->TransformInfo"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer_d1), this, jr_str("TransformInfoInterface(HashMap)"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())))) {
+		jm_putF_3__hOOS(TransformInfo__uget_logUtil(this), jm_log_0(this), this, jr_str("override"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+fn TransformInfo__m_log_0(this: i64) i64 = {
+	let l_stringBuffer: i64 = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, TransformInfo__uget_name(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aObject File: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, TransformInfo__uget_objectFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aObject Config File Path: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectConfigFile_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aTemplate File: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, TransformInfo__uget_templateFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aData File: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, TransformInfo__uget_dataFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aStore Name: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, TransformInfo__uget_storeName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("->TransformInfo"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("TransformInfoInterface(HashMap)"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return jm_toString_0(l_stringBuffer);
+};
+fn TransformInfo__m_setName_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_name(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setStoreName_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_storeName(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_getStoreName_0(this: i64) i64 = {
+	return TransformInfo__uget_storeName(this);
+};
+fn TransformInfo__m_setObject_1__pO(this: i64, p_anyType: i64) i64 = {
+	let l_anyType: i64 = p_anyType;
+	TransformInfo__uset_anyType(this, l_anyType);
+	return 0;
+};
+fn TransformInfo__m_setObjectFile_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_objectFileName(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setTemplate_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_template(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setTemplateFile_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_templateFileName(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setObjectConfigFileName_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_objectConfigFileName(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setObjectConfigFile_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_objectConfigFileName(this, l_value);
+	jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformInfo__m_setObjectConfig_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	let l_document: i64 = DomDocumentHelper__s_create_1__hS(l_value);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformInfo__m_setDataFile_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_dataFileName(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_setData_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	TransformInfo__uset_data(this, l_value);
+	return 0;
+};
+fn TransformInfo__m_getName_0(this: i64) i64 = {
+	return TransformInfo__uget_name(this);
+};
+fn TransformInfo__m_getObject_0(this: i64) i64 = {
+	return TransformInfo__uget_anyType(this);
+};
+fn TransformInfo__m_getObjectFile_0(this: i64) i64 = {
+	return TransformInfo__uget_objectFileName(this);
+};
+fn TransformInfo__m_getTemplate_0(this: i64) i64 = {
+	return TransformInfo__uget_template(this);
+};
+fn TransformInfo__m_getTemplateFile_0(this: i64) i64 = {
+	return TransformInfo__uget_templateFileName(this);
+};
+fn TransformInfo__m_getTemplateFilePath_0(this: i64) i64 = {
+	return AbFilePath__new_1(jm_getTemplateFile_0(this));
+};
+fn TransformInfo__m_getObjectConfigFilePath_0(this: i64) i64 = {
+	return AbFilePath__new_1(jm_getObjectConfigFile_0(this));
+};
+fn TransformInfo__m_getDataFilePath_0(this: i64) i64 = {
+	return AbFilePath__new_1(jm_getDataFile_0(this));
+};
+fn TransformInfo__m_getObjectConfigFile_0(this: i64) i64 = {
+	return TransformInfo__uget_objectConfigFileName(this);
+};
+fn TransformInfo__m_getData_0(this: i64) i64 = {
+	let l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_dataFileString: i64 = jm_getDataFile_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_dataFileString)))) {
+		for (true) {
+			let l_fileData: i64 = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), jm_getDataFilePath_0(this));
+			if ((jexc != 0)) {
+				break;
+			};
+			if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this))))) {
+				if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())))) {
+					jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data File overriding existing data: "), jr_strOf(jm_getDataFilePath_0(this))), this, jr_str("getData()"));
+					if ((jexc != 0)) {
+						break;
+					};
+				};
+			};
+			TransformInfo__uset_data(this, l_fileData);
+			break;
+		};
+		if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+			let l_e: i64 = jexc;
+			jexc = 0;
+			if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+				jm_put_4__hSOSU(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Could Not Load Data from: "), jr_strOf(jm_getDataFile_0(this))), this, jr_str("getData()"), l_e);
+				if ((jexc != 0)) {
+					return 0;
+				};
+			};
+		};
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	for (true) {
+		if (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this))))) {
+			if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+				jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data: "), XmlDocumentHelper__s_toString_1__hU(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str("getData()"));
+				if ((jexc != 0)) {
+					break;
+				};
+			};
+		} else {
+			if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+				let l_stringBuffer: i64 = StringMaker__new_0();
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, jr_str("Name: "));
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, TransformInfo__uget_name(this));
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, jr_str("\x0aEmpty Data For: "));
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, l_dataFileString);
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, jr_str("\x0aPath: "));
+				if ((jexc != 0)) {
+					break;
+				};
+				jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(jm_getDataFilePath_0(this)));
+				if ((jexc != 0)) {
+					break;
+				};
+				if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+					jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getData()"));
+					if ((jexc != 0)) {
+						break;
+					};
+				};
+			};
+		};
+		break;
+	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e_d1: i64 = jexc;
+		jexc = 0;
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Could Not Preview Data: "), TransformInfo__uget_data(this)), this, jr_str("getData()"), l_e_d1);
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return TransformInfo__uget_data(this);
+};
+fn TransformInfo__m_getDataDocument_0(this: i64) i64 = {
+	let l_localData: i64 = jm_getData_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_localData))) {
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_str("No Data So Creating New Document"), this, jr_str("getDataDocument()"));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		return DomDocumentHelper__s_create_0();
+	} else {
+		let l_document: i64 = DomDocumentHelper__s_create_1__hS(l_localData);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return l_document;
+	};
+};
+fn TransformInfo__m_getDataFile_0(this: i64) i64 = {
+	return TransformInfo__uget_dataFileName(this);
+};
+fn TransformInfo__m_toHashMap_0(this: i64) i64 = {
+	let l_transformInfoData: i64 = TransformInfoData__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_hashMap: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_NAME(l_transformInfoData), TransformInfo__uget_name(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()), TransformInfo__uget_storeName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData), TransformInfo__uget_objectFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSO(l_hashMap, jgetf_OBJECT(l_transformInfoData), TransformInfo__uget_anyType(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSO(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), jm_getObjectConfigFile_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData), TransformInfo__uget_templateFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData), TransformInfo__uget_template(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData), TransformInfo__uget_dataFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_DATA(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_calendar: i64 = Calendar__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_time: i64 = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_hashMap;
+};
+fn TransformInfo__m_toVector_0(this: i64) i64 = {
+	let l_vector: i64 = BasicArrayListD__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_name(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_storeName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_objectFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hO(l_vector, TransformInfo__uget_anyType(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hO(l_vector, jm_getObjectConfigFile_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_templateFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_template(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, TransformInfo__uget_dataFileName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_calendar: i64 = Calendar__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_time: i64 = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, l_time);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_add_1__hS(l_vector, l_time);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_vector;
+};
+fn TransformInfo__m_getKey_0(this: i64) i64 = {
+	return jm_getName_0(this);
+};
+fn TransformInfo__m_setChild_0(this: i64) i64 = {
+	TransformInfo__uset_isChild(this, 1);
+	return 0;
+};
+fn TransformInfo__m_isChild_0(this: i64) i64 = {
+	return TransformInfo__uget_isChild(this);
+};
+fn TransformInfo__m_getObjectConfigInterface_0(this: i64) i64 = {
+	return TransformInfo__uget_objectConfigInterface(this);
+};
+fn TransformInfo__m_setObjectConfigInterface_1__pO(this: i64, p_objectConfigInterface: i64) i64 = {
+	let l_objectConfigInterface: i64 = p_objectConfigInterface;
+	TransformInfo__uset_objectConfigInterface(this, l_objectConfigInterface);
+	return 0;
+};
+

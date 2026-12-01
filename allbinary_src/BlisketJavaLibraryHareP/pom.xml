@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPHare</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPHare</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryHareP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryHareM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryHareM</module>        
+
+        <module>../data/DataTableInterfacesHareM</module>
+        
+        <module>../QueueJavaLibraryHareM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryHareM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryHareM</module>
+
+        <module>../JavaUtilLibraryHareM</module>
+        <module>../NullInitInfoJavaLibraryHareM</module>        
+        <module>../InitInfoJavaLibraryHareM</module>
+        <module>../PreLoaderHttpJavaLibraryHareM</module>
+        
+        <module>../TagsBaseJavaLibraryHareM</module>
+        <module>../CustomLoaderJavaLibraryHareM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryHareM</module>
+        <module>../logic/data/file/FileJavaLibraryHareM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryHareM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryHareM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryHareM</module>
+
+        <module>../VisualStyleJavaLibraryHareM</module>
+
+        <module>../ConfigurationJavaLibraryHareM</module>
+
+        <module>../VisualTransformBaseJavaLibraryHareM</module>
+
+        <module>../CategoryBaseJavaLibraryHareM</module>
+        <module>../CategoryJavaLibraryHareM</module>
+
+        <module>../UserJavaLibraryHareM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryHareM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryHareM</module>
+        <module>../PaymentGatewayJavaLibraryHareM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryHareM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryHareM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryHareM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryHareM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryHareM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryHareM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryHareM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryHareM</module>
+        <module>../data/EntityVisualTransformJavaLibraryHareM</module>
+        <module>../data/EntityUserJavaLibraryHareM</module>
+        <module>../data/EntityWorkflowJavaLibraryHareM</module>
+
+        <module>../SMTPConfigurationJavaLibraryHareM</module>
+        <module>../SMTPBaseJavaLibraryHareM</module>
+
+        <module>../VisualTransformJavaLibraryHareM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryHareM</module>
+        <module>../GatewayJavaLibraryHareM</module>
+        
+        <module>../WorkflowBaseJavaLibraryHareM</module>
+        <module>../WorkflowJavaLibraryHareM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryHareM</module>
+        <module>../BlisketPreVOJavaLibraryHareM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryHareM</module>
+
+        <module>../UserCommerceJavaLibraryHareM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryHareM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryHareM</module>
+        <module>../BlisketBaseJavaLibraryHareM</module>
+
+        <module>../logging/LoggingGAEAllHareM</module>
+        <module>../BlisketJavaLibraryHareM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,59 @@
+// jpackage org.allbinary.game.input.motion.action
+// jclass NoCompleteMotionGestureInputEventListener extends Object implements CompleteMotionGestureInputEventListenerInterface
+let NoCompleteMotionGestureInputEventListener__sinit: i64 = 0;
+let NoCompleteMotionGestureInputEventListener__sv_instance: i64 = 0;
+fn NoCompleteMotionGestureInputEventListener__sget_instance() i64 = {
+	NoCompleteMotionGestureInputEventListener__clinit();
+	return NoCompleteMotionGestureInputEventListener__sv_instance;
+};
+fn NoCompleteMotionGestureInputEventListener__sset_instance(v: i64) i64 = {
+	NoCompleteMotionGestureInputEventListener__clinit();
+	NoCompleteMotionGestureInputEventListener__sv_instance = v;
+	return v;
+};
+fn NoCompleteMotionGestureInputEventListener__clinit() i64 = {
+	if ((NoCompleteMotionGestureInputEventListener__sinit != 0)) {
+		return 0;
+	};
+	NoCompleteMotionGestureInputEventListener__sinit = 1;
+	Object__clinit();
+	NoCompleteMotionGestureInputEventListener__sv_instance = NoCompleteMotionGestureInputEventListener__new_0();
+	return 0;
+};
+fn NoCompleteMotionGestureInputEventListener__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NoCompleteMotionGestureInputEventListener__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	NoCompleteMotionGestureInputEventListener__initFields(this);
+	return 0;
+};
+fn NoCompleteMotionGestureInputEventListener__new_0() i64 = {
+	NoCompleteMotionGestureInputEventListener__clinit();
+	let this: i64 = jnew(jcid_NoCompleteMotionGestureInputEventListener, jsize_NoCompleteMotionGestureInputEventListener);
+	NoCompleteMotionGestureInputEventListener__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+	let l_eventObject: i64 = p_eventObject;
+	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) i64 = {
+	let l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
+	return 0;
+};
+fn NoCompleteMotionGestureInputEventListener__s_getInstance_0() i64 = {
+	NoCompleteMotionGestureInputEventListener__clinit();
+	return NoCompleteMotionGestureInputEventListener__sget_instance();
+};
+

@@ -1,0 +1,57 @@
+// jpackage org.allbinary.logic.communication.log
+// jclass LogFactory extends Object
+let LogFactory__sinit: i64 = 0;
+let LogFactory__sv_LOG: i64 = 0;
+fn LogFactory__sget_LOG() i64 = {
+	LogFactory__clinit();
+	return LogFactory__sv_LOG;
+};
+fn LogFactory__sset_LOG(v: i64) i64 = {
+	LogFactory__clinit();
+	LogFactory__sv_LOG = v;
+	return v;
+};
+fn LogFactory__clinit() i64 = {
+	if ((LogFactory__sinit != 0)) {
+		return 0;
+	};
+	LogFactory__sinit = 1;
+	Object__clinit();
+	LogFactory__sv_LOG = Log__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+	return 0;
+};
+fn LogFactory__initFields(this: i64) i64 = {
+	return 0;
+};
+fn LogFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return LogFactory__initFields(this);
+};
+fn LogFactory__new_0() i64 = {
+	LogFactory__clinit();
+	let this: i64 = jnew(jcid_LogFactory, jsize_LogFactory);
+	LogFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn LogFactory__s_getInstance_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functionName: i64, p_exception: i64) i64 = {
+	LogFactory__clinit();
+	let l_specialMessage: i64 = p_specialMessage;
+	let l_anyType: i64 = p_anyType;
+	let l_functionName: i64 = p_functionName;
+	let l_exception: i64 = p_exception;
+	return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception);
+};
+fn LogFactory__s_getInstanceF_3__pSOS(p_specialMessage: i64, p_anyType: i64, p_functionName: i64) i64 = {
+	LogFactory__clinit();
+	let l_specialMessage: i64 = p_specialMessage;
+	let l_anyType: i64 = p_anyType;
+	let l_functionName: i64 = p_functionName;
+	return LogFactory__sget_LOG();
+};
+

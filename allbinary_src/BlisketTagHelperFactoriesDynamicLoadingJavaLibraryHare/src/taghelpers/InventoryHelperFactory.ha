@@ -1,0 +1,60 @@
+// jpackage taghelpers
+// jclass InventoryHelperFactory extends Object
+let InventoryHelperFactory__sinit: i64 = 0;
+let InventoryHelperFactory__sv_CLASSNAME: i64 = 0;
+fn InventoryHelperFactory__sget_CLASSNAME() i64 = {
+	InventoryHelperFactory__clinit();
+	return InventoryHelperFactory__sv_CLASSNAME;
+};
+fn InventoryHelperFactory__sset_CLASSNAME(v: i64) i64 = {
+	InventoryHelperFactory__clinit();
+	InventoryHelperFactory__sv_CLASSNAME = v;
+	return v;
+};
+let InventoryHelperFactory__sv_FACTORYNAME: i64 = 0;
+fn InventoryHelperFactory__sget_FACTORYNAME() i64 = {
+	InventoryHelperFactory__clinit();
+	return InventoryHelperFactory__sv_FACTORYNAME;
+};
+fn InventoryHelperFactory__sset_FACTORYNAME(v: i64) i64 = {
+	InventoryHelperFactory__clinit();
+	InventoryHelperFactory__sv_FACTORYNAME = v;
+	return v;
+};
+fn InventoryHelperFactory__clinit() i64 = {
+	if ((InventoryHelperFactory__sinit != 0)) {
+		return 0;
+	};
+	InventoryHelperFactory__sinit = 1;
+	Object__clinit();
+	InventoryHelperFactory__sv_CLASSNAME = jr_str("taghelpers.InventoryHelper");
+	InventoryHelperFactory__sv_FACTORYNAME = jr_str("taghelpers.InventoryHelperFactory");
+	return 0;
+};
+fn InventoryHelperFactory__initFields(this: i64) i64 = {
+	return 0;
+};
+fn InventoryHelperFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	InventoryHelperFactory__initFields(this);
+	return 0;
+};
+fn InventoryHelperFactory__new_0() i64 = {
+	InventoryHelperFactory__clinit();
+	let this: i64 = jnew(jcid_InventoryHelperFactory, jsize_InventoryHelperFactory);
+	InventoryHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn InventoryHelperFactory__s_getInstance_2__pOO(p_hashMap: i64, p_pageContext: i64) i64 = {
+	InventoryHelperFactory__clinit();
+	let l_hashMap: i64 = p_hashMap;
+	let l_pageContext: i64 = p_pageContext;
+	return HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext);
+};
+

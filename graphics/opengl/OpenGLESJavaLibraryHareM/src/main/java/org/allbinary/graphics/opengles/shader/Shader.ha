@@ -1,0 +1,44 @@
+// jpackage org.allbinary.graphics.opengles.shader
+// jclass Shader extends Object
+// jfield Shader shaderName shaderStringList shaderAsString shaderHandle
+let Shader__sinit: i64 = 0;
+fn Shader__clinit() i64 = {
+	if ((Shader__sinit != 0)) {
+		return 0;
+	};
+	Shader__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn Shader__initFields(this: i64) i64 = {
+	Shader__uset_shaderName(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	Shader__uset_shaderStringList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	Shader__uset_shaderAsString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn Shader__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return Shader__initFields(this);
+};
+fn Shader__new_0() i64 = {
+	Shader__clinit();
+	let this: i64 = jnew(jcid_Shader, jsize_Shader);
+	Shader__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

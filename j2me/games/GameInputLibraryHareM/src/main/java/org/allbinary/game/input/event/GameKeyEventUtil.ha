@@ -1,0 +1,38 @@
+// jpackage org.allbinary.game.input.event
+// jclass GameKeyEventUtil extends Object
+let GameKeyEventUtil__sinit: i64 = 0;
+fn GameKeyEventUtil__clinit() i64 = {
+	if ((GameKeyEventUtil__sinit != 0)) {
+		return 0;
+	};
+	GameKeyEventUtil__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn GameKeyEventUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn GameKeyEventUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	GameKeyEventUtil__initFields(this);
+	return 0;
+};
+fn GameKeyEventUtil__new_0() i64 = {
+	GameKeyEventUtil__clinit();
+	let this: i64 = jnew(jcid_GameKeyEventUtil, jsize_GameKeyEventUtil);
+	GameKeyEventUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn GameKeyEventUtil__s_getKey_1__pO(p_anyType: i64) i64 = {
+	GameKeyEventUtil__clinit();
+	let l_anyType: i64 = p_anyType;
+	let l_gameKeyEvent: i64 = l_anyType;
+	return jm_getKey_0(l_gameKeyEvent);
+};
+

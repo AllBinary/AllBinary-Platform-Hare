@@ -1,0 +1,36 @@
+// jpackage org.allbinary.android.input.motion
+// jclass MotionEventProcessor extends Object
+let MotionEventProcessor__sinit: i64 = 0;
+fn MotionEventProcessor__clinit() i64 = {
+	if ((MotionEventProcessor__sinit != 0)) {
+		return 0;
+	};
+	MotionEventProcessor__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn MotionEventProcessor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn MotionEventProcessor__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	MotionEventProcessor__initFields(this);
+	return 0;
+};
+fn MotionEventProcessor__new_0() i64 = {
+	MotionEventProcessor__clinit();
+	let this: i64 = jnew(jcid_MotionEventProcessor, jsize_MotionEventProcessor);
+	MotionEventProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn MotionEventProcessor__m_process_1__pO(this: i64, p_motionEvent: i64) i64 = {
+	let l_motionEvent: i64 = p_motionEvent;
+	return 0;
+};
+

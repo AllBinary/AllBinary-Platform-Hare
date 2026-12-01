@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass VertexAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+let VertexAttributePointerOpenGLProcessor__sinit: i64 = 0;
+let VertexAttributePointerOpenGLProcessor__sv_instance: i64 = 0;
+fn VertexAttributePointerOpenGLProcessor__sget_instance() i64 = {
+	VertexAttributePointerOpenGLProcessor__clinit();
+	return VertexAttributePointerOpenGLProcessor__sv_instance;
+};
+fn VertexAttributePointerOpenGLProcessor__sset_instance(v: i64) i64 = {
+	VertexAttributePointerOpenGLProcessor__clinit();
+	VertexAttributePointerOpenGLProcessor__sv_instance = v;
+	return v;
+};
+fn VertexAttributePointerOpenGLProcessor__clinit() i64 = {
+	if ((VertexAttributePointerOpenGLProcessor__sinit != 0)) {
+		return 0;
+	};
+	VertexAttributePointerOpenGLProcessor__sinit = 1;
+	ObjectThreedOpenGLProcessor__clinit();
+	VertexAttributePointerOpenGLProcessor__sv_instance = VertexAttributePointerOpenGLProcessor__new_0();
+	return 0;
+};
+fn VertexAttributePointerOpenGLProcessor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn VertexAttributePointerOpenGLProcessor__s_getInstance_0() i64 = {
+	VertexAttributePointerOpenGLProcessor__clinit();
+	return VertexAttributePointerOpenGLProcessor__sget_instance();
+};
+fn VertexAttributePointerOpenGLProcessor__init_0(this: i64) i64 = {
+	ObjectThreedOpenGLProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	VertexAttributePointerOpenGLProcessor__initFields(this);
+	return 0;
+};
+fn VertexAttributePointerOpenGLProcessor__new_0() i64 = {
+	VertexAttributePointerOpenGLProcessor__clinit();
+	let this: i64 = jnew(jcid_VertexAttributePointerOpenGLProcessor, jsize_VertexAttributePointerOpenGLProcessor);
+	VertexAttributePointerOpenGLProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn VertexAttributePointerOpenGLProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_anyType: i64) i64 = {
+	let l_gl: i64 = p_gl;
+	let l_anyType: i64 = p_anyType;
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+

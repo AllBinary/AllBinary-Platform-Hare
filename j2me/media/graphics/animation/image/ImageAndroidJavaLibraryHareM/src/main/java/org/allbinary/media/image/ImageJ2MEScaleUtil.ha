@@ -1,0 +1,83 @@
+// jpackage org.allbinary.media.image
+// jclass ImageJ2MEScaleUtil extends Object
+let ImageJ2MEScaleUtil__sinit: i64 = 0;
+let ImageJ2MEScaleUtil__sv_instance: i64 = 0;
+fn ImageJ2MEScaleUtil__sget_instance() i64 = {
+	ImageJ2MEScaleUtil__clinit();
+	return ImageJ2MEScaleUtil__sv_instance;
+};
+fn ImageJ2MEScaleUtil__sset_instance(v: i64) i64 = {
+	ImageJ2MEScaleUtil__clinit();
+	ImageJ2MEScaleUtil__sv_instance = v;
+	return v;
+};
+fn ImageJ2MEScaleUtil__clinit() i64 = {
+	if ((ImageJ2MEScaleUtil__sinit != 0)) {
+		return 0;
+	};
+	ImageJ2MEScaleUtil__sinit = 1;
+	Object__clinit();
+	ImageJ2MEScaleUtil__sv_instance = ImageJ2MEScaleUtil__new_0();
+	return 0;
+};
+fn ImageJ2MEScaleUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ImageJ2MEScaleUtil__s_getInstance_0() i64 = {
+	ImageJ2MEScaleUtil__clinit();
+	return ImageJ2MEScaleUtil__sget_instance();
+};
+fn ImageJ2MEScaleUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ImageJ2MEScaleUtil__initFields(this);
+	return 0;
+};
+fn ImageJ2MEScaleUtil__new_0() i64 = {
+	ImageJ2MEScaleUtil__clinit();
+	let this: i64 = jnew(jcid_ImageJ2MEScaleUtil, jsize_ImageJ2MEScaleUtil);
+	ImageJ2MEScaleUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i64, p_height: i64) i64 = {
+	let l_images: i64 = p_images;
+	let l_width: i64 = p_width;
+	let l_height: i64 = p_height;
+	{
+		let l_index: i64 = 0;
+		let jfirst_N71834: bool = true;
+		for (true) {
+			if ((!jfirst_N71834)) {
+				l_index = ji((l_index + 1));
+			};
+			jfirst_N71834 = false;
+			if ((!jt(jb((l_index < jr_alen(l_images)))))) {
+				break;
+			};
+			let l_image: i64 = jr_aget(l_images, l_index);
+			if ((jexc != 0)) {
+				break;
+			};
+			jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jd((jf(jd2f(jl2d(l_width))) / jf(jd(2.0))))), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_images;
+};
+fn ImageJ2MEScaleUtil__m_scale_3__pOII(this: i64, p_image: i64, p_width: i64, p_height: i64) i64 = {
+	let l_image: i64 = p_image;
+	let l_width: i64 = p_width;
+	let l_height: i64 = p_height;
+	return jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_width)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0);
+};
+

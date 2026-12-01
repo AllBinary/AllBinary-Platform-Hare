@@ -1,0 +1,56 @@
+// jpackage org.allbinary.util
+// jclass ImmutableBasicArrayList extends BasicArrayListS
+// jfield ImmutableBasicArrayList name
+let ImmutableBasicArrayList__sinit: i64 = 0;
+fn ImmutableBasicArrayList__clinit() i64 = {
+	if ((ImmutableBasicArrayList__sinit != 0)) {
+		return 0;
+	};
+	ImmutableBasicArrayList__sinit = 1;
+	BasicArrayListS__clinit();
+	return 0;
+};
+fn ImmutableBasicArrayList__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ImmutableBasicArrayList__init_2(this: i64, p_name: i64, p_size: i64) i64 = {
+	let l_name: i64 = p_name;
+	let l_size: i64 = p_size;
+	BasicArrayListS__init_1(this, l_size);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ImmutableBasicArrayList__initFields(this);
+	ImmutableBasicArrayList__uset_name(this, l_name);
+	return 0;
+};
+fn ImmutableBasicArrayList__new_2(p_name: i64, p_size: i64) i64 = {
+	ImmutableBasicArrayList__clinit();
+	let this: i64 = jnew(jcid_ImmutableBasicArrayList, jsize_ImmutableBasicArrayList);
+	ImmutableBasicArrayList__init_2(this, p_name, p_size);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) i64 = {
+	let l_e: i64 = p_e;
+	ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 1;
+};
+fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) i64 = {
+	let l_index: i64 = p_index;
+	let l_element: i64 = p_element;
+	ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn ImmutableBasicArrayList__m_toString_0(this: i64) i64 = {
+	return ImmutableBasicArrayList__uget_name(this);
+};
+

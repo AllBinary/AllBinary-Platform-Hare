@@ -1,0 +1,45 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass NullDemoPaintable extends Object implements DemoPaintableInterface
+let NullDemoPaintable__sinit: i64 = 0;
+let NullDemoPaintable__sv_NULL_DEMO_PAINTABLE: i64 = 0;
+fn NullDemoPaintable__sget_NULL_DEMO_PAINTABLE() i64 = {
+	NullDemoPaintable__clinit();
+	return NullDemoPaintable__sv_NULL_DEMO_PAINTABLE;
+};
+fn NullDemoPaintable__sset_NULL_DEMO_PAINTABLE(v: i64) i64 = {
+	NullDemoPaintable__clinit();
+	NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = v;
+	return v;
+};
+fn NullDemoPaintable__clinit() i64 = {
+	if ((NullDemoPaintable__sinit != 0)) {
+		return 0;
+	};
+	NullDemoPaintable__sinit = 1;
+	Object__clinit();
+	NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = NullDemoPaintable__new_0();
+	return 0;
+};
+fn NullDemoPaintable__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NullDemoPaintable__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return NullDemoPaintable__initFields(this);
+};
+fn NullDemoPaintable__new_0() i64 = {
+	NullDemoPaintable__clinit();
+	let this: i64 = jnew(jcid_NullDemoPaintable, jsize_NullDemoPaintable);
+	NullDemoPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn NullDemoPaintable__m_showGamePaintable_0(this: i64) i64 = {
+	return 0;
+};
+

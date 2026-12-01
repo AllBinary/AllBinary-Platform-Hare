@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass Special1GameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
+let Special1GameInputInterfaceProcessor__sinit: i64 = 0;
+fn Special1GameInputInterfaceProcessor__clinit() i64 = {
+	if ((Special1GameInputInterfaceProcessor__sinit != 0)) {
+		return 0;
+	};
+	Special1GameInputInterfaceProcessor__sinit = 1;
+	SpecialGameInputInterfaceProcessor__clinit();
+	return 0;
+};
+fn Special1GameInputInterfaceProcessor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn Special1GameInputInterfaceProcessor__init_1(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 = {
+	let l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
+	SpecialGameInputInterfaceProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	Special1GameInputInterfaceProcessor__initFields(this);
+	return 0;
+};
+fn Special1GameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableLayer: i64) i64 = {
+	Special1GameInputInterfaceProcessor__clinit();
+	let this: i64 = jnew(jcid_Special1GameInputInterfaceProcessor, jsize_Special1GameInputInterfaceProcessor);
+	Special1GameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn Special1GameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
+	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
+	let l_gameKeyEvent: i64 = p_gameKeyEvent;
+	jm_special1_2__hOO(Special1GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+

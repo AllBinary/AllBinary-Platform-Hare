@@ -1,0 +1,41 @@
+// jpackage org.allbinary.animation
+// jclass IndexedAnimationBehavior extends AnimationBehavior
+// jfield IndexedAnimationBehavior frameDelayTime loopTotal elapsedTime loopIndex
+let IndexedAnimationBehavior__sinit: i64 = 0;
+fn IndexedAnimationBehavior__clinit() i64 = {
+	if ((IndexedAnimationBehavior__sinit != 0)) {
+		return 0;
+	};
+	IndexedAnimationBehavior__sinit = 1;
+	AnimationBehavior__clinit();
+	return 0;
+};
+fn IndexedAnimationBehavior__initFields(this: i64) i64 = {
+	return 0;
+};
+fn IndexedAnimationBehavior__init_2(this: i64, p_loopTotal: i64, p_frameDelayTime: i64) i64 = {
+	let l_loopTotal: i64 = p_loopTotal;
+	let l_frameDelayTime: i64 = p_frameDelayTime;
+	AnimationBehavior__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IndexedAnimationBehavior__initFields(this);
+	IndexedAnimationBehavior__uset_loopTotal(this, l_loopTotal);
+	IndexedAnimationBehavior__uset_frameDelayTime(this, l_frameDelayTime);
+	return 0;
+};
+fn IndexedAnimationBehavior__new_2(p_loopTotal: i64, p_frameDelayTime: i64) i64 = {
+	IndexedAnimationBehavior__clinit();
+	let this: i64 = jnew(jcid_IndexedAnimationBehavior, jsize_IndexedAnimationBehavior);
+	IndexedAnimationBehavior__init_2(this, p_loopTotal, p_frameDelayTime);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn IndexedAnimationBehavior__m_reset_0(this: i64) i64 = {
+	IndexedAnimationBehavior__uset_loopIndex(this, 0);
+	return 0;
+};
+

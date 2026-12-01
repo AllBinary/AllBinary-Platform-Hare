@@ -1,0 +1,116 @@
+// jpackage org.allbinary.logic.visual.transform.data
+// jclass TransformDocument extends Object implements TransformDocumentInterface
+// jfield TransformDocument logUtil commonStrings baseNode document
+let TransformDocument__sinit: i64 = 0;
+fn TransformDocument__clinit() i64 = {
+	if ((TransformDocument__sinit != 0)) {
+		return 0;
+	};
+	TransformDocument__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn TransformDocument__initFields(this: i64) i64 = {
+	TransformDocument__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformDocument__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformDocument__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TransformDocument__initFields(this);
+	for (true) {
+		TransformDocument__uset_document(this, DomDocumentHelper__s_create_0());
+		if ((jexc != 0)) {
+			break;
+		};
+		let l_allbinaryNode: i64 = jm_createElement_1__hS(TransformDocument__uget_document(this), jr_str("allbinary"));
+		if ((jexc != 0)) {
+			break;
+		};
+		TransformDocument__uset_baseNode(this, l_allbinaryNode);
+		jm_appendChild_1__hO(TransformDocument__uget_document(this), TransformDocument__uget_baseNode(this));
+		if ((jexc != 0)) {
+			break;
+		};
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hOOS(TransformDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformDocument__uget_commonStrings(this)));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+		break;
+	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(TransformDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformDocument__uget_commonStrings(this)), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		jthrow(l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TransformDocument__new_0() i64 = {
+	TransformDocument__clinit();
+	let this: i64 = jnew(jcid_TransformDocument, jsize_TransformDocument);
+	TransformDocument__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TransformDocument__m_getBaseNode_0(this: i64) i64 = {
+	return TransformDocument__uget_baseNode(this);
+};
+fn TransformDocument__m_getDoc_0(this: i64) i64 = {
+	return TransformDocument__uget_document(this);
+};
+fn TransformDocument__m_log_0(this: i64) i64 = {
+	let l_stringBuffer: i64 = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jb((TransformDocument__uget_baseNode(this) != 0)))) {
+		jm_append_1__hS(l_stringBuffer, jr_str("BaseNode: "));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_append_1__hU(l_stringBuffer, jm_getNodeName_0(TransformDocument__uget_baseNode(this)));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		jm_append_1__hS(l_stringBuffer, jr_str("Log-Error: BaseNode is Null"));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aDocument: "));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_append_1__hS(l_stringBuffer, XmlDocumentHelper__s_toString_1__hO(TransformDocument__uget_document(this)));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return jm_toString_0(l_stringBuffer);
+};
+

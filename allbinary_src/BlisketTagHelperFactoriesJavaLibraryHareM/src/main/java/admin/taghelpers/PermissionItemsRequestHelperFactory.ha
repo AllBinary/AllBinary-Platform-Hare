@@ -1,0 +1,44 @@
+// jpackage admin.taghelpers
+// jclass PermissionItemsRequestHelperFactory extends TagHelperFactory
+// jfield PermissionItemsRequestHelperFactory logUtil
+let PermissionItemsRequestHelperFactory__sinit: i64 = 0;
+fn PermissionItemsRequestHelperFactory__clinit() i64 = {
+	if ((PermissionItemsRequestHelperFactory__sinit != 0)) {
+		return 0;
+	};
+	PermissionItemsRequestHelperFactory__sinit = 1;
+	TagHelperFactory__clinit();
+	return 0;
+};
+fn PermissionItemsRequestHelperFactory__initFields(this: i64) i64 = {
+	PermissionItemsRequestHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn PermissionItemsRequestHelperFactory__init_0(this: i64) i64 = {
+	TagHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	PermissionItemsRequestHelperFactory__initFields(this);
+	return 0;
+};
+fn PermissionItemsRequestHelperFactory__new_0() i64 = {
+	PermissionItemsRequestHelperFactory__clinit();
+	let this: i64 = jnew(jcid_PermissionItemsRequestHelperFactory, jsize_PermissionItemsRequestHelperFactory);
+	PermissionItemsRequestHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn PermissionItemsRequestHelperFactory__m_getInstance_2__pOO(this: i64, p_hashMap: i64, p_pageContext: i64) i64 = {
+	let l_hashMap: i64 = p_hashMap;
+	let l_pageContext: i64 = p_pageContext;
+	for (true) {
+		return PermissionItemsRequestHelper__new_2(l_hashMap, l_pageContext);
+	};
+};
+

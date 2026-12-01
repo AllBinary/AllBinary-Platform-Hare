@@ -1,0 +1,70 @@
+// jpackage org.allbinary.graphics.font
+// jclass FontDebugBase extends Object
+// jfield FontDebugBase SET_FONT
+let FontDebugBase__sinit: i64 = 0;
+let FontDebugBase__sv_instanceBase: i64 = 0;
+fn FontDebugBase__sget_instanceBase() i64 = {
+	FontDebugBase__clinit();
+	return FontDebugBase__sv_instanceBase;
+};
+fn FontDebugBase__sset_instanceBase(v: i64) i64 = {
+	FontDebugBase__clinit();
+	FontDebugBase__sv_instanceBase = v;
+	return v;
+};
+fn FontDebugBase__clinit() i64 = {
+	if ((FontDebugBase__sinit != 0)) {
+		return 0;
+	};
+	FontDebugBase__sinit = 1;
+	Object__clinit();
+	FontDebugBase__sv_instanceBase = FontDebugBase__new_0();
+	return 0;
+};
+fn FontDebugBase__initFields(this: i64) i64 = {
+	FontDebugBase__uset_SET_FONT(this, jr_str("setFont"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn FontDebugBase__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return FontDebugBase__initFields(this);
+};
+fn FontDebugBase__new_0() i64 = {
+	FontDebugBase__clinit();
+	let this: i64 = jnew(jcid_FontDebugBase, jsize_FontDebugBase);
+	FontDebugBase__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn FontDebugBase__s_getInstance_0() i64 = {
+	FontDebugBase__clinit();
+	return FontDebugBase__sget_instanceBase();
+};
+fn FontDebugBase__m_debugMetrics_4__pODOO(this: i64, p_currentFont: i64, p_convertedTextSize: i64, p_displayMetrics: i64, p_stringBuffer: i64) i64 = {
+	let l_currentFont: i64 = p_currentFont;
+	let l_convertedTextSize: i64 = p_convertedTextSize;
+	let l_displayMetrics: i64 = p_displayMetrics;
+	let l_stringBuffer: i64 = p_stringBuffer;
+	return 0;
+};
+fn FontDebugBase__m_debugDpi_2__pIO(this: i64, p_densityDpi: i64, p_stringBuffer: i64) i64 = {
+	let l_densityDpi: i64 = p_densityDpi;
+	let l_stringBuffer: i64 = p_stringBuffer;
+	return 0;
+};
+fn FontDebugBase__m_debugDimension_4__pODIO(this: i64, p_currentFont: i64, p_convertedTextSize: i64, p_longestDimensionTotalPixels: i64, p_stringBuffer: i64) i64 = {
+	let l_currentFont: i64 = p_currentFont;
+	let l_convertedTextSize: i64 = p_convertedTextSize;
+	let l_longestDimensionTotalPixels: i64 = p_longestDimensionTotalPixels;
+	let l_stringBuffer: i64 = p_stringBuffer;
+	return 0;
+};
+

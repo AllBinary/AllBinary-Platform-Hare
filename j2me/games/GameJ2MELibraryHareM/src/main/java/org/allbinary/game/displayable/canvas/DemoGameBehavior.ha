@@ -1,0 +1,111 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass DemoGameBehavior extends Object
+// jfield DemoGameBehavior logUtil
+let DemoGameBehavior__sinit: i64 = 0;
+let DemoGameBehavior__sv_instance: i64 = 0;
+fn DemoGameBehavior__sget_instance() i64 = {
+	DemoGameBehavior__clinit();
+	return DemoGameBehavior__sv_instance;
+};
+fn DemoGameBehavior__sset_instance(v: i64) i64 = {
+	DemoGameBehavior__clinit();
+	DemoGameBehavior__sv_instance = v;
+	return v;
+};
+fn DemoGameBehavior__clinit() i64 = {
+	if ((DemoGameBehavior__sinit != 0)) {
+		return 0;
+	};
+	DemoGameBehavior__sinit = 1;
+	Object__clinit();
+	DemoGameBehavior__sv_instance = DemoGameBehavior__new_0();
+	return 0;
+};
+fn DemoGameBehavior__initFields(this: i64) i64 = {
+	DemoGameBehavior__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn DemoGameBehavior__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return DemoGameBehavior__initFields(this);
+};
+fn DemoGameBehavior__new_0() i64 = {
+	DemoGameBehavior__clinit();
+	let this: i64 = jnew(jcid_DemoGameBehavior, jsize_DemoGameBehavior);
+	DemoGameBehavior__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn DemoGameBehavior__s_getInstance_0() i64 = {
+	DemoGameBehavior__clinit();
+	return DemoGameBehavior__sget_instance();
+};
+fn DemoGameBehavior__m_init_0(this: i64) i64 = {
+	return 0;
+};
+fn DemoGameBehavior__m_pause_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_unPause_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_updateTouch_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn DemoGameBehavior__m_setGameState_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_updateEndGameProcessor_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_buildGame_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	return 0;
+};
+fn DemoGameBehavior__m_run_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_putF_3__hSOS(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this: i64, p_abeClientInformation: i64, p_allBinaryGameCanvas: i64, p_name: i64, p_score: i64, p_autoSubmit: i64, p_isLast: i64) i64 = {
+	let l_abeClientInformation: i64 = p_abeClientInformation;
+	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
+	let l_name: i64 = p_name;
+	let l_score: i64 = p_score;
+	let l_autoSubmit: i64 = p_autoSubmit;
+	let l_isLast: i64 = p_isLast;
+	return 0;
+};
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLVUtil extends OpenGLVUtilBase
+let OpenGLVUtil__sinit: i64 = 0;
+let OpenGLVUtil__sv_instance: i64 = 0;
+fn OpenGLVUtil__sget_instance() i64 = {
+	OpenGLVUtil__clinit();
+	return OpenGLVUtil__sv_instance;
+};
+fn OpenGLVUtil__sset_instance(v: i64) i64 = {
+	OpenGLVUtil__clinit();
+	OpenGLVUtil__sv_instance = v;
+	return v;
+};
+fn OpenGLVUtil__clinit() i64 = {
+	if ((OpenGLVUtil__sinit != 0)) {
+		return 0;
+	};
+	OpenGLVUtil__sinit = 1;
+	OpenGLVUtilBase__clinit();
+	OpenGLVUtil__sv_instance = OpenGLVUtil__new_0();
+	return 0;
+};
+fn OpenGLVUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn OpenGLVUtil__init_0(this: i64) i64 = {
+	OpenGLVUtilBase__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return OpenGLVUtil__initFields(this);
+};
+fn OpenGLVUtil__new_0() i64 = {
+	OpenGLVUtil__clinit();
+	let this: i64 = jnew(jcid_OpenGLVUtil, jsize_OpenGLVUtil);
+	OpenGLVUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn OpenGLVUtil__s_getInstance_0() i64 = {
+	OpenGLVUtil__clinit();
+	return OpenGLVUtil__sget_instance();
+};
+

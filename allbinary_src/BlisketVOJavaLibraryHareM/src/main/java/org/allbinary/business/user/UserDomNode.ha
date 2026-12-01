@@ -1,0 +1,65 @@
+// jpackage org.allbinary.business.user
+// jclass UserDomNode extends Object implements DomNodeInterface
+// jfield UserDomNode dataMappingInterface
+let UserDomNode__sinit: i64 = 0;
+fn UserDomNode__clinit() i64 = {
+	if ((UserDomNode__sinit != 0)) {
+		return 0;
+	};
+	UserDomNode__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn UserDomNode__initFields(this: i64) i64 = {
+	return 0;
+};
+fn UserDomNode__init_1(this: i64, p_dataMappingInterface: i64) i64 = {
+	let l_dataMappingInterface: i64 = p_dataMappingInterface;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	UserDomNode__initFields(this);
+	UserDomNode__uset_dataMappingInterface(this, l_dataMappingInterface);
+	return 0;
+};
+fn UserDomNode__new_1(p_dataMappingInterface: i64) i64 = {
+	UserDomNode__clinit();
+	let this: i64 = jnew(jcid_UserDomNode, jsize_UserDomNode);
+	UserDomNode__init_1(this, p_dataMappingInterface);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn UserDomNode__m_toXmlNode_1__pO(this: i64, p_document: i64) i64 = {
+	let l_document: i64 = p_document;
+	let l_EMPTY_STRING: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_hashMap: i64 = jm_toHashMap_0(UserDomNode__uget_dataMappingInterface(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_EMPTY_STRING);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0()), l_EMPTY_STRING);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_hashMap, UserData__sget_PASSWORD(), l_EMPTY_STRING);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap);
+};
+fn UserDomNode__m_toXmlDoc_0(this: i64) i64 = {
+	return 0;
+};
+fn UserDomNode__m_view_0(this: i64) i64 = {
+	return 0;
+};
+

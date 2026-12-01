@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPHare</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPHare</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryHareM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryHareM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryHareM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryHareM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryHareM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryHareM</module>-->
+        <module>../j2me/PCResourceLibraryHareM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryHareM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryHareM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryHareM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryHareM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryHareM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,30 @@
+// jclass BooleanTest extends Object
+let BooleanTest__sinit: i64 = 0;
+fn BooleanTest__clinit() i64 = {
+	if ((BooleanTest__sinit != 0)) {
+		return 0;
+	};
+	BooleanTest__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn BooleanTest__initFields(this: i64) i64 = {
+	return 0;
+};
+fn BooleanTest__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return BooleanTest__initFields(this);
+};
+fn BooleanTest__new_0() i64 = {
+	BooleanTest__clinit();
+	let this: i64 = jnew(jcid_BooleanTest, jsize_BooleanTest);
+	BooleanTest__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

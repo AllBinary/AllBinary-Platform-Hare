@@ -1,0 +1,53 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass LockedUtil extends Object implements LockedUtilInterface
+let LockedUtil__sinit: i64 = 0;
+let LockedUtil__sv_instance: i64 = 0;
+fn LockedUtil__sget_instance() i64 = {
+	LockedUtil__clinit();
+	return LockedUtil__sv_instance;
+};
+fn LockedUtil__sset_instance(v: i64) i64 = {
+	LockedUtil__clinit();
+	LockedUtil__sv_instance = v;
+	return v;
+};
+fn LockedUtil__clinit() i64 = {
+	if ((LockedUtil__sinit != 0)) {
+		return 0;
+	};
+	LockedUtil__sinit = 1;
+	Object__clinit();
+	LockedUtil__sv_instance = LockedUtil__new_0();
+	return 0;
+};
+fn LockedUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn LockedUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return LockedUtil__initFields(this);
+};
+fn LockedUtil__new_0() i64 = {
+	LockedUtil__clinit();
+	let this: i64 = jnew(jcid_LockedUtil, jsize_LockedUtil);
+	LockedUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn LockedUtil__s_getInstance_0() i64 = {
+	LockedUtil__clinit();
+	return LockedUtil__sget_instance();
+};
+fn LockedUtil__m_isLocked_0(this: i64) i64 = {
+	return 0;
+};
+fn LockedUtil__m_isLockedFeature_1__pO(this: i64, p_lockableFeatrue: i64) i64 = {
+	let l_lockableFeatrue: i64 = p_lockableFeatrue;
+	return 0;
+};
+

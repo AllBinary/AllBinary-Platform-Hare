@@ -1,0 +1,43 @@
+// jpackage org.allbinary.input.automation.module.generic.configuration.profile
+// jclass GenericProfileDataWorkerData extends Object
+let GenericProfileDataWorkerData__sinit: i64 = 0;
+let GenericProfileDataWorkerData__sv_NAME: i64 = 0;
+fn GenericProfileDataWorkerData__sget_NAME() i64 = {
+	GenericProfileDataWorkerData__clinit();
+	return GenericProfileDataWorkerData__sv_NAME;
+};
+fn GenericProfileDataWorkerData__sset_NAME(v: i64) i64 = {
+	GenericProfileDataWorkerData__clinit();
+	GenericProfileDataWorkerData__sv_NAME = v;
+	return v;
+};
+fn GenericProfileDataWorkerData__clinit() i64 = {
+	if ((GenericProfileDataWorkerData__sinit != 0)) {
+		return 0;
+	};
+	GenericProfileDataWorkerData__sinit = 1;
+	Object__clinit();
+	GenericProfileDataWorkerData__sv_NAME = jr_str("GENERIC_PROFILE_DATA_WORKER_NAME");
+	return 0;
+};
+fn GenericProfileDataWorkerData__initFields(this: i64) i64 = {
+	return 0;
+};
+fn GenericProfileDataWorkerData__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	GenericProfileDataWorkerData__initFields(this);
+	return 0;
+};
+fn GenericProfileDataWorkerData__new_0() i64 = {
+	GenericProfileDataWorkerData__clinit();
+	let this: i64 = jnew(jcid_GenericProfileDataWorkerData, jsize_GenericProfileDataWorkerData);
+	GenericProfileDataWorkerData__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

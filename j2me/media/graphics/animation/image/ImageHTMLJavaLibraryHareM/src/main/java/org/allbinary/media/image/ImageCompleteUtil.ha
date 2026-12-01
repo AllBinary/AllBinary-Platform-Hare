@@ -1,0 +1,142 @@
+// jpackage org.allbinary.media.image
+// jclass ImageCompleteUtil extends Object
+// jfield ImageCompleteUtil timeDelayHelper allTimeDelayHelper
+let ImageCompleteUtil__sinit: i64 = 0;
+let ImageCompleteUtil__sv_instance: i64 = 0;
+fn ImageCompleteUtil__sget_instance() i64 = {
+	ImageCompleteUtil__clinit();
+	return ImageCompleteUtil__sv_instance;
+};
+fn ImageCompleteUtil__sset_instance(v: i64) i64 = {
+	ImageCompleteUtil__clinit();
+	ImageCompleteUtil__sv_instance = v;
+	return v;
+};
+fn ImageCompleteUtil__clinit() i64 = {
+	if ((ImageCompleteUtil__sinit != 0)) {
+		return 0;
+	};
+	ImageCompleteUtil__sinit = 1;
+	Object__clinit();
+	ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0();
+	return 0;
+};
+fn ImageCompleteUtil__initFields(this: i64) i64 = {
+	ImageCompleteUtil__uset_timeDelayHelper(this, TimeDelayHelper__new_1(18000));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ImageCompleteUtil__uset_allTimeDelayHelper(this, TimeDelayHelper__new_1(120000));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn ImageCompleteUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ImageCompleteUtil__initFields(this);
+};
+fn ImageCompleteUtil__new_0() i64 = {
+	ImageCompleteUtil__clinit();
+	let this: i64 = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil);
+	ImageCompleteUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ImageCompleteUtil__s_getInstance_0() i64 = {
+	ImageCompleteUtil__clinit();
+	return ImageCompleteUtil__sget_instance();
+};
+fn ImageCompleteUtil__m_waitForImage_2__pOS(this: i64, p_image: i64, p_name: i64) i64 = {
+	let l_image: i64 = p_image;
+	let l_name: i64 = p_name;
+	jm_setStartTime_0(ImageCompleteUtil__uget_timeDelayHelper(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_waitForATime_3__hOSO(this, l_image, l_name, ImageCompleteUtil__uget_timeDelayHelper(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn ImageCompleteUtil__m_isReady_3__pOSO(this: i64, p_image: i64, p_name: i64, p_timeDelayHelper: i64) i64 = {
+	let l_image: i64 = p_image;
+	let l_name: i64 = p_name;
+	let l_timeDelayHelper: i64 = p_timeDelayHelper;
+	let l_playnImage: i64 = l_image;
+	if (jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0))))))) {
+		if (jt(jm_isTime_0(l_timeDelayHelper))) {
+			jthrow(Exception__new_1(jr_concat(jr_str("isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		return 0;
+	};
+	return 1;
+};
+fn ImageCompleteUtil__m_waitForATime_3__pOSO(this: i64, p_image: i64, p_name: i64, p_timeDelayHelper: i64) i64 = {
+	let l_image: i64 = p_image;
+	let l_name: i64 = p_name;
+	let l_timeDelayHelper: i64 = p_timeDelayHelper;
+	let l_playnImage: i64 = l_image;
+	for (jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0))))))) {
+		if (jt(jm_isTime_0(l_timeDelayHelper))) {
+			jthrow(Exception__new_1(jr_concat(jr_str("waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: "), l_name)));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn ImageCompleteUtil__m_waitForAll_0(this: i64) i64 = {
+	jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_hashtable: i64 = jm_getHashtable_0(GameFeatureImageCacheFactory__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_size: i64 = jr_alen(l_objectArray);
+	PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Total: "), jr_strOfLong(l_size)), this, jr_str("waitForAll"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	{
+		let l_index: i64 = 0;
+		let jfirst_N72891: bool = true;
+		for (true) {
+			if ((!jfirst_N72891)) {
+				l_index = ji((l_index + 1));
+			};
+			jfirst_N72891 = false;
+			if ((!jt(jb((l_index < l_size))))) {
+				break;
+			};
+			jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+

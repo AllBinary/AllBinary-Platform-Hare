@@ -1,0 +1,50 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass ClientInformationFactory extends Object
+let ClientInformationFactory__sinit: i64 = 0;
+fn ClientInformationFactory__clinit() i64 = {
+	if ((ClientInformationFactory__sinit != 0)) {
+		return 0;
+	};
+	ClientInformationFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn ClientInformationFactory__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ClientInformationFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ClientInformationFactory__initFields(this);
+};
+fn ClientInformationFactory__new_0() i64 = {
+	ClientInformationFactory__clinit();
+	let this: i64 = jnew(jcid_ClientInformationFactory, jsize_ClientInformationFactory);
+	ClientInformationFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ClientInformationFactory__m_getInstance_0(this: i64) i64 = {
+	let l_logUtil: i64 = LogUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_stringUtil: i64 = StringUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ClientInformation__new_4(jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil));
+};
+

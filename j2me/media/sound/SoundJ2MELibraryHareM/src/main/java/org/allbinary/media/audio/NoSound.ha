@@ -1,0 +1,51 @@
+// jpackage org.allbinary.media.audio
+// jclass NoSound extends Sound
+let NoSound__sinit: i64 = 0;
+let NoSound__sv_instance: i64 = 0;
+fn NoSound__sget_instance() i64 = {
+	NoSound__clinit();
+	return NoSound__sv_instance;
+};
+fn NoSound__sset_instance(v: i64) i64 = {
+	NoSound__clinit();
+	NoSound__sv_instance = v;
+	return v;
+};
+fn NoSound__clinit() i64 = {
+	if ((NoSound__sinit != 0)) {
+		return 0;
+	};
+	NoSound__sinit = 1;
+	Sound__clinit();
+	NoSound__sv_instance = NoSound__new_0();
+	return 0;
+};
+fn NoSound__initFields(this: i64) i64 = {
+	return 0;
+};
+fn NoSound__s_getInstance_0() i64 = {
+	NoSound__clinit();
+	return NoSound__sget_instance();
+};
+fn NoSound__init_0(this: i64) i64 = {
+	Sound__init_1(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	NoSound__initFields(this);
+	jm_setPlayerP_1__hU(this, NoPlayer__sget_NO_PLAYER());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn NoSound__new_0() i64 = {
+	NoSound__clinit();
+	let this: i64 = jnew(jcid_NoSound, jsize_NoSound);
+	NoSound__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

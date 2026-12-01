@@ -1,0 +1,55 @@
+// jpackage org.allbinary.logic.io.file.directory
+// jclass DirectoryFileVisitor extends Object implements VisitorInterface FileFilter
+let DirectoryFileVisitor__sinit: i64 = 0;
+fn DirectoryFileVisitor__clinit() i64 = {
+	if ((DirectoryFileVisitor__sinit != 0)) {
+		return 0;
+	};
+	DirectoryFileVisitor__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn DirectoryFileVisitor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn DirectoryFileVisitor__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	DirectoryFileVisitor__initFields(this);
+	return 0;
+};
+fn DirectoryFileVisitor__new_0() i64 = {
+	DirectoryFileVisitor__clinit();
+	let this: i64 = jnew(jcid_DirectoryFileVisitor, jsize_DirectoryFileVisitor);
+	DirectoryFileVisitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn DirectoryFileVisitor__m_accept_1__pO(this: i64, p_arg0: i64) i64 = {
+	let l_arg0: i64 = p_arg0;
+	return jm_booleanValue_0((jm_visit_1__hO(this, l_arg0)));
+};
+fn DirectoryFileVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+	let l_anyType: i64 = p_anyType;
+	let l_file: i64 = l_anyType;
+	let l_index: i64 = 1;
+	let l_aFile: i64 = jm_getParentFile_0(l_file);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	for (jt(jb(((jasg(&l_aFile, jm_getParentFile_0(l_aFile))) != 0)))) {
+		l_index = ji((l_index + 1));
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jb((jt(jm_isDirectory_0(l_file)) && jt(jb((l_index < 5))))))) {
+		return 1;
+	};
+	return 0;
+};
+

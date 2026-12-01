@@ -1,0 +1,38 @@
+// jpackage org.allbinary.game.layer.pickup
+// jclass PickedUpLayerType extends Object
+// jfield PickedUpLayerType name
+let PickedUpLayerType__sinit: i64 = 0;
+fn PickedUpLayerType__clinit() i64 = {
+	if ((PickedUpLayerType__sinit != 0)) {
+		return 0;
+	};
+	PickedUpLayerType__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn PickedUpLayerType__initFields(this: i64) i64 = {
+	return 0;
+};
+fn PickedUpLayerType__init_1(this: i64, p_name: i64) i64 = {
+	let l_name: i64 = p_name;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	PickedUpLayerType__initFields(this);
+	PickedUpLayerType__uset_name(this, l_name);
+	return 0;
+};
+fn PickedUpLayerType__new_1(p_name: i64) i64 = {
+	PickedUpLayerType__clinit();
+	let this: i64 = jnew(jcid_PickedUpLayerType, jsize_PickedUpLayerType);
+	PickedUpLayerType__init_1(this, p_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn PickedUpLayerType__m_toString_0(this: i64) i64 = {
+	return PickedUpLayerType__uget_name(this);
+};
+

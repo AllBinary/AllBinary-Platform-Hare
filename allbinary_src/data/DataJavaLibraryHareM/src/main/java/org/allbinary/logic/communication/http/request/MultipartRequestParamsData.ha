@@ -1,0 +1,43 @@
+// jpackage org.allbinary.logic.communication.http.request
+// jclass MultipartRequestParamsData extends Object
+let MultipartRequestParamsData__sinit: i64 = 0;
+let MultipartRequestParamsData__sv_HASHMAP: i64 = 0;
+fn MultipartRequestParamsData__sget_HASHMAP() i64 = {
+	MultipartRequestParamsData__clinit();
+	return MultipartRequestParamsData__sv_HASHMAP;
+};
+fn MultipartRequestParamsData__sset_HASHMAP(v: i64) i64 = {
+	MultipartRequestParamsData__clinit();
+	MultipartRequestParamsData__sv_HASHMAP = v;
+	return v;
+};
+fn MultipartRequestParamsData__clinit() i64 = {
+	if ((MultipartRequestParamsData__sinit != 0)) {
+		return 0;
+	};
+	MultipartRequestParamsData__sinit = 1;
+	Object__clinit();
+	MultipartRequestParamsData__sv_HASHMAP = jr_str("MULTIPART_REQUEST_HASHMAP");
+	return 0;
+};
+fn MultipartRequestParamsData__initFields(this: i64) i64 = {
+	return 0;
+};
+fn MultipartRequestParamsData__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	MultipartRequestParamsData__initFields(this);
+	return 0;
+};
+fn MultipartRequestParamsData__new_0() i64 = {
+	MultipartRequestParamsData__clinit();
+	let this: i64 = jnew(jcid_MultipartRequestParamsData, jsize_MultipartRequestParamsData);
+	MultipartRequestParamsData__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

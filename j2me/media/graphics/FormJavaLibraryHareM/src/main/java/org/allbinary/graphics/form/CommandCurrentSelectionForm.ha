@@ -1,0 +1,423 @@
+// jpackage org.allbinary.graphics.form
+// jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
+// jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
+let CommandCurrentSelectionForm__sinit: i64 = 0;
+fn CommandCurrentSelectionForm__clinit() i64 = {
+	if ((CommandCurrentSelectionForm__sinit != 0)) {
+		return 0;
+	};
+	CommandCurrentSelectionForm__sinit = 1;
+	ScrollCurrentSelectionForm__clinit();
+	return 0;
+};
+fn CommandCurrentSelectionForm__initFields(this: i64) i64 = {
+	CommandCurrentSelectionForm__uset_selectedAnimationArray(this, jr_newArray(16));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	CommandCurrentSelectionForm__uset_unSelectedAnimationArray(this, jr_newArray(16));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__init_6(this: i64, p_title: i64, p_items: i64, p_border: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 = {
+	let l_title: i64 = p_title;
+	let l_items: i64 = p_items;
+	let l_border: i64 = p_border;
+	let l_moveForSmallScreen: i64 = p_moveForSmallScreen;
+	let l_backgroundBasicColor: i64 = p_backgroundBasicColor;
+	let l_foregroundBasicColor: i64 = p_foregroundBasicColor;
+	ScrollCurrentSelectionForm__init_8(this, l_title, l_items, ItemPaintableFactory__s_getInstance_0(), l_border, ((-3)), l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	CommandCurrentSelectionForm__initFields(this);
+	jm_initAnimations_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_addAll_1__hA(this, l_items);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__new_6(p_title: i64, p_items: i64, p_border: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 = {
+	CommandCurrentSelectionForm__clinit();
+	let this: i64 = jnew(jcid_CommandCurrentSelectionForm, jsize_CommandCurrentSelectionForm);
+	CommandCurrentSelectionForm__init_6(this, p_title, p_items, p_border, p_moveForSmallScreen, p_backgroundBasicColor, p_foregroundBasicColor);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_initAnimations_0(this: i64) i64 = {
+	let l_nullAnimation: i64 = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	{
+		let l_index: i64 = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
+		let jfirst_N75324: bool = true;
+		for (true) {
+			jfirst_N75324 = false;
+			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
+				break;
+			};
+			jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation);
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	{
+		let l_index_d1: i64 = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
+		let jfirst_N75438: bool = true;
+		for (true) {
+			jfirst_N75438 = false;
+			if ((!jt(jb((jr_predec(&l_index_d1) >= 0))))) {
+				break;
+			};
+			jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index_d1, l_nullAnimation);
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_addAll_1__pA(this: i64, p_items: i64) i64 = {
+	let l_items: i64 = p_items;
+	{
+		let l_index: i64 = jr_alen(l_items);
+		let jfirst_N75577: bool = true;
+		for (true) {
+			jfirst_N75577 = false;
+			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
+				break;
+			};
+			jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_addAt_2__pIO(this: i64, p_index: i64, p_item: i64) i64 = {
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_basicColorFactory: i64 = BasicColorFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_buttonColor: i64 = jgetf_TRANSPARENT_GREY(l_basicColorFactory);
+	let l_selectedButtonColor: i64 = jgetf_TRANSPARENT_RED(l_basicColorFactory);
+	let l_width: i64 = jm_getMinimumWidth_0(l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_height: i64 = jm_getMinimumHeight_0(l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_adjustedBorder: i64 = 3;
+	let l_offset: i64 = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
+	let l_rectWidth: i64 = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
+	let l_rectHeight: i64 = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
+	if (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0()))))) {
+		jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, RectangleAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_selectedButtonColor));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, RectangleFilledAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_selectedButtonColor));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	l_adjustedBorder = 4;
+	if (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0()))))) {
+		jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, RectangleAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_buttonColor));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, RectangleFilledAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_buttonColor));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_updateAll_2__pOA(this: i64, p_graphics: i64, p_items: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	let l_items: i64 = p_items;
+	{
+		let l_index: i64 = jr_alen(l_items);
+		let jfirst_N76762: bool = true;
+		for (true) {
+			jfirst_N76762 = false;
+			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
+				break;
+			};
+			jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics);
+			if ((jexc != 0)) {
+				break;
+			};
+			jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index));
+			if ((jexc != 0)) {
+				break;
+			};
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_updateAt_2__pIO(this: i64, p_index: i64, p_item: i64) i64 = {
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_basicColorFactory: i64 = BasicColorFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_buttonColor: i64 = jgetf_TRANSPARENT_GREY(l_basicColorFactory);
+	let l_selectedButtonColor: i64 = jgetf_TRANSPARENT_RED(l_basicColorFactory);
+	let l_width: i64 = jm_getMinimumWidth_0(l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_height: i64 = jm_getMinimumHeight_0(l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_adjustedBorder: i64 = 3;
+	let l_offset: i64 = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
+	let l_rectWidth: i64 = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
+	let l_rectHeight: i64 = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
+	if (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0()))))) {
+		let l_rectangleAdjustedAnimation: i64 = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setWidth_1__hI(l_rectangleAdjustedAnimation, l_rectWidth);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setHeight_1__hI(l_rectangleAdjustedAnimation, l_rectHeight);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		let l_rectangleAdjustedAnimation_d1: i64 = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d1, l_rectWidth);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d1, l_rectHeight);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d1, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d1, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d1, l_selectedButtonColor);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	l_adjustedBorder = 4;
+	if (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0()))))) {
+		let l_rectangleAdjustedAnimation_d2: i64 = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d2, l_rectWidth);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d2, l_rectHeight);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d2, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d2, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d2, l_buttonColor);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	} else {
+		let l_rectangleAdjustedAnimation_d3: i64 = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setWidth_1__hI(l_rectangleAdjustedAnimation_d3, l_rectWidth);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setHeight_1__hI(l_rectangleAdjustedAnimation_d3, l_rectHeight);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetX_1__hI(l_rectangleAdjustedAnimation_d3, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setOffsetY_1__hI(l_rectangleAdjustedAnimation_d3, l_offset);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation_d3, l_buttonColor);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_getSelectedCommand_0(this: i64) i64 = {
+	let l_index: i64 = ScrollCurrentSelectionForm__m_getSelectedIndex_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_commandTextItem: i64 = jm_get_1__hI(this, l_index);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return jm_getCommand_0(l_commandTextItem);
+};
+fn CommandCurrentSelectionForm__m_append_1__pO(this: i64, p_item: i64) i64 = {
+	let l_item: i64 = p_item;
+	let l_result: i64 = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_addAt_2__hIO(this, l_result, l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_result;
+};
+fn CommandCurrentSelectionForm__m_delete_1__pI(this: i64, p_itemNum: i64) i64 = {
+	let l_itemNum: i64 = p_itemNum;
+	ScrollCurrentSelectionForm__m_delete_1__hI(this, l_itemNum);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_deleteAll_0(this: i64) i64 = {
+	jm_initAnimations_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ScrollCurrentSelectionForm__m_deleteAll_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_insert_2__pIO(this: i64, p_itemNum: i64, p_item: i64) i64 = {
+	let l_itemNum: i64 = p_itemNum;
+	let l_item: i64 = p_item;
+	ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_set_2__pIO(this: i64, p_itemNum: i64, p_item: i64) i64 = {
+	let l_itemNum: i64 = p_itemNum;
+	let l_item: i64 = p_item;
+	ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_x: i64 = p_x;
+	let l_y: i64 = p_y;
+	jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+};
+fn CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_x: i64, p_y: i64) i64 = {
+	let l_graphics: i64 = p_graphics;
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_x: i64 = p_x;
+	let l_y: i64 = p_y;
+	jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+};
+

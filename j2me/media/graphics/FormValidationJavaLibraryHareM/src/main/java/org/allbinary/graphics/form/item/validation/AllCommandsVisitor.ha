@@ -1,0 +1,36 @@
+// jpackage org.allbinary.graphics.form.item.validation
+// jclass AllCommandsVisitor extends Visitor
+let AllCommandsVisitor__sinit: i64 = 0;
+fn AllCommandsVisitor__clinit() i64 = {
+	if ((AllCommandsVisitor__sinit != 0)) {
+		return 0;
+	};
+	AllCommandsVisitor__sinit = 1;
+	Visitor__clinit();
+	return 0;
+};
+fn AllCommandsVisitor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn AllCommandsVisitor__init_0(this: i64) i64 = {
+	Visitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	AllCommandsVisitor__initFields(this);
+	return 0;
+};
+fn AllCommandsVisitor__new_0() i64 = {
+	AllCommandsVisitor__clinit();
+	let this: i64 = jnew(jcid_AllCommandsVisitor, jsize_AllCommandsVisitor);
+	AllCommandsVisitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn AllCommandsVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+	let l_anyType: i64 = p_anyType;
+	return jgetf_TRUE(BooleanFactory__s_getInstance_0());
+};
+

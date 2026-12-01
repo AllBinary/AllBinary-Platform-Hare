@@ -1,0 +1,99 @@
+// jpackage org.allbinary.media.image
+// jclass ImageRotationUtil extends Object
+let ImageRotationUtil__sinit: i64 = 0;
+let ImageRotationUtil__sv_instance: i64 = 0;
+fn ImageRotationUtil__sget_instance() i64 = {
+	ImageRotationUtil__clinit();
+	return ImageRotationUtil__sv_instance;
+};
+fn ImageRotationUtil__sset_instance(v: i64) i64 = {
+	ImageRotationUtil__clinit();
+	ImageRotationUtil__sv_instance = v;
+	return v;
+};
+fn ImageRotationUtil__clinit() i64 = {
+	if ((ImageRotationUtil__sinit != 0)) {
+		return 0;
+	};
+	ImageRotationUtil__sinit = 1;
+	Object__clinit();
+	ImageRotationUtil__sv_instance = ImageRotationUtil__new_0();
+	return 0;
+};
+fn ImageRotationUtil__initFields(this: i64) i64 = {
+	return 0;
+};
+fn ImageRotationUtil__s_getInstance_0() i64 = {
+	ImageRotationUtil__clinit();
+	return ImageRotationUtil__sget_instance();
+};
+fn ImageRotationUtil__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	ImageRotationUtil__initFields(this);
+	return 0;
+};
+fn ImageRotationUtil__new_0() i64 = {
+	ImageRotationUtil__clinit();
+	let this: i64 = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
+	ImageRotationUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn ImageRotationUtil__m_createRotatedImage_2__pOI(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) i64 = {
+	let l_originalImage: i64 = p_originalImage;
+	let l_rotationInDegrees: i64 = p_rotationInDegrees;
+	let l_image: i64 = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jm_isMutable_0(l_image))) {
+		let l_originalPlayNImage: i64 = 0;
+		if (jt(jm_isMutable_0(l_originalImage))) {
+			let l_originalHTMLImage: i64 = l_originalImage;
+			l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
+			if ((jexc != 0)) {
+				return 0;
+			};
+		} else {
+			let l_originalHTMLImage_d1: i64 = l_originalImage;
+			l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage_d1);
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		let l_htmlImage: i64 = l_image;
+		let l_canvasImage: i64 = jm_getImage_0(l_htmlImage);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		let l_canvasSurface: i64 = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_translate_2__hUU(l_canvasSurface, jidiv(jm_width_0(l_originalPlayNImage), 2), jidiv(jm_height_0(l_originalPlayNImage), 2));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_rotate_1__hD(l_canvasSurface, jd2f(Math__s_toRadians_1(jl2d(l_rotationInDegrees))));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_drawImage_3__hOUU(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2));
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return l_image;
+	} else {
+		jthrow(Exception__new_1(jr_str("Not Mutable")));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return 0;
+};
+

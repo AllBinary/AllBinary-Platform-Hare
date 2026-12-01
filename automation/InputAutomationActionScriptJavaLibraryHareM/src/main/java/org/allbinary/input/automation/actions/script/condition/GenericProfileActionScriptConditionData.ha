@@ -1,0 +1,43 @@
+// jpackage org.allbinary.input.automation.actions.script.condition
+// jclass GenericProfileActionScriptConditionData extends Object
+let GenericProfileActionScriptConditionData__sinit: i64 = 0;
+let GenericProfileActionScriptConditionData__sv_NAME: i64 = 0;
+fn GenericProfileActionScriptConditionData__sget_NAME() i64 = {
+	GenericProfileActionScriptConditionData__clinit();
+	return GenericProfileActionScriptConditionData__sv_NAME;
+};
+fn GenericProfileActionScriptConditionData__sset_NAME(v: i64) i64 = {
+	GenericProfileActionScriptConditionData__clinit();
+	GenericProfileActionScriptConditionData__sv_NAME = v;
+	return v;
+};
+fn GenericProfileActionScriptConditionData__clinit() i64 = {
+	if ((GenericProfileActionScriptConditionData__sinit != 0)) {
+		return 0;
+	};
+	GenericProfileActionScriptConditionData__sinit = 1;
+	Object__clinit();
+	GenericProfileActionScriptConditionData__sv_NAME = jr_str("GENERIC_CONFIGURATION_PROFILE_ACTION_IF_NAME");
+	return 0;
+};
+fn GenericProfileActionScriptConditionData__initFields(this: i64) i64 = {
+	return 0;
+};
+fn GenericProfileActionScriptConditionData__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	GenericProfileActionScriptConditionData__initFields(this);
+	return 0;
+};
+fn GenericProfileActionScriptConditionData__new_0() i64 = {
+	GenericProfileActionScriptConditionData__clinit();
+	let this: i64 = jnew(jcid_GenericProfileActionScriptConditionData, jsize_GenericProfileActionScriptConditionData);
+	GenericProfileActionScriptConditionData__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.tick
+// jclass TickableLayerProcessor extends LayerProcessor
+let TickableLayerProcessor__sinit: i64 = 0;
+fn TickableLayerProcessor__clinit() i64 = {
+	if ((TickableLayerProcessor__sinit != 0)) {
+		return 0;
+	};
+	TickableLayerProcessor__sinit = 1;
+	LayerProcessor__clinit();
+	return 0;
+};
+fn TickableLayerProcessor__initFields(this: i64) i64 = {
+	return 0;
+};
+fn TickableLayerProcessor__init_0(this: i64) i64 = {
+	LayerProcessor__init_1(this, TickableLayerManager__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	TickableLayerProcessor__initFields(this);
+	return 0;
+};
+fn TickableLayerProcessor__new_0() i64 = {
+	TickableLayerProcessor__clinit();
+	let this: i64 = jnew(jcid_TickableLayerProcessor, jsize_TickableLayerProcessor);
+	TickableLayerProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn TickableLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 = {
+	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
+	let l_layerInterface: i64 = p_layerInterface;
+	let l_index: i64 = p_index;
+	let l_tickableInterface: i64 = l_layerInterface;
+	jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn TickableLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 = {
+	let l_layerInterface: i64 = p_layerInterface;
+	if (jt(jm_implmentsTickableInterface_0(l_layerInterface))) {
+		return 1;
+	} else {
+		return 0;
+	};
+};
+

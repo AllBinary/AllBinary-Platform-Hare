@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMHare</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMHare</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryHareM</module>
+        <module>../TempBaseJavaLibraryHareM</module>
+        
+        <module>../../allbinary_src/LogHareM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcHareM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryHareM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryHareM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryHareM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryHareM</module>
+
+        <module>../ExceptionHTMLJavaLibraryHareM</module>
+        <module>../J2MEExceptionLibraryHareM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryHareM</module>
+        <module>../J2MEUtilJavaLibraryHareM</module>
+        <module>../J2MEColorJavaLibraryHareM</module>
+        <module>../EventJ2MELibraryHareM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryHareM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryHareM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryHareM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryHareM</module>-->
+        <module>../logging/LoggingNoneHareM</module>
+        <module>../logging/LoggingJ2MEAllHareM</module>
+        <module>../logging/LoggingJ2MEExceptionHareM</module>
+        <!--<module>../logging/LoggingAndroidAllHareM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionHareM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryHareM</module>
+        
+        <module>../lib/BaseMathLibraryHareM</module>
+        <module>../lib/BasicMathLibraryHareM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryHareM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryHareM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryHareM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryHareM</module>
+        <module>../time/TimeJavaLibraryHareM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryHareM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryHareM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryHareM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryHareM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryHareM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOHareM</module>
+
+        <module>../lib/TrigBaseLibraryHareM</module>
+
+    </modules>
+
+</project>
+

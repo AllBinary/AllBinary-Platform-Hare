@@ -1,0 +1,52 @@
+// jpackage org.allbinary.graphics.opengles
+// jclass OpenGLVUtilBase extends Object
+let OpenGLVUtilBase__sinit: i64 = 0;
+fn OpenGLVUtilBase__clinit() i64 = {
+	if ((OpenGLVUtilBase__sinit != 0)) {
+		return 0;
+	};
+	OpenGLVUtilBase__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn OpenGLVUtilBase__initFields(this: i64) i64 = {
+	return 0;
+};
+fn OpenGLVUtilBase__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return OpenGLVUtilBase__initFields(this);
+};
+fn OpenGLVUtilBase__new_0() i64 = {
+	OpenGLVUtilBase__clinit();
+	let this: i64 = jnew(jcid_OpenGLVUtilBase, jsize_OpenGLVUtilBase);
+	OpenGLVUtilBase__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
+	let l_gl: i64 = p_gl;
+	let l_target: i64 = p_target;
+	let l_pname: i64 = p_pname;
+	let l_param: i64 = p_param;
+	return 0;
+};
+fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
+	let l_gl: i64 = p_gl;
+	let l_target: i64 = p_target;
+	let l_pname: i64 = p_pname;
+	let l_param: i64 = p_param;
+	return 0;
+};
+fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) i64 = {
+	let l_gl: i64 = p_gl;
+	let l_textureId: i64 = p_textureId;
+	let l_target: i64 = p_target;
+	let l_generateMipMap: i64 = p_generateMipMap;
+	return 0;
+};
+

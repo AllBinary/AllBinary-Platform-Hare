@@ -1,0 +1,31 @@
+// jpackage org.allbinary.game.layer.behavior
+// jclass GameLayerBehavior extends Object
+let GameLayerBehavior__sinit: i64 = 0;
+fn GameLayerBehavior__clinit() i64 = {
+	if ((GameLayerBehavior__sinit != 0)) {
+		return 0;
+	};
+	GameLayerBehavior__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn GameLayerBehavior__initFields(this: i64) i64 = {
+	return 0;
+};
+fn GameLayerBehavior__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return GameLayerBehavior__initFields(this);
+};
+fn GameLayerBehavior__new_0() i64 = {
+	GameLayerBehavior__clinit();
+	let this: i64 = jnew(jcid_GameLayerBehavior, jsize_GameLayerBehavior);
+	GameLayerBehavior__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

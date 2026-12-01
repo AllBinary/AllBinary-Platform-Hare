@@ -1,0 +1,31 @@
+// jpackage org.allbinary.media.audio.music
+// jclass MusicService extends BaseMusicService
+let MusicService__sinit: i64 = 0;
+fn MusicService__clinit() i64 = {
+	if ((MusicService__sinit != 0)) {
+		return 0;
+	};
+	MusicService__sinit = 1;
+	BaseMusicService__clinit();
+	return 0;
+};
+fn MusicService__initFields(this: i64) i64 = {
+	return 0;
+};
+fn MusicService__init_0(this: i64) i64 = {
+	BaseMusicService__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return MusicService__initFields(this);
+};
+fn MusicService__new_0() i64 = {
+	MusicService__clinit();
+	let this: i64 = jnew(jcid_MusicService, jsize_MusicService);
+	MusicService__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+

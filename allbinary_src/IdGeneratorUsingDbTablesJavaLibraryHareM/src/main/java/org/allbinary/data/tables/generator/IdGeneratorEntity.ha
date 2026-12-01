@@ -1,0 +1,183 @@
+// jpackage org.allbinary.data.tables.generator
+// jclass IdGeneratorEntity extends AbSqlBean implements IdGeneratorEntityInterface
+// jfield IdGeneratorEntity logUtil tableName tableData NAME VALUE
+let IdGeneratorEntity__sinit: i64 = 0;
+fn IdGeneratorEntity__clinit() i64 = {
+	if ((IdGeneratorEntity__sinit != 0)) {
+		return 0;
+	};
+	IdGeneratorEntity__sinit = 1;
+	AbSqlBean__clinit();
+	return 0;
+};
+fn IdGeneratorEntity__initFields(this: i64) i64 = {
+	IdGeneratorEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IdGeneratorEntity__uset_tableName(this, jr_str("idgenerator"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IdGeneratorEntity__uset_NAME(this, jr_str("NAME"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IdGeneratorEntity__uset_VALUE(this, jr_str("VALUE"));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__init_0(this: i64) i64 = {
+	AbSqlBean__init_1(this, UserDbInitInfo__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	IdGeneratorEntity__initFields(this);
+	IdGeneratorEntity__uset_tableData(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CREATE_TABLE(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_tableName(this)), jgetf_START(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), IdGeneratorEntity__uget_VALUE(this)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_END(IdGeneratorEntity__uget_sqlStrings(this)))));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	AbSqlBean__m_setTableName_1__hS(this, IdGeneratorEntity__uget_tableName(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__new_0() i64 = {
+	IdGeneratorEntity__clinit();
+	let this: i64 = jnew(jcid_IdGeneratorEntity, jsize_IdGeneratorEntity);
+	IdGeneratorEntity__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn IdGeneratorEntity__m_get_1__pS(this: i64, p_name: i64) i64 = {
+	let l_name: i64 = p_name;
+	let l_keysAndValues: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_keysAndValues, IdGeneratorEntity__uget_NAME(this), l_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_hashMap: i64 = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	if (jt(jb((jm_compareTo_1__hS((jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this))), l_name) != 0)))) {
+		jthrow(Exception__new_1(jr_str("results do not match")));
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	let l_value: i64 = jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_VALUE(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return Long__s_parseLong_1__hS(l_value);
+};
+fn IdGeneratorEntity__m_insert_1__pO(this: i64, p_values: i64) i64 = {
+	let l_values: i64 = p_values;
+	for (true) {
+		AbSqlBean__m_insert_1__hO(this, l_values);
+		if ((jexc != 0)) {
+			break;
+		};
+		jm_putF_3__hSOU(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this));
+		if ((jexc != 0)) {
+			break;
+		};
+		break;
+	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		jm_put_4__hSOUU(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__m_delete_1__pS(this: i64, p_value: i64) i64 = {
+	let l_value: i64 = p_value;
+	for (true) {
+		AbSqlBean__m_deleteWhere_2__hSS(this, IdGeneratorEntity__uget_NAME(this), l_value);
+		if ((jexc != 0)) {
+			break;
+		};
+		jm_putF_3__hSOS(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)));
+		if ((jexc != 0)) {
+			break;
+		};
+		break;
+	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		jm_put_4__hSOSU(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__m_update_2__pSO(this: i64, p_name: i64, p_value: i64) i64 = {
+	let l_name: i64 = p_name;
+	let l_value: i64 = p_value;
+	let l_map: i64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_map, IdGeneratorEntity__uget_NAME(this), l_name);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_put_2__hSS(l_map, IdGeneratorEntity__uget_VALUE(this), jm_toString_0(l_value));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	jm_update_1__hO(this, l_map);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__m_update_1__pO(this: i64, p_hashMap: i64) i64 = {
+	let l_hashMap: i64 = p_hashMap;
+	AbSqlBean__m_updateWhere_3__hSOO(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn IdGeneratorEntity__m_createTable_0(this: i64) i64 = {
+	let l_returnStr: i64 = AbSqlBean__m_createTable_1__hS(this, IdGeneratorEntity__uget_tableData(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_returnStr;
+};
+fn IdGeneratorEntity__m_dropTable_0(this: i64) i64 = {
+	return AbSqlBean__m_dropTable_0(this);
+};
+fn IdGeneratorEntity__m_deleteWhere_2__pSS(this: i64, p_key: i64, p_value: i64) i64 = {
+	let l_key: i64 = p_key;
+	let l_value: i64 = p_value;
+	AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+

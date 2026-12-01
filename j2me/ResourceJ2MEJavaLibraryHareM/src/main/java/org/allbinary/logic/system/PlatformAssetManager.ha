@@ -1,0 +1,58 @@
+// jpackage org.allbinary.logic.system
+// jclass PlatformAssetManager extends Object
+let PlatformAssetManager__sinit: i64 = 0;
+let PlatformAssetManager__sv_instance: i64 = 0;
+fn PlatformAssetManager__sget_instance() i64 = {
+	PlatformAssetManager__clinit();
+	return PlatformAssetManager__sv_instance;
+};
+fn PlatformAssetManager__sset_instance(v: i64) i64 = {
+	PlatformAssetManager__clinit();
+	PlatformAssetManager__sv_instance = v;
+	return v;
+};
+fn PlatformAssetManager__clinit() i64 = {
+	if ((PlatformAssetManager__sinit != 0)) {
+		return 0;
+	};
+	PlatformAssetManager__sinit = 1;
+	Object__clinit();
+	PlatformAssetManager__sv_instance = PlatformAssetManager__new_0();
+	return 0;
+};
+fn PlatformAssetManager__initFields(this: i64) i64 = {
+	return 0;
+};
+fn PlatformAssetManager__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return PlatformAssetManager__initFields(this);
+};
+fn PlatformAssetManager__new_0() i64 = {
+	PlatformAssetManager__clinit();
+	let this: i64 = jnew(jcid_PlatformAssetManager, jsize_PlatformAssetManager);
+	PlatformAssetManager__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn PlatformAssetManager__s_getInstance_0() i64 = {
+	PlatformAssetManager__clinit();
+	return PlatformAssetManager__sget_instance();
+};
+fn PlatformAssetManager__m_getResourceAsStream_1__pS(this: i64, p_resource: i64) i64 = {
+	let l_resource: i64 = p_resource;
+	let l_resourceUtil: i64 = ResourceUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	};
+	let l_inputStream: i64 = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return l_inputStream;
+};
+

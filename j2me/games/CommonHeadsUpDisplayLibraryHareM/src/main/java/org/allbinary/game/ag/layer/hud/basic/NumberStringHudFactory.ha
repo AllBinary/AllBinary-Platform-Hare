@@ -1,0 +1,62 @@
+// jpackage org.allbinary.game.ag.layer.hud.basic
+// jclass NumberStringHudFactory extends Object
+// jfield NumberStringHudFactory NULL_NUMBER_STRING_HUD
+let NumberStringHudFactory__sinit: i64 = 0;
+let NumberStringHudFactory__sv_instance: i64 = 0;
+fn NumberStringHudFactory__sget_instance() i64 = {
+	NumberStringHudFactory__clinit();
+	return NumberStringHudFactory__sv_instance;
+};
+fn NumberStringHudFactory__sset_instance(v: i64) i64 = {
+	NumberStringHudFactory__clinit();
+	NumberStringHudFactory__sv_instance = v;
+	return v;
+};
+fn NumberStringHudFactory__clinit() i64 = {
+	if ((NumberStringHudFactory__sinit != 0)) {
+		return 0;
+	};
+	NumberStringHudFactory__sinit = 1;
+	Object__clinit();
+	NumberStringHudFactory__sv_instance = NullUtil__s_getInstance_0();
+	return 0;
+};
+fn NumberStringHudFactory__initFields(this: i64) i64 = {
+	NumberStringHudFactory__uset_NULL_NUMBER_STRING_HUD(this, jm_createHud_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn NumberStringHudFactory__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return NumberStringHudFactory__initFields(this);
+};
+fn NumberStringHudFactory__new_0() i64 = {
+	NumberStringHudFactory__clinit();
+	let this: i64 = jnew(jcid_NumberStringHudFactory, jsize_NumberStringHudFactory);
+	NumberStringHudFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn NumberStringHudFactory__s_getInstance_0() i64 = {
+	NumberStringHudFactory__clinit();
+	if (jt(jb((NumberStringHudFactory__sget_instance() == NullUtil__s_getInstance_0())))) {
+		NumberStringHudFactory__sset_instance(NumberStringHudFactory__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	return NumberStringHudFactory__sget_instance();
+};
+fn NumberStringHudFactory__m_createHud_0(this: i64) i64 = {
+	for (true) {
+		return NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+	};
+};
+

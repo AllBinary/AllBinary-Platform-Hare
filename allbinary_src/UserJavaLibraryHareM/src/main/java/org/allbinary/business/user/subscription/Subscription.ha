@@ -1,0 +1,35 @@
+// jpackage org.allbinary.business.user.subscription
+// jclass Subscription extends Object
+let Subscription__sinit: i64 = 0;
+fn Subscription__clinit() i64 = {
+	if ((Subscription__sinit != 0)) {
+		return 0;
+	};
+	Subscription__sinit = 1;
+	Object__clinit();
+	return 0;
+};
+fn Subscription__initFields(this: i64) i64 = {
+	return 0;
+};
+fn Subscription__init_0(this: i64) i64 = {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	Subscription__initFields(this);
+	return 0;
+};
+fn Subscription__new_0() i64 = {
+	Subscription__clinit();
+	let this: i64 = jnew(jcid_Subscription, jsize_Subscription);
+	Subscription__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return this;
+};
+fn Subscription__m_isSubscribed_0(this: i64) i64 = {
+	return 1;
+};
+
