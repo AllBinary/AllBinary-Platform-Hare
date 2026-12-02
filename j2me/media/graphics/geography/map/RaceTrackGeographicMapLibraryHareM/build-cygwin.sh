@@ -11,7 +11,10 @@
 # - hare build (harec, in WSL Ubuntu: ~/.local/bin/hare, harec and qbe) type checks every function of the program (an
 #   unknown name, a wrong argument count, a bool where an i64 is wanted, a duplicate definition or a syntax error fails),
 #   then qbe, as and ld make the x86-64 executable,
-# - the program runs (flag run, the default): every static initializer (an exception nothing caught or an abort fails).
+# - the program runs (flag run, the default): every static initializer. An exception a static initializer leaves is
+#   reported ("Hare static initializer X__clinit left exception ...") and reset, not a failure (as GNU Awk, C3, Lobster and
+#   Daslang for Tier 3: microemu Alert, List, DateField, Launcher and PushRegistry throw in Java too without a device); a
+#   compile error, a crash or abort, a nonzero exit or a missing final "Hare static initializers run:" line fails.
 # hare and the program run in WSL (wsl.exe -d Ubuntu-26.04, hare_wsl_check.sh); the generator runs here (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
