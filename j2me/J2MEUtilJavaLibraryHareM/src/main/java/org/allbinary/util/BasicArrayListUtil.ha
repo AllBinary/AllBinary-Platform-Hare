@@ -79,12 +79,12 @@ fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) i64 = {
 	let l_secondSwapIndex: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68128: bool = true;
+		let jfirst_N68114: bool = true;
 		for (true) {
-			if ((!jfirst_N68128)) {
+			if ((!jfirst_N68114)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68128 = false;
+			jfirst_N68114 = false;
 			if ((!jt(jb((l_index <= l_size))))) {
 				break;
 			};
@@ -129,12 +129,12 @@ fn BasicArrayListUtil__m_log_1__pO(this: i64, p_list: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N68654: bool = true;
+		let jfirst_N68640: bool = true;
 		for (true) {
-			if ((!jfirst_N68654)) {
+			if ((!jfirst_N68640)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68654 = false;
+			jfirst_N68640 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

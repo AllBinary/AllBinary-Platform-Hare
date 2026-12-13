@@ -113,12 +113,12 @@ fn OrderedIntArrayPermutationUtil__m_factorial_1__pI(this: i64, p_dataLength: i6
 	if (jt(jb((l_dataLength > 1)))) {
 		{
 			let l_i: i64 = 1;
-			let jfirst_N67704: bool = true;
+			let jfirst_N67690: bool = true;
 			for (true) {
-				if ((!jfirst_N67704)) {
+				if ((!jfirst_N67690)) {
 					l_i = ji((l_i + 1));
 				};
-				jfirst_N67704 = false;
+				jfirst_N67690 = false;
 				if ((!jt(jb((l_i <= l_dataLength))))) {
 					break;
 				};
@@ -145,12 +145,12 @@ fn OrderedIntArrayPermutationUtil__m_generate_2__pAO(this: i64, p_data: i64, p_v
 	};
 	{
 		let l_count: i64 = 0;
-		let jfirst_N67994: bool = true;
+		let jfirst_N67980: bool = true;
 		for (true) {
-			if ((!jfirst_N67994)) {
+			if ((!jfirst_N67980)) {
 				l_count = jladd(l_count, 1);
 			};
-			jfirst_N67994 = false;
+			jfirst_N67980 = false;
 			if ((!jt(jb((l_count < jlsub(l_iterations, 1)))))) {
 				break;
 			};
@@ -183,12 +183,12 @@ fn OrderedIntArrayPermutationUtil__s_main_1__pA(p_args: i64) i64 = {
 	};
 	{
 		let l_i: i64 = 0;
-		let jfirst_N68330: bool = true;
+		let jfirst_N68316: bool = true;
 		for (true) {
-			if ((!jfirst_N68330)) {
+			if ((!jfirst_N68316)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N68330 = false;
+			jfirst_N68316 = false;
 			if ((!jt(jb((l_i < l_TOTAL))))) {
 				break;
 			};

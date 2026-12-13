@@ -115,14 +115,14 @@ fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64)
 		};
 	};
 	{
-		let jsave_N70595: i64 = jexc;
+		let jsave_N70581: i64 = jexc;
 		jexc = 0;
 		jm_close_1__hO(this, l_closeable);
 		if ((jexc != 0)) {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N70595;
+			jexc = jsave_N70581;
 		};
 	};
 	if ((jexc != 0)) {

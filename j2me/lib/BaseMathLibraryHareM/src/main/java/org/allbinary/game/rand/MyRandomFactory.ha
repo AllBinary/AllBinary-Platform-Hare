@@ -95,12 +95,12 @@ fn MyRandomFactory__m_shuffleTotal_2__pAI(this: i64, p_intArray: i64, p_shuffleT
 	let l_value: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68052: bool = true;
+		let jfirst_N68038: bool = true;
 		for (true) {
-			if ((!jfirst_N68052)) {
+			if ((!jfirst_N68038)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68052 = false;
+			jfirst_N68038 = false;
 			if ((!jt(jb((l_index < l_shuffleTotal))))) {
 				break;
 			};
@@ -151,12 +151,12 @@ fn MyRandomFactory__m_shuffle2Total_3__pAAI(this: i64, p_intArray: i64, p_intArr
 	let l_value2: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68697: bool = true;
+		let jfirst_N68683: bool = true;
 		for (true) {
-			if ((!jfirst_N68697)) {
+			if ((!jfirst_N68683)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68697 = false;
+			jfirst_N68683 = false;
 			if ((!jt(jb((l_index < l_shuffleTotal))))) {
 				break;
 			};
@@ -217,12 +217,12 @@ fn MyRandomFactory__s_main_1__pA(p_args: i64) i64 = {
 	let l_size2: i64 = 100;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69384: bool = true;
+		let jfirst_N69370: bool = true;
 		for (true) {
-			if ((!jfirst_N69384)) {
+			if ((!jfirst_N69370)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69384 = false;
+			jfirst_N69370 = false;
 			if ((!jt(jb((l_index < l_size2))))) {
 				break;
 			};
@@ -254,12 +254,12 @@ fn MyRandomFactory__s_main_1__pA(p_args: i64) i64 = {
 	let l_size: i64 = jr_alen(l_intArray);
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N69775: bool = true;
+		let jfirst_N69761: bool = true;
 		for (true) {
-			if ((!jfirst_N69775)) {
+			if ((!jfirst_N69761)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N69775 = false;
+			jfirst_N69761 = false;
 			if ((!jt(jb((l_index_d1 < l_size))))) {
 				break;
 			};
@@ -282,12 +282,12 @@ fn MyRandomFactory__s_main_1__pA(p_args: i64) i64 = {
 	};
 	{
 		let l_index_d2: i64 = 0;
-		let jfirst_N69962: bool = true;
+		let jfirst_N69948: bool = true;
 		for (true) {
-			if ((!jfirst_N69962)) {
+			if ((!jfirst_N69948)) {
 				l_index_d2 = ji((l_index_d2 + 1));
 			};
-			jfirst_N69962 = false;
+			jfirst_N69948 = false;
 			if ((!jt(jb((l_index_d2 < l_size))))) {
 				break;
 			};
@@ -310,12 +310,12 @@ fn MyRandomFactory__s_main_1__pA(p_args: i64) i64 = {
 	};
 	{
 		let l_index_d3: i64 = 0;
-		let jfirst_N70196: bool = true;
+		let jfirst_N70182: bool = true;
 		for (true) {
-			if ((!jfirst_N70196)) {
+			if ((!jfirst_N70182)) {
 				l_index_d3 = ji((l_index_d3 + 1));
 			};
-			jfirst_N70196 = false;
+			jfirst_N70182 = false;
 			if ((!jt(jb((l_index_d3 < l_size))))) {
 				break;
 			};
@@ -335,24 +335,24 @@ fn MyRandomFactory__s_main_1__pA(p_args: i64) i64 = {
 	let l_found: i64 = 0;
 	{
 		let l_index_d4: i64 = 0;
-		let jfirst_N70414: bool = true;
+		let jfirst_N70400: bool = true;
 		for (true) {
-			if ((!jfirst_N70414)) {
+			if ((!jfirst_N70400)) {
 				l_index_d4 = ji((l_index_d4 + 1));
 			};
-			jfirst_N70414 = false;
+			jfirst_N70400 = false;
 			if ((!jt(jb((l_index_d4 < l_size))))) {
 				break;
 			};
 			l_found = 0;
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N70443: bool = true;
+				let jfirst_N70429: bool = true;
 				for (true) {
-					if ((!jfirst_N70443)) {
+					if ((!jfirst_N70429)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N70443 = false;
+					jfirst_N70429 = false;
 					if ((!jt(jb((l_index2 < l_size))))) {
 						break;
 					};
