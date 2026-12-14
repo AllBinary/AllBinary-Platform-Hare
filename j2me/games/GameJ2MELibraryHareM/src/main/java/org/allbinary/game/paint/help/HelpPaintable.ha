@@ -59,7 +59,7 @@ fn HelpPaintable__new_3(p_title: i64, p_backgroundBasicColor: i64, p_basicColor:
 	};
 	return this;
 };
-fn HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HelpPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -76,12 +76,12 @@ fn HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70491: bool = true;
+		let jfirst_N69596: bool = true;
 		for (true) {
-			if ((!jfirst_N70491)) {
+			if ((!jfirst_N69596)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70491 = false;
+			jfirst_N69596 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -100,7 +100,7 @@ fn HelpPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn HelpPaintable__m_setInputInfoP_1__pA(this: i64, p_inputInfo: i64) i64 = {
+fn HelpPaintable__m_setInputInfoP_1__pA__xStringA(this: i64, p_inputInfo: i64) i64 = {
 	let l_inputInfo: i64 = p_inputInfo;
 	HelpPaintable__uset_inputInfo(this, l_inputInfo);
 	HelpPaintable__uset_beginWidthArray(this, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this))));
@@ -110,7 +110,7 @@ fn HelpPaintable__m_setInputInfoP_1__pA(this: i64, p_inputInfo: i64) i64 = {
 	HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this));
 	return 0;
 };
-fn HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HelpPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -131,12 +131,12 @@ fn HelpPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_size: i64 = jr_alen(HelpPaintable__uget_inputInfo(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71179: bool = true;
+		let jfirst_N70284: bool = true;
 		for (true) {
-			if ((!jfirst_N71179)) {
+			if ((!jfirst_N70284)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71179 = false;
+			jfirst_N70284 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

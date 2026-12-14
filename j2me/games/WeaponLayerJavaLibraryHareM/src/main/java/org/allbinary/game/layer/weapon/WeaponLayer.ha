@@ -70,7 +70,7 @@ fn WeaponLayer__new_8(p_name: i64, p_remoteInfo: i64, p_multiPlayerType: i64, p_
 	};
 	return this;
 };
-fn WeaponLayer__m_setCollidableInferface_1__pO(this: i64, p_collidableInferface: i64) i64 = {
+fn WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: i64, p_collidableInferface: i64) i64 = {
 	let l_collidableInferface: i64 = p_collidableInferface;
 	MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface);
 	if ((jexc != 0)) {
@@ -91,7 +91,7 @@ fn WeaponLayer__m_initXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) i64 =
 	WeaponLayer__uset_z(this, l_z);
 	return 0;
 };
-fn WeaponLayer__m_init_5__pOIIOO(this: i64, p_sourceLayerInterface: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreable: i64) i64 = {
+fn WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this: i64, p_sourceLayerInterface: i64, p_angle: i64, p_otherAngle: i64, p_weaponProperties: i64, p_scoreable: i64) i64 = {
 	let l_sourceLayerInterface: i64 = p_sourceLayerInterface;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
@@ -133,7 +133,7 @@ fn WeaponLayer__m_init_5__pOIIOO(this: i64, p_sourceLayerInterface: i64, p_angle
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_init_3__hUII(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle);
+	jm_init_3__hUII__xBasicDecimal_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -150,14 +150,14 @@ fn WeaponLayer__m_setGroupInterfaces_0(this: i64) i64 = {
 			return 0;
 		};
 	} else {
-		jm_setGroupInterface_1__hU(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)));
+		jm_setGroupInterface_1__hU__xGroupA(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)));
 		if ((jexc != 0)) {
 			return 0;
 		};
 	};
 	return 0;
 };
-fn WeaponLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	if (jt(jb((jt(jm_isExhausted_0(this)) && jt(jnot(jm_isDestroyed_0(this))))))) {
 		if (jt(jm_isReadyForExplosion_0(this))) {
@@ -273,7 +273,7 @@ fn WeaponLayer__m_setDestroyed_1__pZ(this: i64, p_destroyed: i64) i64 = {
 fn WeaponLayer__m_getInitDamage_0(this: i64) i64 = {
 	return WeaponLayer__uget_initDamage(this);
 };
-fn WeaponLayer__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64) i64 = {
+fn WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this: i64, p_animationInterface: i64) i64 = {
 	let l_animationInterface: i64 = p_animationInterface;
 	WeaponLayer__uset_animationInterface(this, l_animationInterface);
 	return 0;
@@ -284,7 +284,7 @@ fn WeaponLayer__m_getAnimationInterface_0(this: i64) i64 = {
 fn WeaponLayer__m_getInitAnimationInterfaceP_0(this: i64) i64 = {
 	return WeaponLayer__uget_initAnimationInterface(this);
 };
-fn WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this: i64, p_initAnimationInterface: i64) i64 = {
+fn WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this: i64, p_initAnimationInterface: i64) i64 = {
 	let l_initAnimationInterface: i64 = p_initAnimationInterface;
 	WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface);
 	return 0;
@@ -295,12 +295,12 @@ fn WeaponLayer__m_getDestroyedAnimationInterface_0(this: i64) i64 = {
 fn WeaponLayer__m_getOwnerLayerInterface_0(this: i64) i64 = {
 	return WeaponLayer__uget_sourceLayerInterface(this);
 };
-fn WeaponLayer__m_setOwnerLayerInterface_1__pO(this: i64, p_sourceLayerInterface: i64) i64 = {
+fn WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: i64, p_sourceLayerInterface: i64) i64 = {
 	let l_sourceLayerInterface: i64 = p_sourceLayerInterface;
 	WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface);
 	return 0;
 };
-fn WeaponLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn WeaponLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_viewPosition: i64 = jm_getViewPosition_0(this);
 	if ((jexc != 0)) {
@@ -312,7 +312,7 @@ fn WeaponLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn WeaponLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn WeaponLayer__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_viewPosition: i64 = jm_getViewPosition_0(this);
 	if ((jexc != 0)) {
@@ -327,7 +327,7 @@ fn WeaponLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
 fn WeaponLayer__m_getMovement_0(this: i64) i64 = {
 	return WeaponLayer__uget_movement(this);
 };
-fn WeaponLayer__m_setMovement_1__pO(this: i64, p_movement: i64) i64 = {
+fn WeaponLayer__m_setMovement_1__pO__xMovement(this: i64, p_movement: i64) i64 = {
 	let l_movement: i64 = p_movement;
 	WeaponLayer__uset_movement(this, l_movement);
 	return 0;
@@ -342,7 +342,7 @@ fn WeaponLayer__s_getStaticType_0() i64 = {
 fn WeaponLayer__m_getMultiPlayerType_0(this: i64) i64 = {
 	return WeaponLayer__uget_multiPlayerType(this);
 };
-fn WeaponLayer__m_setWeaponPropertiesP_1__pO(this: i64, p_weaponProperties: i64) i64 = {
+fn WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this: i64, p_weaponProperties: i64) i64 = {
 	let l_weaponProperties: i64 = p_weaponProperties;
 	WeaponLayer__uset_weaponProperties(this, l_weaponProperties);
 	return 0;
@@ -353,7 +353,7 @@ fn WeaponLayer__m_getWeaponPropertiesP_0(this: i64) i64 = {
 fn WeaponLayer__m_implmentsTickableInterface_0(this: i64) i64 = {
 	return 1;
 };
-fn WeaponLayer__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn WeaponLayer__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl);
 	if ((jexc != 0)) {

@@ -44,7 +44,7 @@ fn NullLayer__new_0() i64 = {
 	};
 	return this;
 };
-fn NullLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn NullLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

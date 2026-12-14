@@ -43,7 +43,7 @@ fn ChangedGameFeatureListener__s_getInstance_0() i64 = {
 	ChangedGameFeatureListener__clinit();
 	return ChangedGameFeatureListener__sget_gameFeatureListener();
 };
-fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this: i64, p_gameConfiguration: i64) i64 = {
+fn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(this: i64, p_gameConfiguration: i64) i64 = {
 	let l_gameConfiguration: i64 = p_gameConfiguration;
 	return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
 };

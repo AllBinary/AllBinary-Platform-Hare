@@ -38,7 +38,7 @@ fn PopupCommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) i
 	let l_key: i64 = p_key;
 	return CommandFormInputProcessor__m_processInput_1__hI(this, l_key);
 };
-fn PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
 	if ((jexc != 0)) {

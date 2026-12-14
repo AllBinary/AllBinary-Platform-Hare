@@ -56,7 +56,7 @@ fn ReleaseControlledMotionGestureListener__new_1(p_signed: i64) i64 = {
 	};
 	return this;
 };
-fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this);
 	if ((jexc != 0)) {
@@ -64,7 +64,7 @@ fn ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this: i64, p_eventObj
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -72,7 +72,7 @@ fn ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: 
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -80,7 +80,7 @@ fn ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -88,7 +88,7 @@ fn ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -96,7 +96,7 @@ fn ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(thi
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -104,7 +104,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEve
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -112,7 +112,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEven
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -120,7 +120,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
 	if ((jexc != 0)) {
@@ -128,7 +128,7 @@ fn ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 1);
 	ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
@@ -141,11 +141,11 @@ fn ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(t
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_released_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	for (true) {
 		if (jt(jb((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this) == 0)))) {
@@ -165,7 +165,7 @@ fn ReleaseControlledMotionGestureListener__m_released_1__pO(this: i64, p_ev: i64
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
 		jexc = 0;
-		jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str("release"), l_e);
+		jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str("release"), l_e);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -175,7 +175,7 @@ fn ReleaseControlledMotionGestureListener__m_released_1__pO(this: i64, p_ev: i64
 	};
 	return 0;
 };
-fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this: i64, p_ev: i64) i64 = {
+fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_ev: i64) i64 = {
 	let l_ev: i64 = p_ev;
 	if (jt(jb((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this) == 0)))) {
 		return 0;
@@ -197,7 +197,7 @@ fn ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this: i6
 	} else {
 		if (jt(jb((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this) != l_motionGestureInput)))) {
 			ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, l_motionGestureInput);
-			jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev));
+			jm_add_1__hU__xMotionGestureInput(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev));
 			if ((jexc != 0)) {
 				return 0;
 			};

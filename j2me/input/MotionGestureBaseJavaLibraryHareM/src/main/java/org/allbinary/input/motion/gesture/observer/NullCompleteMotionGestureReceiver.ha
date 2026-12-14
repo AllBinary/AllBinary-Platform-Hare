@@ -42,7 +42,7 @@ fn NullCompleteMotionGestureReceiver__new_0() i64 = {
 	};
 	return this;
 };
-fn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this: i64, p_list: i64) i64 = {
+fn NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	return 0;
 };

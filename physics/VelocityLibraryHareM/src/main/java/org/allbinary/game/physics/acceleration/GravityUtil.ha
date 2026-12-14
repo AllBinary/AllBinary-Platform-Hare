@@ -52,7 +52,7 @@ fn GravityUtil__s_getInstance_0() i64 = {
 	GravityUtil__clinit();
 	return GravityUtil__sget_instance();
 };
-fn GravityUtil__m_process_2__pOI(this: i64, p_velocityProperties: i64, p_customGravity: i64) i64 = {
+fn GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this: i64, p_velocityProperties: i64, p_customGravity: i64) i64 = {
 	let l_velocityProperties: i64 = p_velocityProperties;
 	let l_customGravity: i64 = p_customGravity;
 	jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);

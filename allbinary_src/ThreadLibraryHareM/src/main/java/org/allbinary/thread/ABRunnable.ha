@@ -33,7 +33,7 @@ fn ABRunnable__new_0() i64 = {
 	};
 	return this;
 };
-fn ABRunnable__m_setThread_1__pO(this: i64, p_thread: i64) i64 = {
+fn ABRunnable__m_setThread_1__pO__xThread(this: i64, p_thread: i64) i64 = {
 	let l_thread: i64 = p_thread;
 	return 0;
 };

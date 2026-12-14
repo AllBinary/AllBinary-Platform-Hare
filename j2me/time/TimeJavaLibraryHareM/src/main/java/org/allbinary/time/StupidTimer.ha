@@ -45,7 +45,7 @@ fn StupidTimer__new_0() i64 = {
 	};
 	return this;
 };
-fn StupidTimer__m_visitBool_1__pO(this: i64, p_visitorInterface: i64) i64 = {
+fn StupidTimer__m_visitBool_1__pO__xVisitor(this: i64, p_visitorInterface: i64) i64 = {
 	let l_visitorInterface: i64 = p_visitorInterface;
 	let l_result: i64 = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
 	if ((jexc != 0)) {
@@ -57,7 +57,7 @@ fn StupidTimer__m_visitBool_1__pO(this: i64, p_visitorInterface: i64) i64 = {
 	};
 	return l_result2;
 };
-fn StupidTimer__m_visit_2__pOO(this: i64, p_visitorInterface: i64, p_timeDelayHelper: i64) i64 = {
+fn StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this: i64, p_visitorInterface: i64, p_timeDelayHelper: i64) i64 = {
 	let l_visitorInterface: i64 = p_visitorInterface;
 	let l_timeDelayHelper: i64 = p_timeDelayHelper;
 	let l_tookTooLong: i64 = 0;

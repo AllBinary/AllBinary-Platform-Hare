@@ -41,12 +41,12 @@ fn GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66597: bool = true;
+		let jfirst_N66252: bool = true;
 		for (true) {
-			if ((!jfirst_N66597)) {
+			if ((!jfirst_N66252)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66597 = false;
+			jfirst_N66252 = false;
 			if ((!jt(jb((l_index < l_total))))) {
 				break;
 			};

@@ -43,12 +43,12 @@ fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_heigh
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71261: bool = true;
+		let jfirst_N69435: bool = true;
 		for (true) {
-			if ((!jfirst_N71261)) {
+			if ((!jfirst_N69435)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71261 = false;
+			jfirst_N69435 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

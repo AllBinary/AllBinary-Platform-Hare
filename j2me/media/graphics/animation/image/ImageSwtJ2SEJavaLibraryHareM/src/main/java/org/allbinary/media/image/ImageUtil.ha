@@ -92,7 +92,7 @@ fn ImageUtil__m_create_2__pII(this: i64, p_width: i64, p_height: i64) i64 = {
 	};
 	return SwtGraphicsImage__new_3(l_display, l_width, l_height);
 };
-fn ImageUtil__m_createBufferedImage_3__pAIZ(this: i64, p_bufferedImageArray: i64, p_percent: i64, p_scale: i64) i64 = {
+fn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(this: i64, p_bufferedImageArray: i64, p_percent: i64, p_scale: i64) i64 = {
 	let l_bufferedImageArray: i64 = p_bufferedImageArray;
 	let l_percent: i64 = p_percent;
 	let l_scale: i64 = p_scale;
@@ -105,12 +105,12 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ(this: i64, p_bufferedImageArray: i64
 	let l_imageData: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N96644: bool = true;
+		let jfirst_N91879: bool = true;
 		for (true) {
-			if ((!jfirst_N96644)) {
+			if ((!jfirst_N91879)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N96644 = false;
+			jfirst_N91879 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -135,7 +135,7 @@ fn ImageUtil__m_createBufferedImage_3__pAIZ(this: i64, p_bufferedImageArray: i64
 	};
 	return l_scaledBufferedImageArray;
 };
-fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImageArray: i64, p_percent: i64, p_scale: i64) i64 = {
+fn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(this: i64, p_bufferedImageArray: i64, p_percent: i64, p_scale: i64) i64 = {
 	let l_bufferedImageArray: i64 = p_bufferedImageArray;
 	let l_percent: i64 = p_percent;
 	let l_scale: i64 = p_scale;
@@ -148,12 +148,12 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImageArray: i6
 	let l_imageData: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N97319: bool = true;
+		let jfirst_N92554: bool = true;
 		for (true) {
-			if ((!jfirst_N97319)) {
+			if ((!jfirst_N92554)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N97319 = false;
+			jfirst_N92554 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -178,7 +178,7 @@ fn ImageUtil__m_createBufferedImage2_3__pADZ(this: i64, p_bufferedImageArray: i6
 	};
 	return l_scaledBufferedImageArray;
 };
-fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedImageArray: i64, p_width: i64, p_height: i64, p_scale: i64) i64 = {
+fn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(this: i64, p_bufferedImageArray: i64, p_width: i64, p_height: i64, p_scale: i64) i64 = {
 	let l_bufferedImageArray: i64 = p_bufferedImageArray;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
@@ -190,12 +190,12 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedImageArray: i
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N97922: bool = true;
+		let jfirst_N93157: bool = true;
 		for (true) {
-			if ((!jfirst_N97922)) {
+			if ((!jfirst_N93157)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N97922 = false;
+			jfirst_N93157 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -210,20 +210,20 @@ fn ImageUtil__m_createBufferedImage3_4__pAIIZ(this: i64, p_bufferedImageArray: i
 	};
 	return l_scaledBufferedImageArray;
 };
-fn ImageUtil__m_createBufferedImage4_3__pOII(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64) i64 = {
+fn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newWidth: i64 = p_newWidth;
 	let l_newHeight: i64 = p_newHeight;
 	return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1);
 };
-fn ImageUtil__m_createBufferedImage5_4__pOIIZ(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64, p_scale: i64) i64 = {
+fn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64, p_scale: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newWidth: i64 = p_newWidth;
 	let l_newHeight: i64 = p_newHeight;
 	let l_scale: i64 = p_scale;
 	return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0);
 };
-fn ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64, p_scale: i64, p_allowTranslate: i64) i64 = {
+fn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this: i64, p_bufferedImage: i64, p_newWidth: i64, p_newHeight: i64, p_scale: i64, p_allowTranslate: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newWidth: i64 = p_newWidth;
 	let l_newHeight: i64 = p_newHeight;
@@ -301,7 +301,7 @@ fn ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: i64, p_bufferedImage: i64, 
 	};
 	return l_newBufferedImage;
 };
-fn ImageUtil__m_drawTransformedImage_6__pOOIIII(this: i64, p_image: i64, p_parent: i64, p_dx: i64, p_dy: i64, p_width: i64, p_height: i64) i64 = {
+fn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(this: i64, p_image: i64, p_parent: i64, p_dx: i64, p_dy: i64, p_width: i64, p_height: i64) i64 = {
 	let l_image: i64 = p_image;
 	let l_parent: i64 = p_parent;
 	let l_dx: i64 = p_dx;
@@ -318,7 +318,7 @@ fn ImageUtil__m_drawTransformedImage_6__pOOIIII(this: i64, p_image: i64, p_paren
 	};
 	return l_imageCanvas;
 };
-fn ImageUtil__m_toString_1__pO(this: i64, p_bufferedImage: i64) i64 = {
+fn ImageUtil__m_toString_1__pO__xSwtGraphicsImage(this: i64, p_bufferedImage: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_commonLabels: i64 = CommonLabels__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -389,7 +389,7 @@ fn ImageUtil_1__new_6(p_jouter: i64, p_c_dx: i64, p_c_dy: i64, p_c_image: i64, p
 	};
 	return this;
 };
-fn ImageUtil_1__m_paintControl_1__pO(this: i64, p_event: i64) i64 = {
+fn ImageUtil_1__m_paintControl_1__pO__xPaintEvent(this: i64, p_event: i64) i64 = {
 	let l_event: i64 = p_event;
 	let l_gc: i64 = jgetf_gc(l_event);
 	let l_affineTransform: i64 = Transform__new_1(jm_getDevice_0(l_gc));

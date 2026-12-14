@@ -43,12 +43,12 @@ fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instanceI
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67160: bool = true;
+		let jfirst_N66682: bool = true;
 		for (true) {
-			if ((!jfirst_N67160)) {
+			if ((!jfirst_N66682)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67160 = false;
+			jfirst_N66682 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -61,30 +61,30 @@ fn CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instanceI
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_createAnimation_1__hA(this, l_animationInterfaceArray);
+	return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray);
 };
 fn CompoundAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_size: i64) i64 = {
 	let l_size: i64 = p_size;
 	return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0());
 };
-fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationInterfaceArray: i64) i64 = {
+fn CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: i64, p_animationInterfaceArray: i64) i64 = {
 	let l_animationInterfaceArray: i64 = p_animationInterfaceArray;
 	return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0);
 };
 fn CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0(this: i64) i64 = {
 	return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this);
 };
-fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	let l_size: i64 = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67688: bool = true;
+		let jfirst_N67210: bool = true;
 		for (true) {
-			if ((!jfirst_N67688)) {
+			if ((!jfirst_N67210)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67688 = false;
+			jfirst_N67210 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

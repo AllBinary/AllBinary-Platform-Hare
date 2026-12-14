@@ -32,7 +32,7 @@ fn ScrollSelectionFormVerticalPaintable__new_1(p_scrollSelectionForm: i64) i64 =
 	};
 	return this;
 };
-fn ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
+fn ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: i64, p_graphics: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_index: i64 = p_index;
 	let l_item: i64 = p_item;

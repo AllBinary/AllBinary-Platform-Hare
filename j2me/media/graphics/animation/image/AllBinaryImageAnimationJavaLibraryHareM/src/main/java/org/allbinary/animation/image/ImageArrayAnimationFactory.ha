@@ -54,7 +54,7 @@ fn ImageArrayAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64)
 		return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this), AnimationBehavior__s_getInstance_0());
 	};
 };
-fn ImageArrayAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };

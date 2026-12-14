@@ -128,7 +128,7 @@ fn PCClipWavPlayer__m_start2_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn PCClipWavPlayer__m_create_1__pO(this: i64, p_audioInputStream: i64) i64 = {
+fn PCClipWavPlayer__m_create_1__pO__xAudioInputStream(this: i64, p_audioInputStream: i64) i64 = {
 	let l_audioInputStream: i64 = p_audioInputStream;
 	let l_clip: i64 = AudioSystem__s_getClip_0();
 	if ((jexc != 0)) {
@@ -206,7 +206,7 @@ fn PCClipWavPlayer__m_setVolumeF_1__pD(this: i64, p_volume: i64) i64 = {
 fn PCClipWavPlayer__m_getDuration_0(this: i64) i64 = {
 	return jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this)), 1000);
 };
-fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) i64 = {
+fn PCClipWavPlayer__m_update_1__pO__xLineEvent(this: i64, p_event: i64) i64 = {
 	let l_event: i64 = p_event;
 	if (jt(jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type())))) {
 		let l_size: i64 = jm_size_0(PCClipWavPlayer__uget_listenersList(this));
@@ -215,12 +215,12 @@ fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N85747: bool = true;
+			let jfirst_N82677: bool = true;
 			for (true) {
-				if ((!jfirst_N85747)) {
+				if ((!jfirst_N82677)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N85747 = false;
+				jfirst_N82677 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};

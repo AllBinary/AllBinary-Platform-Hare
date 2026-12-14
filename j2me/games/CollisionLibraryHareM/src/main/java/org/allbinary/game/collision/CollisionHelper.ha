@@ -32,14 +32,14 @@ fn CollisionHelper__new_1(p_sourceLayerInterface: i64) i64 = {
 	};
 	return this;
 };
-fn CollisionHelper__m_isCollidable_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	return 1;
 };
 fn CollisionHelper__m_getOwnerLayerInterface_0(this: i64) i64 = {
 	return CollisionHelper__uget_sourceLayerInterface(this);
 };
-fn CollisionHelper__m_setOwnerLayerInterface_1__pO(this: i64, p_sourceLayerInterface: i64) i64 = {
+fn CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: i64, p_sourceLayerInterface: i64) i64 = {
 	let l_sourceLayerInterface: i64 = p_sourceLayerInterface;
 	CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface);
 	return 0;

@@ -60,7 +60,7 @@ fn GameConfigurationSingleton__m_getInstanceByName_1__pS(this: i64, p_name: i64)
 fn GameConfigurationSingleton__m_getOptionsBasicArrayList_0(this: i64) i64 = {
 	return GameConfigurationSingleton__uget_list(this);
 };
-fn GameConfigurationSingleton__m_add_1__pO(this: i64, p_gameConfiguration: i64) i64 = {
+fn GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(this: i64, p_gameConfiguration: i64) i64 = {
 	let l_gameConfiguration: i64 = p_gameConfiguration;
 	jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
 	if ((jexc != 0)) {

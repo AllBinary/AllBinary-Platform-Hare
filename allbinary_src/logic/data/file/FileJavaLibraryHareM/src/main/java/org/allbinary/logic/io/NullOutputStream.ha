@@ -43,7 +43,7 @@ fn NullOutputStream__m_write_1__pI(this: i64, p_b: i64) i64 = {
 	let l_b: i64 = p_b;
 	return 0;
 };
-fn NullOutputStream__m_write_3__pAII(this: i64, p_b: i64, p_off: i64, p_len: i64) i64 = {
+fn NullOutputStream__m_write_3__pAII__xbyteA_int_int(this: i64, p_b: i64, p_off: i64, p_len: i64) i64 = {
 	let l_b: i64 = p_b;
 	let l_off: i64 = p_off;
 	let l_len: i64 = p_len;

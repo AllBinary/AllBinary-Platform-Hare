@@ -51,7 +51,7 @@ fn VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_ins
 	let l_instanceId: i64 = p_instanceId;
 	return VectorRotationAnimation__new_3(VectorRotationAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
 };
-fn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor);
 	return 0;
@@ -59,7 +59,7 @@ fn VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: i64, p_
 fn VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0(this: i64) i64 = {
 	return VectorRotationAnimationInterfaceFactory__uget_basicColor(this);
 };
-fn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };

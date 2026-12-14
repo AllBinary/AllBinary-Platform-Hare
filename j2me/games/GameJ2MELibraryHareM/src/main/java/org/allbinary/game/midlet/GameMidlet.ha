@@ -132,7 +132,7 @@ fn GameMidlet__init_1(this: i64, p_clientInformationFactory: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
+	jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -419,7 +419,7 @@ fn GameMidlet__m_startApp_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_displayable: i64) i64 = {
+fn GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: i64, p_command: i64, p_displayable: i64) i64 = {
 	let l_command: i64 = p_command;
 	let l_displayable: i64 = p_displayable;
 	for (true) {
@@ -871,7 +871,7 @@ fn GameMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_displayable: 
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance_d1, l_index));
+				jm_setStartStateHashtable_1__hU__xABHashtable(this, jm_get_1__hI(l_keyValuePersistance_d1, l_index));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -1048,7 +1048,7 @@ fn GameMidlet__m_updateFullScreen_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameMidlet__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -1163,7 +1163,7 @@ fn GameMidlet__m_stopGameCanvasRunnableInterface_0(this: i64) i64 = {
 fn GameMidlet__m_getGameCanvasRunnableInterface_0(this: i64) i64 = {
 	return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this);
 };
-fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO(this: i64, p_gameCanvasRunnableInterface: i64) i64 = {
+fn GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(this: i64, p_gameCanvasRunnableInterface: i64) i64 = {
 	let l_gameCanvasRunnableInterface: i64 = p_gameCanvasRunnableInterface;
 	GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface);
 	return 0;
@@ -1232,7 +1232,7 @@ fn GameMidlet__m_getCurrentStateHashtable_0(this: i64) i64 = {
 	};
 	return l_hashtable;
 };
-fn GameMidlet__m_setLoadGameForm_1__pO(this: i64, p_loadGameForm: i64) i64 = {
+fn GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(this: i64, p_loadGameForm: i64) i64 = {
 	let l_loadGameForm: i64 = p_loadGameForm;
 	GameMidlet__uset_loadGameForm(this, l_loadGameForm);
 	return 0;

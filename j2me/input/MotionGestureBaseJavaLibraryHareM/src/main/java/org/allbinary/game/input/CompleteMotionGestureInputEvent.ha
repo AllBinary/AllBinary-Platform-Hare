@@ -78,7 +78,7 @@ fn CompleteMotionGestureInputEvent__m_setName_1__pS(this: i64, p_name: i64) i64 
 fn CompleteMotionGestureInputEvent__m_getName_0(this: i64) i64 = {
 	return CompleteMotionGestureInputEvent__uget_name(this);
 };
-fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this: i64, p_motionGestureInput: i64) i64 = {
+fn CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this: i64, p_motionGestureInput: i64) i64 = {
 	let l_motionGestureInput: i64 = p_motionGestureInput;
 	CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput);
 	return 0;

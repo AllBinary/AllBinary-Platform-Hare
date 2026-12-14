@@ -100,7 +100,7 @@ fn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p_instanc
 	};
 	return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this), ImageCaptionIndexedAnimationFactory__uget_captionDy(this), ImageCaptionIndexedAnimationFactory__uget_dx(this), ImageCaptionIndexedAnimationFactory__uget_dy(this), ImageCaptionIndexedAnimationFactory__uget_time(this), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
 };
-fn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
 	return 0;

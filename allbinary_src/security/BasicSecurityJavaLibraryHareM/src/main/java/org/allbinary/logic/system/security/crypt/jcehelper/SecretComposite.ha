@@ -40,9 +40,9 @@ fn SecretComposite__new_3(p_secretKey: i64, p_cipher: i64, p_key: i64) i64 = {
 	};
 	return this;
 };
-fn SecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn SecretComposite__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
-	l_array = jm_mutilate_1__hA(this, l_array);
+	l_array = jm_mutilate_1__hA__xbyteA(this, l_array);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -50,26 +50,26 @@ fn SecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array);
+	return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array);
 };
-fn SecretComposite__m_decrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn SecretComposite__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array));
+	return jm_mutilate_1__hU(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array));
 };
-fn SecretComposite__m_mutilate_1__pA(this: i64, p_array: i64) i64 = {
+fn SecretComposite__m_mutilate_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66844: bool = true;
+		let jfirst_N66529: bool = true;
 		for (true) {
-			if ((!jfirst_N66844)) {
+			if ((!jfirst_N66529)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66844 = false;
+			jfirst_N66529 = false;
 			if ((!jt(jb((l_index < jr_alen(SecretComposite__uget_key(this))))))) {
 				break;
 			};
@@ -78,7 +78,7 @@ fn SecretComposite__m_mutilate_1__pA(this: i64, p_array: i64) i64 = {
 				break;
 			};
 			if (jt(jb((jt(jb((l_value < 8))) && jt(jb((l_value > 0))))))) {
-				l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value);
+				l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value);
 				if ((jexc != 0)) {
 					break;
 				};

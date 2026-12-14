@@ -120,12 +120,12 @@ fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(this: i64, p_value: i64,
 	let l_negativeValue: i64 = p_negativeValue;
 	{
 		let l_index: i64 = ji((l_value - 1));
-		let jfirst_N68466: bool = true;
+		let jfirst_N67319: bool = true;
 		for (true) {
-			if ((!jfirst_N68466)) {
+			if ((!jfirst_N67319)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68466 = false;
+			jfirst_N67319 = false;
 			if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this)))))) {
 				break;
 			};
@@ -140,12 +140,12 @@ fn SmallIntegerSingletonFactory__m_initWithRange_2__pII(this: i64, p_value: i64,
 	};
 	{
 		let l_index_d1: i64 = ji((l_negativeValue - 1));
-		let jfirst_N68627: bool = true;
+		let jfirst_N67480: bool = true;
 		for (true) {
-			if ((!jfirst_N68627)) {
+			if ((!jfirst_N67480)) {
 				l_index_d1 = ji((l_index_d1 - 1));
 			};
-			jfirst_N68627 = false;
+			jfirst_N67480 = false;
 			if ((!jt(jb((l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this)))))) {
 				break;
 			};
@@ -171,12 +171,12 @@ fn SmallIntegerSingletonFactory__m_init_0(this: i64) i64 = {
 	if (jt(jb((jt(jb((SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this)))))))) {
 		{
 			let l_index: i64 = ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1));
-			let jfirst_N69052: bool = true;
+			let jfirst_N67905: bool = true;
 			for (true) {
-				if ((!jfirst_N69052)) {
+				if ((!jfirst_N67905)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N69052 = false;
+				jfirst_N67905 = false;
 				if ((!jt(jb((l_index >= SmallIntegerSingletonFactory__uget_lastMin(this)))))) {
 					break;
 				};
@@ -191,12 +191,12 @@ fn SmallIntegerSingletonFactory__m_init_0(this: i64) i64 = {
 		};
 		{
 			let l_index_d1: i64 = ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1));
-			let jfirst_N69216: bool = true;
+			let jfirst_N68069: bool = true;
 			for (true) {
-				if ((!jfirst_N69216)) {
+				if ((!jfirst_N68069)) {
 					l_index_d1 = ji((l_index_d1 - 1));
 				};
-				jfirst_N69216 = false;
+				jfirst_N68069 = false;
 				if ((!jt(jb((l_index_d1 >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this)))))) {
 					break;
 				};

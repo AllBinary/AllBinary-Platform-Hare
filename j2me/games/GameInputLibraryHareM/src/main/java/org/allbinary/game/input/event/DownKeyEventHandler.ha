@@ -79,12 +79,12 @@ fn DownKeyEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67451: bool = true;
+		let jfirst_N67125: bool = true;
 		for (true) {
-			if ((!jfirst_N67451)) {
+			if ((!jfirst_N67125)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67451 = false;
+			jfirst_N67125 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -99,7 +99,7 @@ fn DownKeyEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -107,12 +107,12 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventL
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67652: bool = true;
+		let jfirst_N67326: bool = true;
 		for (true) {
-			if ((!jfirst_N67652)) {
+			if ((!jfirst_N67326)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67652 = false;
+			jfirst_N67326 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -127,7 +127,7 @@ fn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventL
 	};
 	return 0;
 };
-fn DownKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -135,12 +135,12 @@ fn DownKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterfa
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67884: bool = true;
+		let jfirst_N67558: bool = true;
 		for (true) {
-			if ((!jfirst_N67884)) {
+			if ((!jfirst_N67558)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67884 = false;
+			jfirst_N67558 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

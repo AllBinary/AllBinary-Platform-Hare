@@ -96,12 +96,12 @@ fn ThreadPool__m_init_0(this: i64) i64 = {
 		let l_pooledThread: i64 = 0;
 		{
 			let l_i: i64 = 0;
-			let jfirst_N70721: bool = true;
+			let jfirst_N68003: bool = true;
 			for (true) {
-				if ((!jfirst_N70721)) {
+				if ((!jfirst_N68003)) {
 					l_i = ji((l_i + 1));
 				};
-				jfirst_N70721 = false;
+				jfirst_N68003 = false;
 				if ((!jt(jb((l_i < ThreadPool__uget_numThreads(this)))))) {
 					break;
 				};
@@ -132,7 +132,7 @@ fn ThreadPool__m_runAPriorityTask_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 = {
+fn ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	{
 		if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
@@ -150,12 +150,12 @@ fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 = {
 			let l_lowerPriorityRunnable: i64 = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this));
 			{
 				let l_index: i64 = 0;
-				let jfirst_N71167: bool = true;
+				let jfirst_N68449: bool = true;
 				for (true) {
-					if ((!jfirst_N71167)) {
+					if ((!jfirst_N68449)) {
 						l_index = ji((l_index + 1));
 					};
-					jfirst_N71167 = false;
+					jfirst_N68449 = false;
 					if ((!jt(jb((l_index < l_size))))) {
 						break;
 					};
@@ -195,7 +195,7 @@ fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 = {
 	};
 	return 0;
 };
-fn ThreadPool__m_runTask_1__pO(this: i64, p_task: i64) i64 = {
+fn ThreadPool__m_runTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	{
 		if (jt(jnot(ThreadPool__uget_isAlive(this)))) {
@@ -300,11 +300,11 @@ fn ThreadPool__m_threadStopped_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn ThreadPool__m_startTask_1__pO(this: i64, p_task: i64) i64 = {
+fn ThreadPool__m_startTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	return 0;
 };
-fn ThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) i64 = {
+fn ThreadPool__m_completedTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	return 0;
 };

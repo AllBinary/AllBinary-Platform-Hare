@@ -28,11 +28,11 @@ fn SingleSensorGameUpdateProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn SingleSensorGameUpdateProcessor__m_process_1__pO(this: i64, p_anyType: i64) i64 = {
+fn SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return 0;
 };
-fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this: i64, p_anyType: i64) i64 = {
+fn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return 0;
 };

@@ -65,7 +65,7 @@ fn BaseGameInitialization__m_initKey_1__pI(this: i64, p_portion: i64) i64 = {
 	let l_portion: i64 = p_portion;
 	return 0;
 };
-fn BaseGameInitialization__m_initKeyMapping_2__pOI(this: i64, p_abeClientInformation: i64, p_portion: i64) i64 = {
+fn BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this: i64, p_abeClientInformation: i64, p_portion: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_portion: i64 = p_portion;
 	if (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())))) {
@@ -84,7 +84,7 @@ fn BaseGameInitialization__m_initKeyMapping_2__pOI(this: i64, p_abeClientInforma
 	};
 	return 0;
 };
-fn BaseGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) i64 = {
+fn BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_commandListener: i64 = p_commandListener;
 	let l_level: i64 = p_level;

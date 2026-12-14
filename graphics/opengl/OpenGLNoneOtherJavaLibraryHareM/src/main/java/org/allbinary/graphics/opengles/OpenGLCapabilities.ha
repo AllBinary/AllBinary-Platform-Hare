@@ -96,7 +96,7 @@ fn OpenGLCapabilities__new_0() i64 = {
 fn OpenGLCapabilities__m_isInitialized_0(this: i64) i64 = {
 	return 1;
 };
-fn OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };

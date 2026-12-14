@@ -65,7 +65,7 @@ fn TrueTypeFontUtil__m_getCellSize_1__pI(this: i64, p_cellSize: i64) i64 = {
 	};
 	return 0;
 };
-fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: i64, p_filename: i64, p_fontSize: i64, p_cellSize: i64, p_basicColor: i64) i64 = {
+fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this: i64, p_filename: i64, p_fontSize: i64, p_cellSize: i64, p_basicColor: i64) i64 = {
 	let l_filename: i64 = p_filename;
 	let l_fontSize: i64 = p_fontSize;
 	let l_cellSize: i64 = p_cellSize;
@@ -79,7 +79,7 @@ fn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: i64, p_filename: i64, p_font
 fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) i64 = {
 	return 0;
 };
-fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: i64, p_gl: i64, p_filename: i64, p_cellSize: i64, p_basicColor: i64) i64 = {
+fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: i64, p_gl: i64, p_filename: i64, p_cellSize: i64, p_basicColor: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_filename: i64 = p_filename;
 	let l_cellSize: i64 = p_cellSize;

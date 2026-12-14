@@ -49,7 +49,7 @@ fn CompleteMotionGestureInputEventHandler__new_0() i64 = {
 	};
 	return this;
 };
-fn CompleteMotionGestureInputEventHandler__m_addListener_1__pO(this: i64, p_completeMotionGestureInputEventListener: i64) i64 = {
+fn CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(this: i64, p_completeMotionGestureInputEventListener: i64) i64 = {
 	let l_completeMotionGestureInputEventListener: i64 = p_completeMotionGestureInputEventListener;
 	if (jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)))) {
 		jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener);
@@ -70,7 +70,7 @@ fn CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this: i64) i64
 	};
 	return 0;
 };
-fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -82,13 +82,13 @@ fn CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this: i64, p_e
 	};
 	return 0;
 };
-fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	{
 		let l_index: i64 = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this));
-		let jfirst_N67801: bool = true;
+		let jfirst_N67399: bool = true;
 		for (true) {
-			jfirst_N67801 = false;
+			jfirst_N67399 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -125,7 +125,7 @@ fn CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: i64, p_eventO
 	};
 	return 0;
 };
-fn CompleteMotionGestureInputEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
+fn CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_completeMotionGestureInputEventListenerInterface: i64 = l_eventListenerInterface;

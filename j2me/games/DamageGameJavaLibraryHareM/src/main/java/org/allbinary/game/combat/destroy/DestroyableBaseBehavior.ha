@@ -44,7 +44,7 @@ fn DestroyableBaseBehavior__s_getInstance_0() i64 = {
 	return DestroyableBaseBehavior__sget_instance();
 };
 fn DestroyableBaseBehavior__m_getName_0(this: i64) i64 = {
-	return jr_classNameOf(this);
+	return jm_getName_0(jr_classOfObject(this));
 };
 fn DestroyableBaseBehavior__m_isDestroyed_0(this: i64) i64 = {
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));

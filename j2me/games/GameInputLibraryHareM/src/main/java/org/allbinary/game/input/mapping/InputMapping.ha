@@ -66,7 +66,7 @@ fn InputMapping__m_removeAll_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
+fn InputMapping__m_remove_2__pOO__xInput_Input(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
 	let l_input: i64 = p_input;
 	let l_mappedToInput: i64 = p_mappedToInput;
 	let l_stringBuffer: i64 = StringMaker__new_0();
@@ -162,7 +162,7 @@ fn InputMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) 
 	};
 	return 0;
 };
-fn InputMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 = {
+fn InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this: i64, p_inputToGameKeyMapping: i64) i64 = {
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))));
 	if ((jexc != 0)) {
@@ -170,7 +170,7 @@ fn InputMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64
 	};
 	return 0;
 };
-fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
+fn InputMapping__m_add_2__pOO__xInput_Input(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
 	let l_input: i64 = p_input;
 	let l_mappedToInput: i64 = p_mappedToInput;
 	let l_list: i64 = jm_getMappedInput_1__hO__xInput(this, l_input);
@@ -189,11 +189,11 @@ fn InputMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64
 	};
 	return 0;
 };
-fn InputMapping__m_isMapped_1__pO(this: i64, p_input: i64) i64 = {
+fn InputMapping__m_isMapped_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input);
 };
-fn InputMapping__m_getMappedInput_1__pO(this: i64, p_id: i64) i64 = {
+fn InputMapping__m_getMappedInput_1__pO__xInput(this: i64, p_id: i64) i64 = {
 	let l_id: i64 = p_id;
 	let l_mappingInputCanBeNullList: i64 = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id);
 	if ((jexc != 0)) {

@@ -97,7 +97,7 @@ fn LogFormatUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) i64 = {
+fn LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: i64, p_className: i64, p_functionName: i64, p_specialMessage: i64, p_exception: i64) i64 = {
 	let l_className: i64 = p_className;
 	let l_functionName: i64 = p_functionName;
 	let l_specialMessage: i64 = p_specialMessage;
@@ -106,7 +106,7 @@ fn LogFormatUtil__m_get_4__pSSSO(this: i64, p_className: i64, p_functionName: i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)));
+	jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -179,7 +179,7 @@ fn LogFormatUtil__m_getF_2__pSS(this: i64, p_className: i64, p_functionName: i64
 	};
 	return l_stringBuffer;
 };
-fn LogFormatUtil__m_getO_1__pO(this: i64, p_exception: i64) i64 = {
+fn LogFormatUtil__m_getO_1__pO__xAny(this: i64, p_exception: i64) i64 = {
 	let l_exception: i64 = p_exception;
 	if (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))))) {
 		let l_stringBuffer: i64 = StringMaker__new_0();

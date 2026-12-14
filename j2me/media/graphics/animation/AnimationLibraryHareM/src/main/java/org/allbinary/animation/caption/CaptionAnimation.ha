@@ -45,7 +45,7 @@ fn CaptionAnimation__new_6(p_animationInterface: i64, p_overlayAnimationInterfac
 fn CaptionAnimation__m_nextFrame_0(this: i64) i64 = {
 	return 0;
 };
-fn CaptionAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -59,7 +59,7 @@ fn CaptionAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y
 	};
 	return 0;
 };
-fn CaptionAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

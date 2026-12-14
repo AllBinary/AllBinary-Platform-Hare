@@ -70,7 +70,7 @@ fn GameOptionsForm__new_4(p_commandListener: i64, p_title: i64, p_backgrounBasic
 	};
 	return this;
 };
-fn GameOptionsForm__m_closeClientInformation_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	CommandForm__m_close_0(this);
 	if ((jexc != 0)) {
@@ -125,12 +125,12 @@ fn GameOptionsForm__m_addTextFields_0(this: i64) i64 = {
 	let l_textField: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N83527: bool = true;
+		let jfirst_N79774: bool = true;
 		for (true) {
-			if ((!jfirst_N83527)) {
+			if ((!jfirst_N79774)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N83527 = false;
+			jfirst_N79774 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -176,12 +176,12 @@ fn GameOptionsForm__m_addConfiguration_0(this: i64) i64 = {
 	let l_gauge: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N84165: bool = true;
+		let jfirst_N80412: bool = true;
 		for (true) {
-			if ((!jfirst_N84165)) {
+			if ((!jfirst_N80412)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N84165 = false;
+			jfirst_N80412 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -220,7 +220,7 @@ fn GameOptionsForm__m_addConfiguration_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameOptionsForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn GameOptionsForm__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	let l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -244,7 +244,7 @@ fn GameOptionsForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
 	};
 	return 0;
 };
-fn GameOptionsForm__m_save_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_size: i64 = jm_size_0(this);
 	if ((jexc != 0)) {
@@ -253,12 +253,12 @@ fn GameOptionsForm__m_save_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_item: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N84906: bool = true;
+		let jfirst_N81153: bool = true;
 		for (true) {
-			if ((!jfirst_N84906)) {
+			if ((!jfirst_N81153)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N84906 = false;
+			jfirst_N81153 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -325,12 +325,12 @@ fn GameOptionsForm__m_save_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_integer: i64 = 0;
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N85683: bool = true;
+		let jfirst_N81930: bool = true;
 		for (true) {
-			if ((!jfirst_N85683)) {
+			if ((!jfirst_N81930)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N85683 = false;
+			jfirst_N81930 = false;
 			if ((!jt(jb((l_index_d1 < l_size2))))) {
 				break;
 			};

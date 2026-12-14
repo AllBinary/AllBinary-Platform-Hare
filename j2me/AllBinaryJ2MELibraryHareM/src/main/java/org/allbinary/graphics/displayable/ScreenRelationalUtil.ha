@@ -43,7 +43,7 @@ fn ScreenRelationalUtil__s_getInstance_0() i64 = {
 	ScreenRelationalUtil__clinit();
 	return ScreenRelationalUtil__sget_instance();
 };
-fn ScreenRelationalUtil__m_getScaleImage_1__pO(this: i64, p_image: i64) i64 = {
+fn ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this: i64, p_image: i64) i64 = {
 	let l_image: i64 = p_image;
 	return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image));
 };

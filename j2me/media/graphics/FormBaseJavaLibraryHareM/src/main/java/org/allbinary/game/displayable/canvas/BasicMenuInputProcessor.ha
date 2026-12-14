@@ -42,7 +42,7 @@ fn BasicMenuInputProcessor__new_3(p_gameKeyEventList: i64, p_playerInputId: i64,
 	};
 	return this;
 };
-fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
 	if ((jexc != 0)) {
@@ -50,11 +50,11 @@ fn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGest
 	};
 	return 0;
 };
-fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	return 0;
 };
-fn BasicMenuInputProcessor__m_setCanvas_1__pO(this: i64, p_canvas: i64) i64 = {
+fn BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this: i64, p_canvas: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	BasicMenuInputProcessor__uset_canvas(this, l_canvas);
 	return 0;

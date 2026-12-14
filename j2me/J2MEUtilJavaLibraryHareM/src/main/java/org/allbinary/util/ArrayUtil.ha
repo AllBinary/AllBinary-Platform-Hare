@@ -48,12 +48,12 @@ fn ArrayUtil__s_getInstance_0() i64 = {
 	ArrayUtil__clinit();
 	return ArrayUtil__sget_instance();
 };
-fn ArrayUtil__m_copyOf_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
-	return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original));
+	return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classOfObject(l_original));
 };
-fn ArrayUtil__m_copyOfType_3__pAIO(this: i64, p_original: i64, p_newLength: i64, p_newType: i64) i64 = {
+fn ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this: i64, p_original: i64, p_newLength: i64, p_newType: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_newType: i64 = p_newType;
@@ -67,7 +67,7 @@ fn ArrayUtil__m_copyOfType_3__pAIO(this: i64, p_original: i64, p_newLength: i64,
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfbyte_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -80,7 +80,7 @@ fn ArrayUtil__m_copyOfbyte_2__pAI(this: i64, p_original: i64, p_newLength: i64) 
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfshort_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -93,7 +93,7 @@ fn ArrayUtil__m_copyOfshort_2__pAI(this: i64, p_original: i64, p_newLength: i64)
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfint_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfint_2__pAI__xintA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -106,7 +106,7 @@ fn ArrayUtil__m_copyOfint_2__pAI(this: i64, p_original: i64, p_newLength: i64) i
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOflong_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -119,7 +119,7 @@ fn ArrayUtil__m_copyOflong_2__pAI(this: i64, p_original: i64, p_newLength: i64) 
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfchar_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -132,7 +132,7 @@ fn ArrayUtil__m_copyOfchar_2__pAI(this: i64, p_original: i64, p_newLength: i64) 
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOffloat_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -145,7 +145,7 @@ fn ArrayUtil__m_copyOffloat_2__pAI(this: i64, p_original: i64, p_newLength: i64)
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfdouble_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -158,7 +158,7 @@ fn ArrayUtil__m_copyOfdouble_2__pAI(this: i64, p_original: i64, p_newLength: i64
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_copyOfboolean_2__pAI(this: i64, p_original: i64, p_newLength: i64) i64 = {
+fn ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this: i64, p_original: i64, p_newLength: i64) i64 = {
 	let l_original: i64 = p_original;
 	let l_newLength: i64 = p_newLength;
 	let l_copy: i64 = jr_newArray(l_newLength);
@@ -171,19 +171,19 @@ fn ArrayUtil__m_copyOfboolean_2__pAI(this: i64, p_original: i64, p_newLength: i6
 	};
 	return l_copy;
 };
-fn ArrayUtil__m_reverse_1__pA(this: i64, p_intArray: i64) i64 = {
+fn ArrayUtil__m_reverse_1__pA__xintA(this: i64, p_intArray: i64) i64 = {
 	let l_intArray: i64 = p_intArray;
 	let l_length: i64 = ji((jr_alen(l_intArray) - 1));
 	let l_temp: i64 = 0;
 	let l_size: i64 = jidiv(l_length, 2);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70021: bool = true;
+		let jfirst_N69027: bool = true;
 		for (true) {
-			if ((!jfirst_N70021)) {
+			if ((!jfirst_N69027)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70021 = false;
+			jfirst_N69027 = false;
 			if ((!jt(jb((l_index <= l_size))))) {
 				break;
 			};
@@ -206,7 +206,7 @@ fn ArrayUtil__m_reverse_1__pA(this: i64, p_intArray: i64) i64 = {
 	};
 	return 0;
 };
-fn ArrayUtil__m_flip_3__pAII(this: i64, p_intArray: i64, p_width: i64, p_height: i64) i64 = {
+fn ArrayUtil__m_flip_3__pAII__xintA_int_int(this: i64, p_intArray: i64, p_width: i64, p_height: i64) i64 = {
 	let l_intArray: i64 = p_intArray;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
@@ -216,23 +216,23 @@ fn ArrayUtil__m_flip_3__pAII(this: i64, p_intArray: i64, p_width: i64, p_height:
 	let l_rowIndex: i64 = 0;
 	{
 		let l_y: i64 = 0;
-		let jfirst_N70424: bool = true;
+		let jfirst_N69430: bool = true;
 		for (true) {
-			if ((!jfirst_N70424)) {
+			if ((!jfirst_N69430)) {
 				l_y = ji((l_y + 1));
 			};
-			jfirst_N70424 = false;
+			jfirst_N69430 = false;
 			if ((!jt(jb((l_y <= jidiv(l_length, 2)))))) {
 				break;
 			};
 			{
 				let l_x: i64 = 0;
-				let jfirst_N70432: bool = true;
+				let jfirst_N69438: bool = true;
 				for (true) {
-					if ((!jfirst_N70432)) {
+					if ((!jfirst_N69438)) {
 						l_x = ji((l_x + 1));
 					};
-					jfirst_N70432 = false;
+					jfirst_N69438 = false;
 					if ((!jt(jb((l_x < l_width))))) {
 						break;
 					};
@@ -262,7 +262,7 @@ fn ArrayUtil__m_flip_3__pAII(this: i64, p_intArray: i64, p_width: i64, p_height:
 	};
 	return 0;
 };
-fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoDimensionalIntArray: i64) i64 = {
+fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this: i64, p_twoDimensionalIntArray: i64) i64 = {
 	let l_twoDimensionalIntArray: i64 = p_twoDimensionalIntArray;
 	let l_stringBuffer: i64 = StringMaker__new_0();
 	if ((jexc != 0)) {
@@ -279,12 +279,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoDimensional
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71144: bool = true;
+		let jfirst_N70150: bool = true;
 		for (true) {
-			if ((!jfirst_N71144)) {
+			if ((!jfirst_N70150)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71144 = false;
+			jfirst_N70150 = false;
 			if ((!jt(jb((l_index < l_endIndex))))) {
 				break;
 			};
@@ -294,12 +294,12 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoDimensional
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N71191: bool = true;
+				let jfirst_N70197: bool = true;
 				for (true) {
-					if ((!jfirst_N71191)) {
+					if ((!jfirst_N70197)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N71191 = false;
+					jfirst_N70197 = false;
 					if ((!jt(jb((l_index2 < l_endIndex2))))) {
 						break;
 					};
@@ -331,7 +331,7 @@ fn ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: i64, p_twoDimensional
 	};
 	return jm_toString_0(l_stringBuffer);
 };
-fn ArrayUtil__m_toStringFromObjectArray_1__pA(this: i64, p_objectArray: i64) i64 = {
+fn ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this: i64, p_objectArray: i64) i64 = {
 	let l_objectArray: i64 = p_objectArray;
 	let l_stringBuffer: i64 = StringMaker__new_0();
 	if ((jexc != 0)) {
@@ -343,12 +343,12 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA(this: i64, p_objectArray: i64) i64
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71693: bool = true;
+		let jfirst_N70699: bool = true;
 		for (true) {
-			if ((!jfirst_N71693)) {
+			if ((!jfirst_N70699)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71693 = false;
+			jfirst_N70699 = false;
 			if ((!jt(jb((l_index < jr_alen(l_objectArray)))))) {
 				break;
 			};
@@ -367,7 +367,7 @@ fn ArrayUtil__m_toStringFromObjectArray_1__pA(this: i64, p_objectArray: i64) i64
 	};
 	return jm_toString_0(l_stringBuffer);
 };
-fn ArrayUtil__m_toStringFromByteArray_1__pA(this: i64, p_byteArray: i64) i64 = {
+fn ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this: i64, p_byteArray: i64) i64 = {
 	let l_byteArray: i64 = p_byteArray;
 	let l_stringBuffer: i64 = StringMaker__new_0();
 	if ((jexc != 0)) {
@@ -379,12 +379,12 @@ fn ArrayUtil__m_toStringFromByteArray_1__pA(this: i64, p_byteArray: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72073: bool = true;
+		let jfirst_N71079: bool = true;
 		for (true) {
-			if ((!jfirst_N72073)) {
+			if ((!jfirst_N71079)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72073 = false;
+			jfirst_N71079 = false;
 			if ((!jt(jb((l_index < jr_alen(l_byteArray)))))) {
 				break;
 			};

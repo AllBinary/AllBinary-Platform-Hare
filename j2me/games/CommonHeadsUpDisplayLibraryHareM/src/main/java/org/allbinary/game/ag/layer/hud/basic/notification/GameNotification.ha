@@ -52,7 +52,7 @@ fn GameNotification__new_0() i64 = {
 	};
 	return this;
 };
-fn GameNotification__m_add_3__pSOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64) i64 = {
+fn GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64) i64 = {
 	let l_string: i64 = p_string;
 	let l_seconds: i64 = p_seconds;
 	let l_basicColor: i64 = p_basicColor;

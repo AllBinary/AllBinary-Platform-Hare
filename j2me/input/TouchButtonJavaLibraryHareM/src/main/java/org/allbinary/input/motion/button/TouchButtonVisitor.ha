@@ -28,7 +28,7 @@ fn TouchButtonVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn TouchButtonVisitor__m_process_2__pOS(this: i64, p_touchButtonInput: i64, p_string: i64) i64 = {
+fn TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this: i64, p_touchButtonInput: i64, p_string: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	let l_string: i64 = p_string;
 	return 0;

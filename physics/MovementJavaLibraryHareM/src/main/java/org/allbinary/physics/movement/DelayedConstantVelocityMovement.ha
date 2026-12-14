@@ -36,13 +36,13 @@ fn DelayedConstantVelocityMovement__new_2(p_basicDecimal: i64, p_velocityPropert
 	};
 	return this;
 };
-fn DelayedConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_speedBasicDecimal: i64 = p_speedBasicDecimal;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
 	return 0;
 };
-fn DelayedConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) i64 = {
+fn DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	if (jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
 		BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);

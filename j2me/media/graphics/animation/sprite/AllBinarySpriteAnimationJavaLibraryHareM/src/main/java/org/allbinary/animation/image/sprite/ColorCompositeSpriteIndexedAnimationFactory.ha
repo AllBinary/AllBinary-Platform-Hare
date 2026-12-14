@@ -48,7 +48,7 @@ fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this: i64, p
 	};
 	return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
 };
-fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) i64 = {
+fn ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: i64, p_animationInterface: i64) i64 = {
 	let l_animationInterface: i64 = p_animationInterface;
 	return jm_getInstance_1__hI(this, 0);
 };

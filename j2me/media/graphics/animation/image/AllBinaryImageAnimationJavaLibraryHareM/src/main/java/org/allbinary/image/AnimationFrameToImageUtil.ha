@@ -43,11 +43,11 @@ fn AnimationFrameToImageUtil__s_getInstance_0() i64 = {
 	AnimationFrameToImageUtil__clinit();
 	return AnimationFrameToImageUtil__sget_instance();
 };
-fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) i64 = {
+fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) i64 = {
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
 	let l_animationInterface: i64 = p_animationInterface;
-	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)));
+	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1)));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -71,11 +71,11 @@ fn AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: i64, p_width:
 	};
 	return l_image;
 };
-fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) i64 = {
+fn AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this: i64, p_width: i64, p_height: i64, p_animationInterface: i64) i64 = {
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
 	let l_animationInterface: i64 = p_animationInterface;
-	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(AnimationFrameToImageUtil__sget_instance())), l_width, l_height);
 	if ((jexc != 0)) {
 		return 0;
 	};

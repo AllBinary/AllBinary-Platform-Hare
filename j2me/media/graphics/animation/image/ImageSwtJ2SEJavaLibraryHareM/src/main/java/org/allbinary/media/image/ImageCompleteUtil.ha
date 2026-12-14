@@ -43,7 +43,7 @@ fn ImageCompleteUtil__s_getInstance_0() i64 = {
 	ImageCompleteUtil__clinit();
 	return ImageCompleteUtil__sget_instance();
 };
-fn ImageCompleteUtil__m_waitForImage_2__pOS(this: i64, p_image: i64, p_name: i64) i64 = {
+fn ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: i64, p_image: i64, p_name: i64) i64 = {
 	let l_image: i64 = p_image;
 	let l_name: i64 = p_name;
 	return 0;

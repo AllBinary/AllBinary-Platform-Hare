@@ -38,7 +38,7 @@ fn LimitCommandsVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn LimitCommandsVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+fn LimitCommandsVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_command: i64 = l_anyType;
 	let l_booleanFactory: i64 = BooleanFactory__s_getInstance_0();

@@ -37,7 +37,7 @@ fn FillAnimation__new_4(p_pixelBuffer: i64, p_width: i64, p_height: i64, p_anima
 	};
 	return this;
 };
-fn FillAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn FillAnimation__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_changed: i64 = 0;
 	if (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))))) {
@@ -55,7 +55,7 @@ fn FillAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	};
 	return 0;
 };
-fn FillAnimation__m_changeBasicColor_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn FillAnimation__m_changeBasicColor_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_changed: i64 = 0;
 	if (jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))))) {
@@ -104,9 +104,9 @@ fn FillAnimation__m_setMaxScale_2__pDD(this: i64, p_maxScaleX: i64, p_maxScaleY:
 fn FillAnimation__m_updateModifiers_0(this: i64) i64 = {
 	return 0;
 };
-fn FillAnimation__m_paint_1__pO(this: i64, p_g: i64) i64 = {
+fn FillAnimation__m_paint_1__pO__xGraphics(this: i64, p_g: i64) i64 = {
 	let l_g: i64 = p_g;
-	jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
+	jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
 	if ((jexc != 0)) {
 		return 0;
 	};

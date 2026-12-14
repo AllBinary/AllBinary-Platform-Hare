@@ -44,15 +44,15 @@ fn NoMenuInputProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	return 0;
 };
-fn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	return 0;
 };
-fn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	return 0;
 };

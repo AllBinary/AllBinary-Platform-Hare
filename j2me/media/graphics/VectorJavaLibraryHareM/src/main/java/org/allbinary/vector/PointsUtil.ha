@@ -43,7 +43,7 @@ fn PointsUtil__s_getInstance_0() i64 = {
 	PointsUtil__clinit();
 	return PointsUtil__sget_instance();
 };
-fn PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 = {
+fn PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -54,12 +54,12 @@ fn PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) 
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66026: bool = true;
+		let jfirst_N65863: bool = true;
 		for (true) {
-			if ((!jfirst_N66026)) {
+			if ((!jfirst_N65863)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66026 = false;
+			jfirst_N65863 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -73,12 +73,12 @@ fn PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) 
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N66152: bool = true;
+				let jfirst_N65989: bool = true;
 				for (true) {
-					if ((!jfirst_N66152)) {
+					if ((!jfirst_N65989)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N66152 = false;
+					jfirst_N65989 = false;
 					if ((!jt(jb((l_index2 < l_size2))))) {
 						break;
 					};
@@ -113,12 +113,12 @@ fn PointsUtil__m_adjustXY_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) 
 	};
 	return l_newPoints;
 };
-fn PointsUtil__m_adjust_2__pAI(this: i64, p_points: i64, p_both: i64) i64 = {
+fn PointsUtil__m_adjust_2__pAI__xintAA_int(this: i64, p_points: i64, p_both: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_both: i64 = p_both;
-	return jm_adjust_3__hAII(this, l_points, l_both, l_both);
+	return jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both);
 };
-fn PointsUtil__m_adjust_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 = {
+fn PointsUtil__m_adjust_3__pAII__xintAA_int_int(this: i64, p_points: i64, p_x: i64, p_y: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -128,12 +128,12 @@ fn PointsUtil__m_adjust_3__pAII(this: i64, p_points: i64, p_x: i64, p_y: i64) i6
 	};
 	{
 		let l_index2: i64 = 0;
-		let jfirst_N67001: bool = true;
+		let jfirst_N66838: bool = true;
 		for (true) {
-			if ((!jfirst_N67001)) {
+			if ((!jfirst_N66838)) {
 				l_index2 = ji((l_index2 + 1));
 			};
-			jfirst_N67001 = false;
+			jfirst_N66838 = false;
 			if ((!jt(jb((l_index2 < jr_alen(l_points)))))) {
 				break;
 			};

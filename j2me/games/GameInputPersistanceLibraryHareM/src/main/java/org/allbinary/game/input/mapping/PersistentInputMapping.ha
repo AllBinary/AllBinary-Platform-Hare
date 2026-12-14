@@ -89,7 +89,7 @@ fn PersistentInputMapping__m_isDefaultNew_0(this: i64) i64 = {
 fn PersistentInputMapping__m_getDefault_0(this: i64) i64 = {
 	return InputToGameKeyMapping__s_getNullInstance_0();
 };
-fn PersistentInputMapping__m_setDefault_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_removeAll_0(jm_getInputMapping_0(this));
 	if ((jexc != 0)) {
@@ -105,7 +105,7 @@ fn PersistentInputMapping__m_setDefault_1__pO(this: i64, p_abeClientInformation:
 	};
 	return 0;
 };
-fn PersistentInputMapping__m_update_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
 	if ((jexc != 0)) {
@@ -117,7 +117,7 @@ fn PersistentInputMapping__m_update_1__pO(this: i64, p_abeClientInformation: i64
 	};
 	return 0;
 };
-fn PersistentInputMapping__m_save_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)));
 	if ((jexc != 0)) {
@@ -135,7 +135,7 @@ fn PersistentInputMapping__m_save_1__pO(this: i64, p_abeClientInformation: i64) 
 	};
 	return 0;
 };
-fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)));
 	if ((jexc != 0)) {
@@ -186,12 +186,12 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 	let l_gameActionInput: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72094: bool = true;
+		let jfirst_N70370: bool = true;
 		for (true) {
-			if ((!jfirst_N72094)) {
+			if ((!jfirst_N70370)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72094 = false;
+			jfirst_N70370 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -252,7 +252,7 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 	};
 	return 0;
 };
-fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this: i64, p_inputMappingEventListenerInterface: i64) i64 = {
+fn PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this: i64, p_inputMappingEventListenerInterface: i64) i64 = {
 	let l_inputMappingEventListenerInterface: i64 = p_inputMappingEventListenerInterface;
 	PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface);
 	return 0;
@@ -263,7 +263,7 @@ fn PersistentInputMapping__m_getInputMappingEventListenerInterface_0(this: i64) 
 fn PersistentInputMapping__m_getInputMapping_0(this: i64) i64 = {
 	return PersistentInputMapping__uget_inputMapping(this);
 };
-fn PersistentInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) i64 = {
+fn PersistentInputMapping__m_isDelete_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))));
 	if ((jexc != 0)) {
@@ -271,7 +271,7 @@ fn PersistentInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) i64 = {
 	};
 	return 0;
 };
-fn PersistentInputMapping__m_isSystemInput_1__pO(this: i64, p_input: i64) i64 = {
+fn PersistentInputMapping__m_isSystemInput_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))));
 	if ((jexc != 0)) {

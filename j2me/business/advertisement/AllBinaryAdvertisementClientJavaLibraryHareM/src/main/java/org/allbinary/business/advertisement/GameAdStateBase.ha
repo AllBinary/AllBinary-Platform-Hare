@@ -36,11 +36,11 @@ fn GameAdStateBase__new_1(p_adConfiguration: i64) i64 = {
 	};
 	return this;
 };
-fn GameAdStateBase__m_initViewArray_1__pA(this: i64, p_viewArray: i64) i64 = {
+fn GameAdStateBase__m_initViewArray_1__pA__xAnyA(this: i64, p_viewArray: i64) i64 = {
 	let l_viewArray: i64 = p_viewArray;
 	return 0;
 };
-fn GameAdStateBase__m_onStart_1__pO(this: i64, p_anyType: i64) i64 = {
+fn GameAdStateBase__m_onStart_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	jm_init_0(this);
 	if ((jexc != 0)) {
@@ -64,7 +64,7 @@ fn GameAdStateBase__m_show_0(this: i64) i64 = {
 fn GameAdStateBase__m_hide_0(this: i64) i64 = {
 	return 0;
 };
-fn GameAdStateBase__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -72,7 +72,7 @@ fn GameAdStateBase__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
 	};
 	return 0;
 };
-fn GameAdStateBase__m_processAdState_2__pOO(this: i64, p_gameState: i64, p_gameType: i64) i64 = {
+fn GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this: i64, p_gameState: i64, p_gameType: i64) i64 = {
 	let l_gameState: i64 = p_gameState;
 	let l_gameType: i64 = p_gameType;
 	return 0;

@@ -30,16 +30,16 @@ fn AnimationDamageFloaters__init_4(this: i64, p_layerInterface: i64, p_animation
 	AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
 	{
 		let l_index: i64 = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1));
-		let jfirst_N71435: bool = true;
+		let jfirst_N72755: bool = true;
 		for (true) {
-			if ((!jfirst_N71435)) {
+			if ((!jfirst_N72755)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N71435 = false;
+			jfirst_N72755 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
-			jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)));
+			jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -82,7 +82,7 @@ fn AnimationDamageFloaters__m_add_1__pI(this: i64, p_damage: i64) i64 = {
 	};
 	return 0;
 };
-fn AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn AnimationDamageFloaters__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	for (true) {
 		let l_viewPosition: i64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -99,12 +99,12 @@ fn AnimationDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N72163: bool = true;
+			let jfirst_N73483: bool = true;
 			for (true) {
-				if ((!jfirst_N72163)) {
+				if ((!jfirst_N73483)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N72163 = false;
+				jfirst_N73483 = false;
 				if ((!jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))))) {
 					break;
 				};

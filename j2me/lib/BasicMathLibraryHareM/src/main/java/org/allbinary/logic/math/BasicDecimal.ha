@@ -78,7 +78,7 @@ fn BasicDecimal__m_setlong_1__pL(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicDecimal__m_set_1__pO(this: i64, p_bigDecimal: i64) i64 = {
+fn BasicDecimal__m_set_1__pO__xBasicDecimal(this: i64, p_bigDecimal: i64) i64 = {
 	let l_bigDecimal: i64 = p_bigDecimal;
 	BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal));
 	if ((jexc != 0)) {
@@ -108,7 +108,7 @@ fn BasicDecimal__m_addlong_1__pL(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicDecimal__m_add_1__pO(this: i64, p_bigDecimal: i64) i64 = {
+fn BasicDecimal__m_add_1__pO__xBasicDecimal(this: i64, p_bigDecimal: i64) i64 = {
 	let l_bigDecimal: i64 = p_bigDecimal;
 	BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
 	if ((jexc != 0)) {
@@ -138,7 +138,7 @@ fn BasicDecimal__m_subtractlong_1__pL(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicDecimal__m_subtract_1__pO(this: i64, p_bigDecimal: i64) i64 = {
+fn BasicDecimal__m_subtract_1__pO__xBasicDecimal(this: i64, p_bigDecimal: i64) i64 = {
 	let l_bigDecimal: i64 = p_bigDecimal;
 	BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
 	if ((jexc != 0)) {
@@ -168,7 +168,7 @@ fn BasicDecimal__m_multiplylong_1__pL(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicDecimal__m_multiply_1__pO(this: i64, p_bigDecimal: i64) i64 = {
+fn BasicDecimal__m_multiply_1__pO__xBasicDecimal(this: i64, p_bigDecimal: i64) i64 = {
 	let l_bigDecimal: i64 = p_bigDecimal;
 	BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
 	if ((jexc != 0)) {
@@ -198,7 +198,7 @@ fn BasicDecimal__m_dividelong_1__pL(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicDecimal__m_divide_1__pO(this: i64, p_bigDecimal: i64) i64 = {
+fn BasicDecimal__m_divide_1__pO__xBasicDecimal(this: i64, p_bigDecimal: i64) i64 = {
 	let l_bigDecimal: i64 = p_bigDecimal;
 	BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)));
 	if ((jexc != 0)) {

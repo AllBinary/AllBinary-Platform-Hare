@@ -28,21 +28,21 @@ fn OpenGLVUtilBase__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
+fn OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_target: i64 = p_target;
 	let l_pname: i64 = p_pname;
 	let l_param: i64 = p_param;
 	return 0;
 };
-fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
+fn OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this: i64, p_gl: i64, p_target: i64, p_pname: i64, p_param: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_target: i64 = p_target;
 	let l_pname: i64 = p_pname;
 	let l_param: i64 = p_param;
 	return 0;
 };
-fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) i64 = {
+fn OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this: i64, p_gl: i64, p_textureId: i64, p_target: i64, p_generateMipMap: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_textureId: i64 = p_textureId;
 	let l_target: i64 = p_target;

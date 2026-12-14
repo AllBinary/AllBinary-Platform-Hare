@@ -89,7 +89,7 @@ fn CommandForm__new_4(p_commandListener: i64, p_formTitle: i64, p_backgrounBasic
 	};
 	return this;
 };
-fn CommandForm__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn CommandForm__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	return 0;
 };
@@ -117,7 +117,7 @@ fn CommandForm__m_update_0(this: i64) i64 = {
 fn CommandForm__m_getSourceId_0(this: i64) i64 = {
 	return 0;
 };
-fn CommandForm__m_addCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn CommandForm__m_addCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
 	if ((jexc != 0)) {
@@ -136,12 +136,12 @@ fn CommandForm__m_removeAllCommands_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N78666: bool = true;
+		let jfirst_N73825: bool = true;
 		for (true) {
-			if ((!jfirst_N78666)) {
+			if ((!jfirst_N73825)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N78666 = false;
+			jfirst_N73825 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

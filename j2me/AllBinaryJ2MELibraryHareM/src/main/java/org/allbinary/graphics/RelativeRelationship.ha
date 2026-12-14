@@ -68,7 +68,7 @@ fn RelativeRelationship__m_getZ_0(this: i64) i64 = {
 fn RelativeRelationship__m_getTypesAllowedList_0(this: i64) i64 = {
 	return RelativeRelationship__uget_typesAllowedList(this);
 };
-fn RelativeRelationship__m_setTypesAllowedList_1__pO(this: i64, p_typesAllowedList: i64) i64 = {
+fn RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(this: i64, p_typesAllowedList: i64) i64 = {
 	let l_typesAllowedList: i64 = p_typesAllowedList;
 	RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList);
 	return 0;

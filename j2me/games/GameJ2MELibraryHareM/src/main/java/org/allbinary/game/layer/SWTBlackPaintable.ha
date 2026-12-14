@@ -37,7 +37,7 @@ fn SWTBlackPaintable__new_0() i64 = {
 	};
 	return this;
 };
-fn SWTBlackPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn SWTBlackPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
 	if ((jexc != 0)) {

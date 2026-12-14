@@ -79,12 +79,12 @@ fn DownGameKeyEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67439: bool = true;
+		let jfirst_N67113: bool = true;
 		for (true) {
-			if ((!jfirst_N67439)) {
+			if ((!jfirst_N67113)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67439 = false;
+			jfirst_N67113 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -99,7 +99,7 @@ fn DownGameKeyEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -107,12 +107,12 @@ fn DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_ev
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67640: bool = true;
+		let jfirst_N67314: bool = true;
 		for (true) {
-			if ((!jfirst_N67640)) {
+			if ((!jfirst_N67314)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67640 = false;
+			jfirst_N67314 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -127,7 +127,7 @@ fn DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_ev
 	};
 	return 0;
 };
-fn DownGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -135,12 +135,12 @@ fn DownGameKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInt
 	};
 	{
 		let l_index: i64 = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1));
-		let jfirst_N67872: bool = true;
+		let jfirst_N67546: bool = true;
 		for (true) {
-			if ((!jfirst_N67872)) {
+			if ((!jfirst_N67546)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67872 = false;
+			jfirst_N67546 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

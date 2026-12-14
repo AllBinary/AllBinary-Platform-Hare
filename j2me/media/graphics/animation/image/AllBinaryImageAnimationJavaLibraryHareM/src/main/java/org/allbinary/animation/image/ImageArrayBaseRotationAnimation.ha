@@ -35,7 +35,7 @@ fn ImageArrayBaseRotationAnimation__init_3(this: i64, p_originalImageArray: i64,
 	};
 	ImageArrayBaseRotationAnimation__initFields(this);
 	ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray);
-	jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
+	jm_setImageArray_1__hU__xImageA(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -137,14 +137,14 @@ fn ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this: i64, p_index2: i64) i
 	};
 	return 0;
 };
-fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
 fn ImageArrayBaseRotationAnimation__m_getSequence_0(this: i64) i64 = {
 	return PrimitiveIntUtil__s_getArrayInstance_0();
 };
-fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: i64, p_imageArray: i64) i64 = {
+fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this: i64, p_imageArray: i64) i64 = {
 	let l_imageArray: i64 = p_imageArray;
 	ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray);
 	ImageArrayBaseRotationAnimation__uset_totalFrames(this, jr_alen(l_imageArray));
@@ -154,7 +154,7 @@ fn ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: i64, p_imageArra
 	};
 	return 0;
 };
-fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -172,12 +172,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(this: i64) i64 = {
 	let l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75182: bool = true;
+		let jfirst_N73015: bool = true;
 		for (true) {
-			if ((!jfirst_N75182)) {
+			if ((!jfirst_N73015)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75182 = false;
+			jfirst_N73015 = false;
 			if ((!jt(jb((l_index < l_size2))))) {
 				break;
 			};
@@ -193,12 +193,12 @@ fn ImageArrayBaseRotationAnimation__m_close_0(this: i64) i64 = {
 	let l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N75351: bool = true;
+		let jfirst_N73184: bool = true;
 		for (true) {
-			if ((!jfirst_N75351)) {
+			if ((!jfirst_N73184)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N75351 = false;
+			jfirst_N73184 = false;
 			if ((!jt(jb((l_index_d1 < l_size))))) {
 				break;
 			};
@@ -225,12 +225,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(this: i64) i64 = {
 	let l_size2: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75640: bool = true;
+		let jfirst_N73473: bool = true;
 		for (true) {
-			if ((!jfirst_N75640)) {
+			if ((!jfirst_N73473)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75640 = false;
+			jfirst_N73473 = false;
 			if ((!jt(jb((l_index < l_size2))))) {
 				break;
 			};
@@ -246,12 +246,12 @@ fn ImageArrayBaseRotationAnimation__m_finalize_0(this: i64) i64 = {
 	let l_size: i64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N75809: bool = true;
+		let jfirst_N73642: bool = true;
 		for (true) {
-			if ((!jfirst_N75809)) {
+			if ((!jfirst_N73642)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N75809 = false;
+			jfirst_N73642 = false;
 			if ((!jt(jb((l_index_d1 < l_size))))) {
 				break;
 			};

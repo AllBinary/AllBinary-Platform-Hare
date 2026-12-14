@@ -32,7 +32,7 @@ fn LockableFormPaintableFactory__new_1(p_lockedIndex: i64) i64 = {
 	};
 	return this;
 };
-fn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: i64, p_paintableForm: i64) i64 = {
+fn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: i64, p_paintableForm: i64) i64 = {
 	let l_paintableForm: i64 = p_paintableForm;
 	return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
 };

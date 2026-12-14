@@ -67,7 +67,7 @@ fn InGameFeatureChoiceGroups__s_getMultipleInstance_0() i64 = {
 fn InGameFeatureChoiceGroups__m_get_0(this: i64) i64 = {
 	return InGameFeatureChoiceGroups__uget_hashtable(this);
 };
-fn InGameFeatureChoiceGroups__m_add_2__pSO(this: i64, p_name: i64, p_list: i64) i64 = {
+fn InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this: i64, p_name: i64, p_list: i64) i64 = {
 	let l_name: i64 = p_name;
 	let l_list: i64 = p_list;
 	jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);

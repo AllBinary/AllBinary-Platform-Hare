@@ -61,7 +61,7 @@ fn SmallBasicColorCacheFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn SmallBasicColorCacheFactory__m_add_1__pO(this: i64, p_basicDefaultColor: i64) i64 = {
+fn SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this: i64, p_basicDefaultColor: i64) i64 = {
 	let l_basicDefaultColor: i64 = p_basicDefaultColor;
 	jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor);
 	if ((jexc != 0)) {
@@ -79,12 +79,12 @@ fn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this: i64, p_colorAsInt: 
 	let l_basicColor: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66862: bool = true;
+		let jfirst_N66581: bool = true;
 		for (true) {
-			if ((!jfirst_N66862)) {
+			if ((!jfirst_N66581)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66862 = false;
+			jfirst_N66581 = false;
 			if ((!jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this)))))) {
 				break;
 			};

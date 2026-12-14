@@ -37,7 +37,7 @@ fn SelectableTextItem__new_5(p_label: i64, p_layout: i64, p_altText: i64, p_back
 fn SelectableTextItem__m_isFocusable_0(this: i64) i64 = {
 	return 1;
 };
-fn SelectableTextItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

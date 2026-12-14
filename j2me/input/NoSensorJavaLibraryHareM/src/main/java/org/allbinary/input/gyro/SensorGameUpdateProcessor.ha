@@ -33,7 +33,7 @@ fn SensorGameUpdateProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn SensorGameUpdateProcessor__m_setInputSensor_1__pO(this: i64, p_inputSensor: i64) i64 = {
+fn SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this: i64, p_inputSensor: i64) i64 = {
 	let l_inputSensor: i64 = p_inputSensor;
 	SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor);
 	return 0;
@@ -41,11 +41,11 @@ fn SensorGameUpdateProcessor__m_setInputSensor_1__pO(this: i64, p_inputSensor: i
 fn SensorGameUpdateProcessor__m_getInputSensor_0(this: i64) i64 = {
 	return SensorGameUpdateProcessor__uget_inputSensor(this);
 };
-fn SensorGameUpdateProcessor__m_process_1__pO(this: i64, p_anyType: i64) i64 = {
+fn SensorGameUpdateProcessor__m_process_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return 0;
 };
-fn SensorGameUpdateProcessor__m_sendNotifications_1__pO(this: i64, p_anyType: i64) i64 = {
+fn SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return 0;
 };
@@ -57,7 +57,7 @@ fn SensorGameUpdateProcessor__m_isAnySensor_0(this: i64) i64 = {
 	};
 };
 fn SensorGameUpdateProcessor__m_setNoSensors_0(this: i64) i64 = {
-	jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0());
+	jm_setInputSensor_1__hU__xNoAllBinarySensor(this, NoAllBinarySensor__s_getInstance_0());
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -35,7 +35,7 @@ fn CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: i64, p_si
 	let l_size: i64 = p_size;
 	return jr_newArray(l_size);
 };
-fn CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationArray: i64) i64 = {
+fn CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: i64, p_animationArray: i64) i64 = {
 	let l_animationArray: i64 = p_animationArray;
 	return CompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
 };

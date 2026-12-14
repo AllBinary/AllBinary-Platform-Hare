@@ -59,7 +59,7 @@ fn Log__m_toString_0(this: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_clazz: i64 = jr_classNameOf(Log__uget_anyType(this));
+	let l_clazz: i64 = jr_classOfObject(Log__uget_anyType(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

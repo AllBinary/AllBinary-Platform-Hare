@@ -28,7 +28,7 @@ fn OpenGLESStrings__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLESStrings__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESStrings__m_set_1__pO__xGL10(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	jthrow(RuntimeException__new_0());
 	if ((jexc != 0)) {
@@ -36,17 +36,7 @@ fn OpenGLESStrings__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_initFont_3__pOII(this: i64, p_gl: i64, p_width: i64, p_height: i64) i64 = {
-	let l_gl: i64 = p_gl;
-	let l_width: i64 = p_width;
-	let l_height: i64 = p_height;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	};
-	return 0;
-};
-fn OpenGLESStrings__m_update_3__pOII(this: i64, p_gl: i64, p_width: i64, p_height: i64) i64 = {
+fn OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(this: i64, p_gl: i64, p_width: i64, p_height: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
@@ -56,7 +46,17 @@ fn OpenGLESStrings__m_update_3__pOII(this: i64, p_gl: i64, p_width: i64, p_heigh
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_drawChar_6__pOOCIII(this: i64, p_gl: i64, p_graphics: i64, p_character: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
+fn OpenGLESStrings__m_update_3__pOII__xGL10_int_int(this: i64, p_gl: i64, p_width: i64, p_height: i64) i64 = {
+	let l_gl: i64 = p_gl;
+	let l_width: i64 = p_width;
+	let l_height: i64 = p_height;
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
+};
+fn OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(this: i64, p_gl: i64, p_graphics: i64, p_character: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_graphics: i64 = p_graphics;
 	let l_character: i64 = p_character;
@@ -69,7 +69,7 @@ fn OpenGLESStrings__m_drawChar_6__pOOCIII(this: i64, p_gl: i64, p_graphics: i64,
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: i64, p_gl: i64, p_graphics: i64, p_data: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
+fn OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(this: i64, p_gl: i64, p_graphics: i64, p_data: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_graphics: i64 = p_graphics;
 	let l_data: i64 = p_data;
@@ -84,7 +84,7 @@ fn OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: i64, p_gl: i64, p_graphics: i
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_drawString_6__pOOSIII(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
+fn OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
@@ -97,7 +97,7 @@ fn OpenGLESStrings__m_drawString_6__pOOSIII(this: i64, p_gl: i64, p_graphics: i6
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_len: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
+fn OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(this: i64, p_gl: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_len: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
@@ -120,7 +120,7 @@ fn OpenGLESStrings__m_charWidth_1__pC(this: i64, p_ch: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLESStrings__m_charsWidth_3__pAII(this: i64, p_ch: i64, p_offset: i64, p_length: i64) i64 = {
+fn OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(this: i64, p_ch: i64, p_offset: i64, p_length: i64) i64 = {
 	let l_ch: i64 = p_ch;
 	let l_offset: i64 = p_offset;
 	let l_length: i64 = p_length;

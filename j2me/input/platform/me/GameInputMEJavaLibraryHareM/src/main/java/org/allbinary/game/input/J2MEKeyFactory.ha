@@ -57,9 +57,9 @@ fn J2MEKeyFactory__m_init_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = jr_alen(l_gameKeyArray);
-		let jfirst_N67387: bool = true;
+		let jfirst_N67042: bool = true;
 		for (true) {
-			jfirst_N67387 = false;
+			jfirst_N67042 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -74,53 +74,53 @@ fn J2MEKeyFactory__m_init_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isSubmission_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isSubmission_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isDelete_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isDelete_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isBackSpace_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	return 0;
 };
-fn J2MEKeyFactory__m_isUp_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isUp_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isDown_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isDown_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isLeft_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isLeft_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isRight_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isRight_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;
 	};
 	return 0;
 };
-fn J2MEKeyFactory__m_isEnter_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEKeyFactory__m_isEnter_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))))) {
 		return 1;

@@ -44,7 +44,7 @@ fn ByteUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn ByteUtil__m_xor_2__pAI(this: i64, p_array: i64, p_mask: i64) i64 = {
+fn ByteUtil__m_xor_2__pAI__xbyteA_byte(this: i64, p_array: i64, p_mask: i64) i64 = {
 	let l_array: i64 = p_array;
 	let l_mask: i64 = p_mask;
 	let l_bytes: i64 = jr_newArray(jr_alen(l_array));
@@ -70,7 +70,7 @@ fn ByteUtil__m_xor_2__pAI(this: i64, p_array: i64, p_mask: i64) i64 = {
 	};
 	return l_bytes;
 };
-fn ByteUtil__m_not_1__pA(this: i64, p_array: i64) i64 = {
+fn ByteUtil__m_not_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	let l_bytes: i64 = jr_newArray(jr_alen(l_array));
 	if ((jexc != 0)) {
@@ -90,7 +90,7 @@ fn ByteUtil__m_not_1__pA(this: i64, p_array: i64) i64 = {
 	};
 	return l_bytes;
 };
-fn ByteUtil__m_xorByte_2__pAI(this: i64, p_array: i64, p_index: i64) i64 = {
+fn ByteUtil__m_xorByte_2__pAI__xbyteA_int(this: i64, p_array: i64, p_index: i64) i64 = {
 	let l_array: i64 = p_array;
 	let l_index: i64 = p_index;
 	let l_mask: i64 = 0;
@@ -118,9 +118,9 @@ fn ByteUtil__m_xorByte_2__pAI(this: i64, p_array: i64, p_index: i64) i64 = {
 	if (jt(jb((l_index == 7)))) {
 		l_mask = jr_i8(((-127)));
 	};
-	return jm_xor_2__hAI(this, l_array, l_mask);
+	return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask);
 };
-fn ByteUtil__m_compare_2__pAA(this: i64, p_newByteArray: i64, p_oldByteArray: i64) i64 = {
+fn ByteUtil__m_compare_2__pAA__xbyteA_byteA(this: i64, p_newByteArray: i64, p_oldByteArray: i64) i64 = {
 	let l_newByteArray: i64 = p_newByteArray;
 	let l_oldByteArray: i64 = p_oldByteArray;
 	if (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray))))) {
@@ -150,7 +150,7 @@ fn ByteUtil__m_compare_2__pAA(this: i64, p_newByteArray: i64, p_oldByteArray: i6
 	};
 	return 1;
 };
-fn ByteUtil__m_compareWithStats_4__pAIAA(this: i64, p_newByteArray: i64, p_newSize: i64, p_oldByteArray: i64, p_stats: i64) i64 = {
+fn ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this: i64, p_newByteArray: i64, p_newSize: i64, p_oldByteArray: i64, p_stats: i64) i64 = {
 	let l_newByteArray: i64 = p_newByteArray;
 	let l_newSize: i64 = p_newSize;
 	let l_oldByteArray: i64 = p_oldByteArray;

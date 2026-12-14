@@ -85,12 +85,12 @@ fn HealthHudWidget__m_update_0(this: i64) i64 = {
 	if (jt(jb((HealthHudWidget__uget_xArray(this) != 0)))) {
 		{
 			let l_index: i64 = 0;
-			let jfirst_N70183: bool = true;
+			let jfirst_N69592: bool = true;
 			for (true) {
-				if ((!jfirst_N70183)) {
+				if ((!jfirst_N69592)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N70183 = false;
+				jfirst_N69592 = false;
 				if ((!jt(jb((l_index < jr_alen(HealthHudWidget__uget_xArray(this))))))) {
 					break;
 				};
@@ -136,7 +136,7 @@ fn HealthHudWidget__m_onHealthChange_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn HealthHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HealthHudWidget__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -144,12 +144,12 @@ fn HealthHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71174: bool = true;
+		let jfirst_N70583: bool = true;
 		for (true) {
-			if ((!jfirst_N71174)) {
+			if ((!jfirst_N70583)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71174 = false;
+			jfirst_N70583 = false;
 			if ((!jt(jb((l_index < HealthHudWidget__uget_max(this)))))) {
 				break;
 			};
@@ -166,7 +166,7 @@ fn HealthHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn HealthHudWidget__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HealthHudWidget__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

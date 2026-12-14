@@ -57,7 +57,7 @@ fn CanvasDrawLineString__new_2(p_x: i64, p_y: i64) i64 = {
 	};
 	return this;
 };
-fn CanvasDrawLineString__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -73,7 +73,7 @@ fn CanvasDrawLineString__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i
 	};
 	return 0;
 };
-fn CanvasDrawLineString__m_paint_3__pOSI(this: i64, p_graphics: i64, p_string: i64, p_line: i64) i64 = {
+fn CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(this: i64, p_graphics: i64, p_string: i64, p_line: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_line: i64 = p_line;

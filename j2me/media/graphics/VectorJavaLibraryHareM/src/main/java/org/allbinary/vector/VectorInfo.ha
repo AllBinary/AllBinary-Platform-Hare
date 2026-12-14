@@ -57,7 +57,7 @@ fn VectorInfo__m_setHeight_1__pI(this: i64, p_height: i64) i64 = {
 fn VectorInfo__m_getPoints_0(this: i64) i64 = {
 	return VectorInfo__uget_points(this);
 };
-fn VectorInfo__m_setPoints_1__pA(this: i64, p_points: i64) i64 = {
+fn VectorInfo__m_setPoints_1__pA__xintAA(this: i64, p_points: i64) i64 = {
 	let l_points: i64 = p_points;
 	VectorInfo__uset_points(this, l_points);
 	return 0;

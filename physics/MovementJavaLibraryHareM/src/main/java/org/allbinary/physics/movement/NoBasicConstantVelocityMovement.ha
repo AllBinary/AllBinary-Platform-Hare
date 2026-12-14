@@ -29,7 +29,7 @@ fn NoBasicConstantVelocityMovement__new_0() i64 = {
 	};
 	return this;
 };
-fn NoBasicConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) i64 = {
+fn NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	return 0;
 };

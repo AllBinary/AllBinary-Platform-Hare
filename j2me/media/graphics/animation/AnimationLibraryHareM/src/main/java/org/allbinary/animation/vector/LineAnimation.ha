@@ -96,7 +96,7 @@ fn LineAnimation__m_setPosition_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64)
 	LineAnimation__uset_newLine(this, LineAnimation__uget_tempLine(this));
 	return 0;
 };
-fn LineAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn LineAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -117,7 +117,7 @@ fn LineAnimation__m_nextFrame_0(this: i64) i64 = {
 fn LineAnimation__m_getBasicColorP_0(this: i64) i64 = {
 	return Animation__m_getBasicColorP_0(this);
 };
-fn LineAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn LineAnimation__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {

@@ -60,12 +60,12 @@ fn BasicUserRoles__m_getRole_1__pS(this: i64, p_role: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66691: bool = true;
+		let jfirst_N66344: bool = true;
 		for (true) {
-			if ((!jfirst_N66691)) {
+			if ((!jfirst_N66344)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66691 = false;
+			jfirst_N66344 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

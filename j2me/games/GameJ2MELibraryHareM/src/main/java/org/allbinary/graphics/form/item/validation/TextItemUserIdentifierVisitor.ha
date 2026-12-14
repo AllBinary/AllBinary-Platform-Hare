@@ -34,7 +34,7 @@ fn TextItemUserIdentifierVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn TextItemUserIdentifierVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+fn TextItemUserIdentifierVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_value: i64 = l_anyType;
 	if (jt(jb((jm_length_0(l_value) < 2)))) {

@@ -30,7 +30,7 @@ fn CollidableCharacterNoDamageBehavior__new_1(p_collidable: i64) i64 = {
 	};
 	return this;
 };
-fn CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	let l_collisionTypeFactory: i64 = CollisionTypeFactory__s_getInstance_0();
@@ -52,7 +52,7 @@ fn CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this: i64, p_ownerLayer
 	};
 	return 0;
 };
-fn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this);

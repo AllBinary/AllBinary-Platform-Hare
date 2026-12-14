@@ -28,7 +28,7 @@ fn AllAnalogControllerVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn AllAnalogControllerVisitor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInputProcessor: i64) i64 = {
+fn AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInputProcessor: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_analogLocationInputProcessor: i64 = p_analogLocationInputProcessor;
 	let l_analogLocationInputList: i64 = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0());
@@ -38,12 +38,12 @@ fn AllAnalogControllerVisitor__m_process_2__pOO(this: i64, p_allbinaryLayerManag
 	let l_analogLocationInput: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(l_analogLocationInputList) - 1));
-		let jfirst_N68345: bool = true;
+		let jfirst_N67777: bool = true;
 		for (true) {
-			if ((!jfirst_N68345)) {
+			if ((!jfirst_N67777)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68345 = false;
+			jfirst_N67777 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

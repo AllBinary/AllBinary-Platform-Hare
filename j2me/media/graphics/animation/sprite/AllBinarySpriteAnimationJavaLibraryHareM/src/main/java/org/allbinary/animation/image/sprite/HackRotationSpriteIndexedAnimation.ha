@@ -39,7 +39,7 @@ fn HackRotationSpriteIndexedAnimation__new_4(p_sprite: i64, p_image: i64, p_angl
 fn HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(this: i64) i64 = {
 	return jm_getSize_0(this);
 };
-fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_g: i64, p_frame: i64, p_x: i64, p_y: i64) i64 = {
+fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this: i64, p_g: i64, p_frame: i64, p_x: i64, p_y: i64) i64 = {
 	let l_g: i64 = p_g;
 	let l_frame: i64 = p_frame;
 	let l_x: i64 = p_x;
@@ -54,7 +54,7 @@ fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_g: i64
 	};
 	return 0;
 };
-fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) i64 = {
+fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_g: i64, p_x: i64, p_y: i64) i64 = {
 	let l_g: i64 = p_g;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -68,7 +68,7 @@ fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_
 	};
 	return 0;
 };
-fn HackRotationSpriteIndexedAnimation__m_paint_1__pO(this: i64, p_g: i64) i64 = {
+fn HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this: i64, p_g: i64) i64 = {
 	let l_g: i64 = p_g;
 	jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
 	if ((jexc != 0)) {
@@ -104,7 +104,7 @@ fn HackRotationSpriteIndexedAnimation__m_setFrame_1__pI(this: i64, p_frame: i64)
 fn HackRotationSpriteIndexedAnimation__m_getFrame_0(this: i64) i64 = {
 	return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this));
 };
-fn HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };

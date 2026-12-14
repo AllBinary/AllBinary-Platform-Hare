@@ -32,7 +32,7 @@ fn MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSelectionForm
 	};
 	return this;
 };
-fn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics);
 	if ((jexc != 0)) {

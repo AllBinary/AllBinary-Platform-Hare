@@ -86,12 +86,12 @@ fn StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66891: bool = true;
+		let jfirst_N66515: bool = true;
 		for (true) {
-			if ((!jfirst_N66891)) {
+			if ((!jfirst_N66515)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66891 = false;
+			jfirst_N66515 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -105,7 +105,7 @@ fn StringUtil__m_count_2__pSC(this: i64, p_string: i64, p_aChar: i64) i64 = {
 	};
 	return l_count;
 };
-fn StringUtil__m_toString_1__pO(this: i64, p_anyType: i64) i64 = {
+fn StringUtil__m_toString_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	if (jt(jb((l_anyType != 0)))) {
 		return jm_toString_0(l_anyType);

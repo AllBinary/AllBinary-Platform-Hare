@@ -37,7 +37,7 @@ fn GameKeyFromMotionGestureEventListener__new_0() i64 = {
 	};
 	return this;
 };
-fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -45,7 +45,7 @@ fn GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: i64, p_eventObje
 	};
 	return 0;
 };
-fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) i64 = {
+fn GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this: i64, p_completeMotionGestureInputEvent: i64) i64 = {
 	let l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
 	for (true) {
 		let l_gameKeyCompleteMotionGestureInputEvent: i64 = l_completeMotionGestureInputEvent;

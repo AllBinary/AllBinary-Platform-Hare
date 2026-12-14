@@ -36,7 +36,7 @@ fn CommandTextItemArrayFactory__new_1(p_visitorInterface: i64) i64 = {
 	};
 	return this;
 };
-fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 = {
+fn CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this: i64, p_vector: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 = {
 	let l_vector: i64 = p_vector;
 	let l_backgroundBasicColor: i64 = p_backgroundBasicColor;
 	let l_foregroundBasicColor: i64 = p_foregroundBasicColor;
@@ -68,12 +68,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 	let l_command: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N73899: bool = true;
+		let jfirst_N75966: bool = true;
 		for (true) {
-			if ((!jfirst_N73899)) {
+			if ((!jfirst_N75966)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N73899 = false;
+			jfirst_N75966 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -109,12 +109,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 	let l_size2: i64 = jr_alen(l_textItemArray);
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N74434: bool = true;
+		let jfirst_N76501: bool = true;
 		for (true) {
-			if ((!jfirst_N74434)) {
+			if ((!jfirst_N76501)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N74434 = false;
+			jfirst_N76501 = false;
 			if ((!jt(jb((l_index_d1 < l_size2))))) {
 				break;
 			};

@@ -42,7 +42,7 @@ fn NullPlayerGameInputComposite__new_0() i64 = {
 fn NullPlayerGameInputComposite__m_getName_0(this: i64) i64 = {
 	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 };
-fn NullPlayerGameInputComposite__m_processInput_1__pO(this: i64, p_layerManager: i64) i64 = {
+fn NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(this: i64, p_layerManager: i64) i64 = {
 	let l_layerManager: i64 = p_layerManager;
 	return 0;
 };

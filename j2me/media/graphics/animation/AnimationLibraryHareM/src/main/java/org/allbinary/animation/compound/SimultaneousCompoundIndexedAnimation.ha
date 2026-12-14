@@ -38,9 +38,9 @@ fn SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(this: i64, p_frameInde
 	let l_indexedAnimation: i64 = 0;
 	{
 		let l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-		let jfirst_N68138: bool = true;
+		let jfirst_N67547: bool = true;
 		for (true) {
-			jfirst_N68138 = false;
+			jfirst_N67547 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -77,9 +77,9 @@ fn SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: i64) i64 = {
 	let l_indexedAnimation: i64 = 0;
 	{
 		let l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-		let jfirst_N68625: bool = true;
+		let jfirst_N68034: bool = true;
 		for (true) {
-			jfirst_N68625 = false;
+			jfirst_N68034 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -98,7 +98,7 @@ fn SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
@@ -108,9 +108,9 @@ fn SimultaneousCompoundIndexedAnimation__m_getSequence_0(this: i64) i64 = {
 fn SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: i64) i64 = {
 	{
 		let l_index: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-		let jfirst_N68929: bool = true;
+		let jfirst_N68338: bool = true;
 		for (true) {
-			jfirst_N68929 = false;
+			jfirst_N68338 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -125,19 +125,19 @@ fn SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
 	let l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69127: bool = true;
+		let jfirst_N68536: bool = true;
 		for (true) {
-			if ((!jfirst_N69127)) {
+			if ((!jfirst_N68536)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69127 = false;
+			jfirst_N68536 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -152,7 +152,7 @@ fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics
 	};
 	return 0;
 };
-fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -160,12 +160,12 @@ fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_
 	let l_size: i64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69408: bool = true;
+		let jfirst_N68817: bool = true;
 		for (true) {
-			if ((!jfirst_N69408)) {
+			if ((!jfirst_N68817)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69408 = false;
+			jfirst_N68817 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -183,7 +183,7 @@ fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_
 fn SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: i64) i64 = {
 	return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this);
 };
-fn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: i64, p_animationInterfaceArray: i64) i64 = {
+fn SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this: i64, p_animationInterfaceArray: i64) i64 = {
 	let l_animationInterfaceArray: i64 = p_animationInterfaceArray;
 	SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
 	return 0;

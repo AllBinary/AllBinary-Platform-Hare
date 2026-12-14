@@ -53,7 +53,7 @@ fn ImageRotationUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage: i64, p_image: i64, p_totalAngle: i64) i64 = {
+fn ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: i64, p_originalImage: i64, p_image: i64, p_totalAngle: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
 	let l_image: i64 = p_image;
 	let l_totalAngle: i64 = p_totalAngle;
@@ -101,7 +101,7 @@ fn ImageRotationUtil__m_rotateImage_3__pOOI(this: i64, p_originalImage: i64, p_i
 	};
 	return 0;
 };
-fn ImageRotationUtil__m_createRotatedImage_2__pOI(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) i64 = {
+fn ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: i64, p_originalImage: i64, p_rotationInDegrees: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
 	let l_rotationInDegrees: i64 = p_rotationInDegrees;
 	return l_originalImage;

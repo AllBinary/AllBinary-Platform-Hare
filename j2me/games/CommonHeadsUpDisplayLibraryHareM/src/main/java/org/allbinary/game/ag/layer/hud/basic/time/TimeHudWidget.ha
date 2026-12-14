@@ -65,7 +65,7 @@ fn TimeHudWidget__new_5(p_location: i64, p_direction: i64, p_bufferZone: i64, p_
 	};
 	return this;
 };
-fn TimeHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -110,7 +110,7 @@ fn TimeHudWidget__m_set_0(this: i64) i64 = {
 fn TimeHudWidget__m_getTimer_0(this: i64) i64 = {
 	return TimeHudWidget__uget_timer(this);
 };
-fn TimeHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn TimeHudWidget__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this));
 	if ((jexc != 0)) {

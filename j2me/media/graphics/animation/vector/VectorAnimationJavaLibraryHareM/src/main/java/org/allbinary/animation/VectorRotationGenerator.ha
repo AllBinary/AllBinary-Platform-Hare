@@ -57,11 +57,11 @@ fn VectorRotationGenerator__new_0() i64 = {
 	};
 	return this;
 };
-fn VectorRotationGenerator__m_getInstance_1__pO(this: i64, p_vectorRotationInfo: i64) i64 = {
+fn VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this: i64, p_vectorRotationInfo: i64) i64 = {
 	let l_vectorRotationInfo: i64 = p_vectorRotationInfo;
-	return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
+	return jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo));
 };
-fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64, p_height: i64, p_points: i64, p_frames: i64) i64 = {
+fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this: i64, p_width: i64, p_height: i64, p_points: i64, p_frames: i64) i64 = {
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
 	let l_points: i64 = p_points;
@@ -84,16 +84,16 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64
 		let l_size: i64 = jr_alen(l_points);
 		{
 			let l_index: i64 = 0;
-			let jfirst_N69311: bool = true;
+			let jfirst_N68043: bool = true;
 			for (true) {
-				if ((!jfirst_N69311)) {
+				if ((!jfirst_N68043)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N69311 = false;
+				jfirst_N68043 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
-				jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+				jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -104,7 +104,7 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64
 		};
 		let l_index_d1: i64 = 0;
 		for (jt(jb((l_index_d1 < l_totalAngle)))) {
-			jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index_d1)));
+			jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index_d1)));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -117,7 +117,11 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_newPoints;
+		let jreturn_N68474: i64 = l_newPoints;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68474;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -137,7 +141,7 @@ fn VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: i64, p_width: i64
 	};
 	return 0;
 };
-fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: i64, p_width: i64, p_height: i64, p_pointBasicArrayList: i64, p_angle: i64) i64 = {
+fn VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this: i64, p_width: i64, p_height: i64, p_pointBasicArrayList: i64, p_angle: i64) i64 = {
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
 	let l_pointBasicArrayList: i64 = p_pointBasicArrayList;

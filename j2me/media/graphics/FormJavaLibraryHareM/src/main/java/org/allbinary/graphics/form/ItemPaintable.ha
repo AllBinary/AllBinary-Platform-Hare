@@ -28,7 +28,7 @@ fn ItemPaintable__new_0() i64 = {
 	};
 	return this;
 };
-fn ItemPaintable__m_paint_4__pOIII(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) i64 = {
+fn ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_currentIndex: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_currentIndex: i64 = p_currentIndex;
 	let l_x: i64 = p_x;

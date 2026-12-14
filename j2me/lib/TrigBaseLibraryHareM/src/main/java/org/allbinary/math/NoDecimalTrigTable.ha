@@ -4425,12 +4425,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(this: i64, p_dx: i64, p_dy: i64) i64 = {
 	if (jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy < 0)))))))) {
 		{
 			let l_index: i64 = 180;
-			let jfirst_N106635: bool = true;
+			let jfirst_N106110: bool = true;
 			for (true) {
-				if ((!jfirst_N106635)) {
+				if ((!jfirst_N106110)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N106635 = false;
+				jfirst_N106110 = false;
 				if ((!jt(jb((l_index > 90))))) {
 					break;
 				};
@@ -4449,12 +4449,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(this: i64, p_dx: i64, p_dy: i64) i64 = {
 	} else if (jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy <= 0)))))))) {
 		{
 			let l_index_d1: i64 = 270;
-			let jfirst_N106432: bool = true;
+			let jfirst_N105907: bool = true;
 			for (true) {
-				if ((!jfirst_N106432)) {
+				if ((!jfirst_N105907)) {
 					l_index_d1 = ji((l_index_d1 - 1));
 				};
-				jfirst_N106432 = false;
+				jfirst_N105907 = false;
 				if ((!jt(jb((l_index_d1 > 180))))) {
 					break;
 				};
@@ -4469,12 +4469,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(this: i64, p_dx: i64, p_dy: i64) i64 = {
 	} else if (jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy > 0)))))))) {
 		{
 			let l_index_d2: i64 = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1)));
-			let jfirst_N106089: bool = true;
+			let jfirst_N105564: bool = true;
 			for (true) {
-				if ((!jfirst_N106089)) {
+				if ((!jfirst_N105564)) {
 					l_index_d2 = ji((l_index_d2 - 1));
 				};
-				jfirst_N106089 = false;
+				jfirst_N105564 = false;
 				if ((!jt(jb((l_index_d2 > 270))))) {
 					break;
 				};
@@ -4493,12 +4493,12 @@ fn NoDecimalTrigTable__m_antiTan_2__pII(this: i64, p_dx: i64, p_dy: i64) i64 = {
 	} else if (jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy >= 0)))))))) {
 		{
 			let l_index_d3: i64 = 90;
-			let jfirst_N105886: bool = true;
+			let jfirst_N105361: bool = true;
 			for (true) {
-				if ((!jfirst_N105886)) {
+				if ((!jfirst_N105361)) {
 					l_index_d3 = ji((l_index_d3 - 1));
 				};
-				jfirst_N105886 = false;
+				jfirst_N105361 = false;
 				if ((!jt(jb((l_index_d3 > 0))))) {
 					break;
 				};
@@ -4620,23 +4620,23 @@ fn NoDecimalTrigTable__m_antiTanDebug_4__pIIII(this: i64, p_screenX: i64, p_scre
 	let l_angle: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N108493: bool = true;
+		let jfirst_N107968: bool = true;
 		for (true) {
-			if ((!jfirst_N108493)) {
+			if ((!jfirst_N107968)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N108493 = false;
+			jfirst_N107968 = false;
 			if ((!jt(jb((l_index < jr_alen(l_dx)))))) {
 				break;
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N108501: bool = true;
+				let jfirst_N107976: bool = true;
 				for (true) {
-					if ((!jfirst_N108501)) {
+					if ((!jfirst_N107976)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N108501 = false;
+					jfirst_N107976 = false;
 					if ((!jt(jb((l_index2 < jr_alen(l_dy)))))) {
 						break;
 					};

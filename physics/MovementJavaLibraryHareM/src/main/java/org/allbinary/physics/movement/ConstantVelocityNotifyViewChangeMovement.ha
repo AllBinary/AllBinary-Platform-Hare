@@ -39,7 +39,7 @@ fn ConstantVelocityNotifyViewChangeMovement__new_0() i64 = {
 	};
 	return this;
 };
-fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_speedBasicDecimal: i64 = p_speedBasicDecimal;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
@@ -48,13 +48,13 @@ fn ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: i64, p_speedBa
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+	jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: i64, p_layer: i64, p_radius: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	let l_radius: i64 = p_radius;
 	let l_angle: i64 = p_angle;
@@ -81,7 +81,7 @@ fn ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this: 
 	};
 	return 0;
 };
-fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: i64, p_layer: i64) i64 = {
+fn ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	let l_x: i64 = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)));
 	if ((jexc != 0)) {

@@ -56,11 +56,11 @@ fn ImageModifierUtil__s_getInstanceOrCreate_0() i64 = {
 	ImageModifierUtil__clinit();
 	return ImageModifierUtil__sget_instance();
 };
-fn ImageModifierUtil__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	return 0;
 };
-fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) i64 = {
+fn ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) i64 = {
 	let l_unusedOriginalImage: i64 = p_unusedOriginalImage;
 	let l_image: i64 = p_image;
 	let l_imageIndex: i64 = p_imageIndex;
@@ -101,23 +101,23 @@ fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64,
 		let l_index3: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N75051: bool = true;
+			let jfirst_N72318: bool = true;
 			for (true) {
-				if ((!jfirst_N75051)) {
+				if ((!jfirst_N72318)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N75051 = false;
+				jfirst_N72318 = false;
 				if ((!jt(jb((l_index < l_width))))) {
 					break;
 				};
 				{
 					let l_index2: i64 = 0;
-					let jfirst_N75059: bool = true;
+					let jfirst_N72326: bool = true;
 					for (true) {
-						if ((!jfirst_N75059)) {
+						if ((!jfirst_N72326)) {
 							l_index2 = ji((l_index2 + 1));
 						};
-						jfirst_N75059 = false;
+						jfirst_N72326 = false;
 						if ((!jt(jb((l_index2 < l_height))))) {
 							break;
 						};
@@ -161,7 +161,7 @@ fn ImageModifierUtil__m_setColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64,
 	};
 	return 0;
 };
-fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) i64 = {
+fn ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_basicColor: i64) i64 = {
 	let l_unusedOriginalImage: i64 = p_unusedOriginalImage;
 	let l_image: i64 = p_image;
 	let l_imageIndex: i64 = p_imageIndex;
@@ -220,12 +220,12 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i
 		let l_size: i64 = jr_alen(jgetf_data(l_imageData));
 		{
 			let l_index: i64 = 0;
-			let jfirst_N77046: bool = true;
+			let jfirst_N74313: bool = true;
 			for (true) {
-				if ((!jfirst_N77046)) {
+				if ((!jfirst_N74313)) {
 					l_index = ji((l_index + 4));
 				};
-				jfirst_N77046 = false;
+				jfirst_N74313 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -264,7 +264,7 @@ fn ImageModifierUtil__m_changeColor_4__pOOIO(this: i64, p_unusedOriginalImage: i
 	};
 	return 0;
 };
-fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_alphaInt: i64) i64 = {
+fn ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: i64, p_unusedOriginalImage: i64, p_image: i64, p_imageIndex: i64, p_alphaInt: i64) i64 = {
 	let l_unusedOriginalImage: i64 = p_unusedOriginalImage;
 	let l_image: i64 = p_image;
 	let l_imageIndex: i64 = p_imageIndex;
@@ -289,7 +289,7 @@ fn ImageModifierUtil__m_setAlpha_4__pOOII(this: i64, p_unusedOriginalImage: i64,
 	};
 	return 0;
 };
-fn ImageModifierUtil__m_setAlphaSWT_2__pOI(this: i64, p_image: i64, p_alphaInt: i64) i64 = {
+fn ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(this: i64, p_image: i64, p_alphaInt: i64) i64 = {
 	let l_image: i64 = p_image;
 	let l_alphaInt: i64 = p_alphaInt;
 	let l_alpha: i64 = jr_i8(l_alphaInt);
@@ -313,7 +313,7 @@ fn ImageModifierUtil__m_setAlphaSWT_2__pOI(this: i64, p_image: i64, p_alphaInt: 
 	};
 	return 0;
 };
-fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64) i64 = {
+fn ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: i64, p_originalImageArray: i64) i64 = {
 	let l_originalImageArray: i64 = p_originalImageArray;
 	for (true) {
 		let l_newImageArray: i64 = jr_newArray(jr_alen(l_originalImageArray));
@@ -324,12 +324,12 @@ fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64
 		let l_originalImage: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N78809: bool = true;
+			let jfirst_N76076: bool = true;
 			for (true) {
-				if ((!jfirst_N78809)) {
+				if ((!jfirst_N76076)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N78809 = false;
+				jfirst_N76076 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -350,7 +350,11 @@ fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_newImageArray;
+		let jreturn_N76292: i64 = l_newImageArray;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N76292;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -370,7 +374,7 @@ fn ImageModifierUtil__m_getImageArray_1__pA(this: i64, p_originalImageArray: i64
 	};
 	return 0;
 };
-fn ImageModifierUtil__m_handleImage_3__pAIO(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) i64 = {
+fn ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: i64, p_imageArray: i64, p_index: i64, p_image: i64) i64 = {
 	let l_imageArray: i64 = p_imageArray;
 	let l_index: i64 = p_index;
 	let l_image: i64 = p_image;

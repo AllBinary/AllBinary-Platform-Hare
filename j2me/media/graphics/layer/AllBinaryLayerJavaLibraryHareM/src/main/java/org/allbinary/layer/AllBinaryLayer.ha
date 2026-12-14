@@ -53,7 +53,7 @@ fn AllBinaryLayer__init_3(this: i64, p_name: i64, p_rectangle: i64, p_viewPositi
 	};
 	AllBinaryLayer__initFields(this);
 	let l_localName: i64 = 0;
-	l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
+	l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -136,7 +136,7 @@ fn AllBinaryLayer__m_setVisible_1__pZ(this: i64, p_visible: i64) i64 = {
 fn AllBinaryLayer__m_isVisible_0(this: i64) i64 = {
 	return Layer__m_isVisible_0(this);
 };
-fn AllBinaryLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn AllBinaryLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	Layer__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
@@ -144,11 +144,11 @@ fn AllBinaryLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn AllBinaryLayer__m_onChangeEvent_1__pO(this: i64, p_layerManagerEvent: i64) i64 = {
+fn AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: i64, p_layerManagerEvent: i64) i64 = {
 	let l_layerManagerEvent: i64 = p_layerManagerEvent;
 	return 0;
 };
-fn AllBinaryLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
@@ -186,7 +186,7 @@ fn AllBinaryLayer__m_getHalfDepth_0(this: i64) i64 = {
 fn AllBinaryLayer__m_getViewPosition_0(this: i64) i64 = {
 	return AllBinaryLayer__uget_viewPosition(this);
 };
-fn AllBinaryLayer__m_setViewPosition_1__pO(this: i64, p_viewPosition: i64) i64 = {
+fn AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this: i64, p_viewPosition: i64) i64 = {
 	let l_viewPosition: i64 = p_viewPosition;
 	AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
 	return 0;
@@ -215,7 +215,7 @@ fn AllBinaryLayer__m_getType_0(this: i64) i64 = {
 fn AllBinaryLayer__m_getMultiPlayerType_0(this: i64) i64 = {
 	return ((-1));
 };
-fn AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 = {
+fn AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this: i64, p_stringBuffer: i64) i64 = {
 	let l_stringBuffer: i64 = p_stringBuffer;
 	let l_commonSeps: i64 = CommonSeps__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -237,7 +237,7 @@ fn AllBinaryLayer__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 = 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+	jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE());
 	if ((jexc != 0)) {
 		return 0;
 	};

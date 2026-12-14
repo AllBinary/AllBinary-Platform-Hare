@@ -56,7 +56,7 @@ fn GameMidletStateFactory__s_getInstance_0() i64 = {
 fn GameMidletStateFactory__m_getCurrentGameState_0(this: i64) i64 = {
 	return GameMidletStateFactory__uget_currentGameState(this);
 };
-fn GameMidletStateFactory__m_setCurrentGameState_1__pO(this: i64, p_currentGameState: i64) i64 = {
+fn GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(this: i64, p_currentGameState: i64) i64 = {
 	let l_currentGameState: i64 = p_currentGameState;
 	jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(" GameState: ")), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str("setCurrentGameState"));
 	if ((jexc != 0)) {

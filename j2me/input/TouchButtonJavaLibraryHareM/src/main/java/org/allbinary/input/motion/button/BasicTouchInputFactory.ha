@@ -119,7 +119,7 @@ fn BasicTouchInputFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn BasicTouchInputFactory__m_init_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 = {
+fn BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(this: i64, p_inputToGameKeyMapping: i64) i64 = {
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	if (jt(jnot(BasicTouchInputFactory__uget_initialized(this)))) {
 		BasicTouchInputFactory__uset_initialized(this, 1);
@@ -182,7 +182,7 @@ fn BasicTouchInputFactory__m_init_1__pO(this: i64, p_inputToGameKeyMapping: i64)
 	};
 	return 0;
 };
-fn BasicTouchInputFactory__m_updateAll_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 = {
+fn BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this: i64, p_inputToGameKeyMapping: i64) i64 = {
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
 	if ((jexc != 0)) {
@@ -190,7 +190,7 @@ fn BasicTouchInputFactory__m_updateAll_1__pO(this: i64, p_inputToGameKeyMapping:
 	};
 	return 0;
 };
-fn BasicTouchInputFactory__m_updateAllFromList_2__pOO(this: i64, p_list: i64, p_inputToGameKeyMapping: i64) i64 = {
+fn BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this: i64, p_list: i64, p_inputToGameKeyMapping: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str("updateAll"));
@@ -200,12 +200,12 @@ fn BasicTouchInputFactory__m_updateAllFromList_2__pOO(this: i64, p_list: i64, p_
 	let l_touchButtonInput: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(l_list) - 1));
-		let jfirst_N71622: bool = true;
+		let jfirst_N70232: bool = true;
 		for (true) {
-			if ((!jfirst_N71622)) {
+			if ((!jfirst_N70232)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N71622 = false;
+			jfirst_N70232 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

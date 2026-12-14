@@ -69,12 +69,12 @@ fn PrimitiveLongSingleton__m_getNumberFromChar_1__pC(this: i64, p_numberAsChar: 
 	let l_size: i64 = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66717: bool = true;
+		let jfirst_N66384: bool = true;
 		for (true) {
-			if ((!jfirst_N66717)) {
+			if ((!jfirst_N66384)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66717 = false;
+			jfirst_N66384 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

@@ -56,7 +56,7 @@ fn BasicCryptUtil__s_getInstance_0() i64 = {
 	BasicCryptUtil__clinit();
 	return BasicCryptUtil__sget_instance();
 };
-fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: i64, p_inputStream: i64, p_cryptInterface: i64) i64 = {
+fn BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this: i64, p_inputStream: i64, p_cryptInterface: i64) i64 = {
 	let l_inputStream: i64 = p_inputStream;
 	let l_cryptInterface: i64 = p_cryptInterface;
 	let l_buffer: i64 = ByteArrayOutputStream__new_0();

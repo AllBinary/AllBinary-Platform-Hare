@@ -37,7 +37,7 @@ fn HighScoresHelper2__new_0() i64 = {
 	};
 	return this;
 };
-fn HighScoresHelper2__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighScores: i64) i64 = {
+fn HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this: i64, p_selectedHighScores: i64) i64 = {
 	let l_selectedHighScores: i64 = p_selectedHighScores;
 	HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores);
 	return 0;
@@ -45,9 +45,9 @@ fn HighScoresHelper2__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighSco
 fn HighScoresHelper2__m_getSelectedHighScores_0(this: i64) i64 = {
 	return HighScoresHelper2__uget_selectedHighScores(this);
 };
-fn HighScoresHelper2__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) i64 = {
+fn HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this: i64, p_highScoresArrayP: i64) i64 = {
 	let l_highScoresArrayP: i64 = p_highScoresArrayP;
-	HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+	HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -63,7 +63,7 @@ fn HighScoresHelper2__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: 
 };
 fn HighScoresHelper2__m_selectHighScores_0(this: i64) i64 = {
 	if (jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0)))) {
-		jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0());
+		jm_setSelectedHighScores_1__hU__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0());
 		if ((jexc != 0)) {
 			return 0;
 		};

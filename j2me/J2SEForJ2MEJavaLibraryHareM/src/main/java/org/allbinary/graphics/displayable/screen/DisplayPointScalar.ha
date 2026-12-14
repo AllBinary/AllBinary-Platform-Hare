@@ -52,7 +52,7 @@ fn DisplayPointScalar__m_processY_1__pI(this: i64, p_value: i64) i64 = {
 	let l_value: i64 = p_value;
 	return l_value;
 };
-fn DisplayPointScalar__m_process_1__pO(this: i64, p_point: i64) i64 = {
+fn DisplayPointScalar__m_process_1__pO__xGPoint(this: i64, p_point: i64) i64 = {
 	let l_point: i64 = p_point;
 	return l_point;
 };

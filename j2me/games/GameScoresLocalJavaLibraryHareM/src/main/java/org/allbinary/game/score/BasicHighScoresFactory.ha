@@ -57,7 +57,7 @@ fn BasicHighScoresFactory__new_2(p_abeClientInformation: i64, p_softwareInformat
 	};
 	return this;
 };
-fn BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) i64 = {
+fn BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) i64 = {
 	let l_gameInfo: i64 = p_gameInfo;
 	let l_highScoresResultsListener: i64 = p_highScoresResultsListener;
 	jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str("Getting Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(this));
@@ -70,7 +70,7 @@ fn BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, 
 	};
 	return 0;
 };
-fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64, p_preload: i64) i64 = {
+fn BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64, p_preload: i64) i64 = {
 	let l_gameInfo: i64 = p_gameInfo;
 	let l_highScoresResultsListener: i64 = p_highScoresResultsListener;
 	let l_preload: i64 = p_preload;

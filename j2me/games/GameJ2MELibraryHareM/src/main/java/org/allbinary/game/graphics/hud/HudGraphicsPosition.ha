@@ -66,7 +66,7 @@ fn HudGraphicsPosition__m_setAnchor_1__pI(this: i64, p_anchor: i64) i64 = {
 fn HudGraphicsPosition__m_getPoint_0(this: i64) i64 = {
 	return HudGraphicsPosition__uget_point(this);
 };
-fn HudGraphicsPosition__m_setPoint_1__pO(this: i64, p_point: i64) i64 = {
+fn HudGraphicsPosition__m_setPoint_1__pO__xGPoint(this: i64, p_point: i64) i64 = {
 	let l_point: i64 = p_point;
 	HudGraphicsPosition__uset_point(this, l_point);
 	return 0;

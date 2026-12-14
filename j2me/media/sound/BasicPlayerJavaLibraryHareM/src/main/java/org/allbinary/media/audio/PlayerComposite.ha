@@ -50,7 +50,7 @@ fn PlayerComposite__new_2(p_player: i64, p_repeatTime: i64) i64 = {
 	};
 	return this;
 };
-fn PlayerComposite__m_addPlayerListener_1__pO(this: i64, p_playerListener: i64) i64 = {
+fn PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(this: i64, p_playerListener: i64) i64 = {
 	let l_playerListener: i64 = p_playerListener;
 	jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
 	if ((jexc != 0)) {
@@ -58,7 +58,7 @@ fn PlayerComposite__m_addPlayerListener_1__pO(this: i64, p_playerListener: i64) 
 	};
 	return 0;
 };
-fn PlayerComposite__m_removePlayerListener_1__pO(this: i64, p_playerListener: i64) i64 = {
+fn PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(this: i64, p_playerListener: i64) i64 = {
 	let l_playerListener: i64 = p_playerListener;
 	jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
 	if ((jexc != 0)) {
@@ -145,8 +145,25 @@ fn PlayerComposite__m_setLoopCount_1__pI(this: i64, p_count: i64) i64 = {
 fn PlayerComposite__m_setMediaTime_1__pL(this: i64, p_now: i64) i64 = {
 	let l_now: i64 = p_now;
 	for (true) {
-		return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+		let jreturn_N78861: i64 = jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N78861;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str("setMediaTime"), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return ((-1));
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 fn PlayerComposite__m_start_0(this: i64) i64 = {
 	for (true) {

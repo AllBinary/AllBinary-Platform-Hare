@@ -56,7 +56,35 @@ fn NumberStringHudFactory__s_getInstance_0() i64 = {
 };
 fn NumberStringHudFactory__m_createHud_0(this: i64) i64 = {
 	for (true) {
-		return NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+		let jreturn_N68218: i64 = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68218;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		let l_logUtil: i64 = LogUtil__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jthrow(RuntimeException__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 

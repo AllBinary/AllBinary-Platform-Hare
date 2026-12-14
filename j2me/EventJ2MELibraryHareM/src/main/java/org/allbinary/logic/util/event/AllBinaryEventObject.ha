@@ -46,7 +46,7 @@ fn AllBinaryEventObject__new_1(p_anyType: i64) i64 = {
 fn AllBinaryEventObject__m_getSource_0(this: i64) i64 = {
 	return AllBinaryEventObject__uget_source(this);
 };
-fn AllBinaryEventObject__m_setSource_1__pO(this: i64, p_source: i64) i64 = {
+fn AllBinaryEventObject__m_setSource_1__pO__xAny(this: i64, p_source: i64) i64 = {
 	let l_source: i64 = p_source;
 	AllBinaryEventObject__uset_source(this, l_source);
 	return 0;

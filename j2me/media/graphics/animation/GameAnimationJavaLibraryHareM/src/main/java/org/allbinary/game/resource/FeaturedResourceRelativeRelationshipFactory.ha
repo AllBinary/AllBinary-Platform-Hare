@@ -49,7 +49,7 @@ fn FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() i64 = {
 	FeaturedResourceRelativeRelationshipFactory__clinit();
 	return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE();
 };
-fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: i64, p_resource: i64, p_layer: i64) i64 = {
+fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this: i64, p_resource: i64, p_layer: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	let l_layer: i64 = p_layer;
 	let l_featureReleaseList: i64 = jm_getList_0(this);
@@ -62,12 +62,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69859: bool = true;
+		let jfirst_N71847: bool = true;
 		for (true) {
-			if ((!jfirst_N69859)) {
+			if ((!jfirst_N71847)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69859 = false;
+			jfirst_N71847 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -95,7 +95,7 @@ fn FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2_
 	};
 	return 0;
 };
-fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i64, p_list: i64, p_layer: i64) i64 = {
+fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this: i64, p_list: i64, p_layer: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_layer: i64 = p_layer;
 	let l_pointFactory: i64 = PointFactory__s_getInstance_0();
@@ -112,12 +112,12 @@ fn FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i64, p_
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70451: bool = true;
+		let jfirst_N72439: bool = true;
 		for (true) {
-			if ((!jfirst_N70451)) {
+			if ((!jfirst_N72439)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70451 = false;
+			jfirst_N72439 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

@@ -63,7 +63,7 @@ fn StringMaker__m_appendchar_1__pC(this: i64, p_c: i64) i64 = {
 	};
 	return this;
 };
-fn StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64, p_start: i64, p_end: i64) i64 = {
+fn StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this: i64, p_charArray: i64, p_start: i64, p_end: i64) i64 = {
 	let l_charArray: i64 = p_charArray;
 	let l_start: i64 = p_start;
 	let l_end: i64 = p_end;
@@ -73,12 +73,12 @@ fn StringMaker__m_appendCharArray_3__pAII(this: i64, p_charArray: i64, p_start: 
 	};
 	{
 		let l_index: i64 = l_start;
-		let jfirst_N67312: bool = true;
+		let jfirst_N66354: bool = true;
 		for (true) {
-			if ((!jfirst_N67312)) {
+			if ((!jfirst_N66354)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67312 = false;
+			jfirst_N66354 = false;
 			if ((!jt(jb((l_index < l_end))))) {
 				break;
 			};

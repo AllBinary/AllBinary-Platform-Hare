@@ -141,7 +141,11 @@ fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) i64 = {
 				break;
 			};
 		};
-		return OperatingSystemFactory__uget_genericOperatingSystem(this);
+		let jreturn_N69158: i64 = OperatingSystemFactory__uget_genericOperatingSystem(this);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N69158;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

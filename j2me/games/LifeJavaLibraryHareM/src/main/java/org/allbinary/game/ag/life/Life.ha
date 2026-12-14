@@ -27,8 +27,24 @@ fn Life__initFields(this: i64) i64 = {
 fn Life__s_createLife_0() i64 = {
 	Life__clinit();
 	for (true) {
-		return Life__new_2(jr_i16(0), jr_i16(0));
+		let jreturn_N65760: i64 = Life__new_2(jr_i16(0), jr_i16(0));
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N65760;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		jthrow(RuntimeException__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		};
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 fn Life__init_2(this: i64, p_lives: i64, p_maxlives: i64) i64 = {
 	let l_lives: i64 = p_lives;

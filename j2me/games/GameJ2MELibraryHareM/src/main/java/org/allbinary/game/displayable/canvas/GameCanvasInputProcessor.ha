@@ -122,7 +122,7 @@ fn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i
 	};
 	return 0;
 };
-fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) i64 = {
+fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	let l_keyCode: i64 = p_keyCode;
 	let l_deviceId: i64 = p_deviceId;
@@ -132,7 +132,7 @@ fn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: 
 	};
 	return 0;
 };
-fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64) i64 = {
+fn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	let l_keyCode: i64 = p_keyCode;
 	let l_deviceId: i64 = p_deviceId;

@@ -38,11 +38,11 @@ fn OpenGLESGraphics__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLESGraphics__m_updateGL_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESGraphics__m_updateGL_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };
-fn OpenGLESGraphics__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESGraphics__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };
@@ -61,7 +61,7 @@ fn OpenGLESGraphics__m_setCameraMode_0(this: i64) i64 = {
 fn OpenGLESGraphics__m_getGl10_0(this: i64) i64 = {
 	return OpenGLESGraphics__uget_gl(this);
 };
-fn OpenGLESGraphics__m_setFontDebug_2__pOO(this: i64, p_font: i64, p_fontDebug: i64) i64 = {
+fn OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this: i64, p_font: i64, p_fontDebug: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_fontDebug: i64 = p_fontDebug;
 	jthrow(RuntimeException__new_0());

@@ -31,7 +31,7 @@ fn UniformTextureOpenGLProcessor__new_2(p_shaderComposite: i64, p_handleIndex: i
 	};
 	return this;
 };
-fn UniformTextureOpenGLProcessor__m_process_3__pOOI(this: i64, p_gl: i64, p_unused: i64, p_index: i64) i64 = {
+fn UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this: i64, p_gl: i64, p_unused: i64, p_index: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_unused: i64 = p_unused;
 	let l_index: i64 = p_index;

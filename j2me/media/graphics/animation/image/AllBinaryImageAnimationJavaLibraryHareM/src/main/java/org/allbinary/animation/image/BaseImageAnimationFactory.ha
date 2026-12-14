@@ -75,7 +75,7 @@ fn BaseImageAnimationFactory__m_getImage_0(this: i64) i64 = {
 fn BaseImageAnimationFactory__m_getSequenceArray_0(this: i64) i64 = {
 	return BaseImageAnimationFactory__uget_sequenceArray(this);
 };
-fn BaseImageAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
 	if (jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this)))) {

@@ -83,7 +83,7 @@ fn AllBinaryMidlet__new_0() i64 = {
 	};
 	return this;
 };
-fn AllBinaryMidlet__m_setDisplay_1__pO(this: i64, p_newDisplay: i64) i64 = {
+fn AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this: i64, p_newDisplay: i64) i64 = {
 	let l_newDisplay: i64 = p_newDisplay;
 	let l_title: i64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 	if ((jexc != 0)) {
@@ -173,7 +173,7 @@ fn AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64) i64 = {
 	};
 	return 0;
 };
-fn AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: i64, p_hashtable: i64) i64 = {
+fn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"));
 	if ((jexc != 0)) {
@@ -196,7 +196,7 @@ fn AllBinaryMidlet__m_getCurrentStateHashtable_0(this: i64) i64 = {
 	};
 	return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
 };
-fn AllBinaryMidlet__m_commandAction_2__pOO(this: i64, p_command: i64, p_displayable: i64) i64 = {
+fn AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: i64, p_command: i64, p_displayable: i64) i64 = {
 	let l_command: i64 = p_command;
 	let l_displayable: i64 = p_displayable;
 	return 0;

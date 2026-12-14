@@ -29,7 +29,7 @@ fn GameInputLayerProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn GameInputLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 = {
+fn GameInputLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_index: i64 = p_index;
@@ -40,7 +40,7 @@ fn GameInputLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManag
 	};
 	return 0;
 };
-fn GameInputLayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn GameInputLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	if (jt(jm_implmentsGameInputInterface_0(l_layerInterface))) {
 		return 1;

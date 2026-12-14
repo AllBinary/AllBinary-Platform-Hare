@@ -44,7 +44,7 @@ fn MultiPlayerGameFeatureFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this: i64, p_anyType: i64) i64 = {
+fn MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
 	if ((jexc != 0)) {

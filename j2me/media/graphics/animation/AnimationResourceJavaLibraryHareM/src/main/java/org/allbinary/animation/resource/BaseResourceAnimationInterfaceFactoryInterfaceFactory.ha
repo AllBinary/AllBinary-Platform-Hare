@@ -65,12 +65,12 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64
 	};
 	return 0;
 };
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: i64, p_imageCache: i64, p_level: i64) i64 = {
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this: i64, p_imageCache: i64, p_level: i64) i64 = {
 	let l_imageCache: i64 = p_imageCache;
 	let l_level: i64 = p_level;
 	return 0;
 };
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this: i64, p_resource: i64, p_animationInterfaceFactoryInterface: i64) i64 = {
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this: i64, p_resource: i64, p_animationInterfaceFactoryInterface: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	let l_animationInterfaceFactoryInterface: i64 = p_animationInterfaceFactoryInterface;
 	if (jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource))) {
@@ -107,7 +107,7 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(t
 	};
 	return l_rectangleCanBeNull;
 };
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this: i64, p_resource: i64, p_rectangle: i64) i64 = {
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this: i64, p_resource: i64, p_rectangle: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	let l_rectangle: i64 = p_rectangle;
 	jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
@@ -129,10 +129,10 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfA
 		return RectangleFactory__sget_ARRAY_OF_ARRAYS();
 	};
 };
-fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this: i64, p_resource: i64, p_rectangleArrayOfArrays: i64) i64 = {
+fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this: i64, p_resource: i64, p_rectangleArrayOfArrays: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	let l_rectangleArrayOfArrays: i64 = p_rectangleArrayOfArrays;
-	jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+	jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -154,7 +154,7 @@ fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI
 	};
 };
 fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this: i64) i64 = {
-	return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+	return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jr_classOfObject(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
 };
 fn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this: i64) i64 = {
 	return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this);

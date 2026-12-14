@@ -48,7 +48,7 @@ fn OpenGLESGraphicsCompositeFactory__s_getInstance_0() i64 = {
 	OpenGLESGraphicsCompositeFactory__clinit();
 	return OpenGLESGraphicsCompositeFactory__sget_instance();
 };
-fn OpenGLESGraphicsCompositeFactory__m_set_1__pO(this: i64, p_openGLESGraphicsFactory: i64) i64 = {
+fn OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this: i64, p_openGLESGraphicsFactory: i64) i64 = {
 	let l_openGLESGraphicsFactory: i64 = p_openGLESGraphicsFactory;
 	OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory);
 	return 0;

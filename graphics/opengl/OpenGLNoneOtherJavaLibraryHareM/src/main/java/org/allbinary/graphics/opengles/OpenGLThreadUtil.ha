@@ -43,7 +43,7 @@ fn OpenGLThreadUtil__s_getInstance_0() i64 = {
 	OpenGLThreadUtil__clinit();
 	return OpenGLThreadUtil__sget_instance();
 };
-fn OpenGLThreadUtil__m_set_1__pO(this: i64, p_glSurfaceView: i64) i64 = {
+fn OpenGLThreadUtil__m_set_1__pO__xAny(this: i64, p_glSurfaceView: i64) i64 = {
 	let l_glSurfaceView: i64 = p_glSurfaceView;
 	return 0;
 };

@@ -30,7 +30,7 @@ fn SpecialRightGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer:
 	};
 	return this;
 };
-fn SpecialRightGameInputProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
+fn SpecialRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	jm_right_0(SpecialRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this));

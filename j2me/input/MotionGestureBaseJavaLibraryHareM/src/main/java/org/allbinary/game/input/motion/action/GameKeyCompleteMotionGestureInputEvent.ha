@@ -63,11 +63,11 @@ fn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this: i64) i64 = {
 };
 fn GameKeyCompleteMotionGestureInputEvent__m_update_0(this: i64) i64 = {
 	for (true) {
-		jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
+		jm_setGameKey_1__hU__xGameKey(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))));
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
+		jm_setGameKeyEvent_1__hU__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)));
 		if ((jexc != 0)) {
 			break;
 		};
@@ -90,7 +90,7 @@ fn GameKeyCompleteMotionGestureInputEvent__m_update_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent);
 	return 0;
@@ -98,7 +98,7 @@ fn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: i64, p_
 fn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: i64) i64 = {
 	return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
 };
-fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: i64, p_gameKey: i64) i64 = {
+fn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this: i64, p_gameKey: i64) i64 = {
 	let l_gameKey: i64 = p_gameKey;
 	GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey);
 	return 0;

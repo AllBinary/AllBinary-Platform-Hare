@@ -93,7 +93,7 @@ fn StartIntermissionPaintable__new_4(p_gameCanvas: i64, p_stringArray: i64, p_ba
 	};
 	return this;
 };
-fn StartIntermissionPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -109,7 +109,7 @@ fn StartIntermissionPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: 
 	};
 	return 0;
 };
-fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -134,12 +134,12 @@ fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_beginWidth: i64 = 0;
 	{
 		let l_index: i64 = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1));
-		let jfirst_N83800: bool = true;
+		let jfirst_N89673: bool = true;
 		for (true) {
-			if ((!jfirst_N83800)) {
+			if ((!jfirst_N89673)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N83800 = false;
+			jfirst_N89673 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -180,12 +180,12 @@ fn StartIntermissionPaintable__m_update_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1));
-		let jfirst_N84546: bool = true;
+		let jfirst_N90419: bool = true;
 		for (true) {
-			if ((!jfirst_N84546)) {
+			if ((!jfirst_N90419)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N84546 = false;
+			jfirst_N90419 = false;
 			if ((!jt(jb((l_index >= 1))))) {
 				break;
 			};
@@ -200,7 +200,7 @@ fn StartIntermissionPaintable__m_update_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn StartIntermissionPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	StartIntermissionPaintable__uset_basicColor(this, l_basicColor);
 	return 0;

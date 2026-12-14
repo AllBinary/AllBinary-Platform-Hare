@@ -60,11 +60,11 @@ fn LayerManager__new_1(p_layerManagerLogging: i64) i64 = {
 	};
 	return this;
 };
-fn LayerManager__m_contains_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManager__m_contains_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
 };
-fn LayerManager__m_update_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManager__m_update_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_had: i64 = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
 	if ((jexc != 0)) {
@@ -78,12 +78,12 @@ fn LayerManager__m_update_1__pO(this: i64, p_layerInterface: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N71528: bool = true;
+			let jfirst_N72700: bool = true;
 			for (true) {
-				if ((!jfirst_N71528)) {
+				if ((!jfirst_N72700)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N71528 = false;
+				jfirst_N72700 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -110,7 +110,7 @@ fn LayerManager__m_update_1__pO(this: i64, p_layerInterface: i64) i64 = {
 	};
 	return 0;
 };
-fn LayerManager__m_insert_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManager__m_insert_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_nextLayerInterface: i64 = 0;
 	let l_size: i64 = jm_size_0(LayerManager__uget_list(this));
@@ -119,12 +119,12 @@ fn LayerManager__m_insert_1__pO(this: i64, p_layerInterface: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71930: bool = true;
+		let jfirst_N73102: bool = true;
 		for (true) {
-			if ((!jfirst_N71930)) {
+			if ((!jfirst_N73102)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71930 = false;
+			jfirst_N73102 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -150,7 +150,7 @@ fn LayerManager__m_insert_1__pO(this: i64, p_layerInterface: i64) i64 = {
 	};
 	return 0;
 };
-fn LayerManager__m_append_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManager__m_append_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
 	if ((jexc != 0)) {
@@ -162,7 +162,7 @@ fn LayerManager__m_append_1__pO(this: i64, p_layerInterface: i64) i64 = {
 	};
 	return 0;
 };
-fn LayerManager__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p_index: i64) i64 = {
+fn LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: i64, p_layerInterface: i64, p_index: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_index: i64 = p_index;
 	jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
@@ -175,7 +175,7 @@ fn LayerManager__m_appendAt_2__pOI(this: i64, p_layerInterface: i64, p_index: i6
 	};
 	return 0;
 };
-fn LayerManager__m_remove_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManager__m_remove_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	{
 		jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
@@ -221,7 +221,7 @@ fn LayerManager__m_cleanup_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn LayerManager__m_paint_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) i64 = {
+fn LayerManager__m_paint_3__pOII__xGraphics_int_int(this: i64, p_g: i64, p_x: i64, p_y: i64) i64 = {
 	let l_g: i64 = p_g;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -229,9 +229,9 @@ fn LayerManager__m_paint_3__pOII(this: i64, p_g: i64, p_x: i64, p_y: i64) i64 = 
 		let l_comp: i64 = 0;
 		{
 			let l_index: i64 = jm_size_0(LayerManager__uget_list(this));
-			let jfirst_N73101: bool = true;
+			let jfirst_N74273: bool = true;
 			for (true) {
-				jfirst_N73101 = false;
+				jfirst_N74273 = false;
 				if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 					break;
 				};

@@ -39,7 +39,7 @@ fn NullRecordComparator__new_0() i64 = {
 	};
 	return this;
 };
-fn NullRecordComparator__m_compare_2__pAA(this: i64, p_rec1: i64, p_rec2: i64) i64 = {
+fn NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this: i64, p_rec1: i64, p_rec2: i64) i64 = {
 	let l_rec1: i64 = p_rec1;
 	let l_rec2: i64 = p_rec2;
 	return 0;

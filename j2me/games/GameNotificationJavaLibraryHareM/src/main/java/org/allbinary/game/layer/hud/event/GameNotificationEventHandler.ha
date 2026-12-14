@@ -70,7 +70,7 @@ fn GameNotificationEventHandler__s_getInstance_0() i64 = {
 	GameNotificationEventHandler__clinit();
 	return GameNotificationEventHandler__sget_instance();
 };
-fn GameNotificationEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
+fn GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	if (jt(jnot(GameNotificationEventHandler__uget_enabled(this)))) {

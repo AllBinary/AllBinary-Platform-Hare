@@ -28,7 +28,7 @@ fn LoadTextures__new_0() i64 = {
 	};
 	return this;
 };
-fn LoadTextures__m_load_1__pO(this: i64, p_gl: i64) i64 = {
+fn LoadTextures__m_load_1__pO__xGL10(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };

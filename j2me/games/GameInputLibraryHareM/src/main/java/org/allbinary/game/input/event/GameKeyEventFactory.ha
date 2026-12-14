@@ -82,17 +82,17 @@ fn GameKeyEventFactory__m_init_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = GameKeyEventFactory__uget_MAX_SOURCES(this);
-		let jfirst_N68434: bool = true;
+		let jfirst_N67244: bool = true;
 		for (true) {
-			jfirst_N68434 = false;
+			jfirst_N67244 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
 			{
 				let l_index2: i64 = l_size;
-				let jfirst_N68442: bool = true;
+				let jfirst_N67252: bool = true;
 				for (true) {
-					jfirst_N68442 = false;
+					jfirst_N67252 = false;
 					if ((!jt(jb((jr_predec(&l_index2) >= 0))))) {
 						break;
 					};
@@ -112,7 +112,7 @@ fn GameKeyEventFactory__m_init_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: i64, p_anyType: i64, p_key: i64) i64 = {
+fn GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this: i64, p_anyType: i64, p_key: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_key: i64 = p_key;
 	let l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key);
@@ -121,7 +121,7 @@ fn GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: i64, p_anyType: i64, p_
 	};
 	return l_gameKeyEvent;
 };
-fn GameKeyEventFactory__m_getInstanceForInput_2__pOO(this: i64, p_anyType: i64, p_input: i64) i64 = {
+fn GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this: i64, p_anyType: i64, p_input: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_input: i64 = p_input;
 	let l_gameKeyEvent: i64 = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input));

@@ -128,11 +128,11 @@ fn WindowsHardware__m_getComponent_1__pI(this: i64, p_index: i64) i64 = {
 fn WindowsHardware__m_toString_0(this: i64) i64 = {
 	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 };
-fn WindowsHardware__m_compareTo_1__pO(this: i64, p_hardwareInterface: i64) i64 = {
+fn WindowsHardware__m_compareTo_1__pO__xHardwareInterface(this: i64, p_hardwareInterface: i64) i64 = {
 	let l_hardwareInterface: i64 = p_hardwareInterface;
 	return 1;
 };
-fn WindowsHardware__m_difference_1__pO(this: i64, p_hardwareInterface: i64) i64 = {
+fn WindowsHardware__m_difference_1__pO__xHardwareInterface(this: i64, p_hardwareInterface: i64) i64 = {
 	let l_hardwareInterface: i64 = p_hardwareInterface;
 	return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
 };

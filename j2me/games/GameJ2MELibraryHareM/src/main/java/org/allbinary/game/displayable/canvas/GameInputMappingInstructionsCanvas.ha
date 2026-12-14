@@ -74,7 +74,7 @@ fn GameInputMappingInstructionsCanvas__init_2(this: i64, p_commandListener: i64,
 	if ((jexc != 0)) {
 		return 0;
 	};
-	GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+	GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -89,7 +89,7 @@ fn GameInputMappingInstructionsCanvas__new_2(p_commandListener: i64, p_allBinary
 	};
 	return this;
 };
-fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	jm_removeAllCommands_0(this);
 	if ((jexc != 0)) {
@@ -105,7 +105,7 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: i64, p_cmdList
 	};
 	return 0;
 };
-fn GameInputMappingInstructionsCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {

@@ -87,7 +87,7 @@ fn OpenGLESImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFactory: i6
 	};
 	return this;
 };
-fn OpenGLESImage__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESImage__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))));
 	if ((jexc != 0)) {
@@ -95,11 +95,11 @@ fn OpenGLESImage__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLESImage__m_initTexture_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESImage__m_initTexture_1__pO__xGL10(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };
-fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: i64, p_gl: i64, p_viewHeight: i64, p_x_src: i64, p_y_src: i64, p_width: i64, p_height: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_viewHeight: i64 = p_viewHeight;
 	let l_x_src: i64 = p_x_src;
@@ -111,7 +111,7 @@ fn OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: i64, p_gl: i64, p_viewHeight:
 	let l_z: i64 = p_z;
 	return 0;
 };
-fn OpenGLESImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

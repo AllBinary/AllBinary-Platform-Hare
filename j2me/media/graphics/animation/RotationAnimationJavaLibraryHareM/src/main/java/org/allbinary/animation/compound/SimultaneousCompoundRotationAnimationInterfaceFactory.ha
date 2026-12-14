@@ -41,7 +41,7 @@ fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(th
 	let l_size: i64 = p_size;
 	return jr_newArray(l_size);
 };
-fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this: i64, p_animationInterfaceArray: i64) i64 = {
+fn SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: i64, p_animationInterfaceArray: i64) i64 = {
 	let l_animationInterfaceArray: i64 = p_animationInterfaceArray;
 	return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
 };

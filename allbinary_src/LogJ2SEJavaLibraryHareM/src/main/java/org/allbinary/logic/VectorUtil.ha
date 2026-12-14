@@ -43,12 +43,12 @@ fn VectorUtil__s_getInstance_0() i64 = {
 	VectorUtil__clinit();
 	return VectorUtil__sget_instance();
 };
-fn VectorUtil__m_getSize_1__pO(this: i64, p_anyType: i64) i64 = {
+fn VectorUtil__m_getSize_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_vector: i64 = l_anyType;
 	return jm_size_0(l_vector);
 };
-fn VectorUtil__m_elementAt_2__pOI(this: i64, p_anyType: i64, p_index: i64) i64 = {
+fn VectorUtil__m_elementAt_2__pOI__xAny_int(this: i64, p_anyType: i64, p_index: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_index: i64 = p_index;
 	let l_vector: i64 = l_anyType;

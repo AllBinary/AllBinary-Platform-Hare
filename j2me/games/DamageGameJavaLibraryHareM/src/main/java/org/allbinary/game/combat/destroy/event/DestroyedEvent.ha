@@ -49,12 +49,12 @@ fn DestroyedEvent__m_getAllBinaryGameCanvas_0(this: i64) i64 = {
 fn DestroyedEvent__m_getLayerInterface_0(this: i64) i64 = {
 	return DestroyedEvent__uget_allBinaryLayerInterface(this);
 };
-fn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
+fn DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this: i64, p_allBinaryGameCanvas: i64) i64 = {
 	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
 	DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
 	return 0;
 };
-fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: i64, p_allBinaryLayerInterface: i64) i64 = {
+fn DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this: i64, p_allBinaryLayerInterface: i64) i64 = {
 	let l_allBinaryLayerInterface: i64 = p_allBinaryLayerInterface;
 	DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface);
 	return 0;

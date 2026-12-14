@@ -110,7 +110,7 @@ fn GameGraphicsResourceUtil__m_getString_0(this: i64) i64 = {
 	};
 	return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
 };
-fn GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: i64, p_graphicsFeature: i64) i64 = {
+fn GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this: i64, p_graphicsFeature: i64) i64 = {
 	let l_graphicsFeature: i64 = p_graphicsFeature;
 	let l_stringBuffer: i64 = StringMaker__new_0();
 	if ((jexc != 0)) {

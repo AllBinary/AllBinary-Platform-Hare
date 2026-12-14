@@ -39,11 +39,11 @@ fn BaseSecretComposite__new_0() i64 = {
 	};
 	return this;
 };
-fn BaseSecretComposite__m_encrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn BaseSecretComposite__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
 };
-fn BaseSecretComposite__m_decrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn BaseSecretComposite__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
 };

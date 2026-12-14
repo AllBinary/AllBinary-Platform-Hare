@@ -42,7 +42,7 @@ fn NullReader__new_0() i64 = {
 fn NullReader__m_read_0(this: i64) i64 = {
 	return ((-1));
 };
-fn NullReader__m_read_3__pAII(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) i64 = {
+fn NullReader__m_read_3__pAII__xcharA_int_int(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) i64 = {
 	let l_cbuf: i64 = p_cbuf;
 	let l_off: i64 = p_off;
 	let l_len: i64 = p_len;

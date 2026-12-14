@@ -46,7 +46,7 @@ fn GameInput__new_2(p_gameKeyEventList: i64, p_removalGameKeyEventList: i64) i64
 	};
 	return this;
 };
-fn GameInput__m_add_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn GameInput__m_add_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
 		return 0;
@@ -64,7 +64,7 @@ fn GameInput__m_add_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 	};
 	return 0;
 };
-fn GameInput__m_addForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn GameInput__m_addForRemoval_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
 	if ((jexc != 0)) {
@@ -72,7 +72,7 @@ fn GameInput__m_addForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 	};
 	return 0;
 };
-fn GameInput__m_isForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn GameInput__m_isForRemoval_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
 };
@@ -88,9 +88,9 @@ fn GameInput__m_removeNonAIInputGameKeyEvents_0(this: i64) i64 = {
 	let l_gameKeyEvent: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(l_list);
-		let jfirst_N69046: bool = true;
+		let jfirst_N67890: bool = true;
 		for (true) {
-			jfirst_N69046 = false;
+			jfirst_N67890 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -120,12 +120,12 @@ fn GameInput__m_update_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69389: bool = true;
+		let jfirst_N68233: bool = true;
 		for (true) {
-			if ((!jfirst_N69389)) {
+			if ((!jfirst_N68233)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69389 = false;
+			jfirst_N68233 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -135,9 +135,9 @@ fn GameInput__m_update_0(this: i64) i64 = {
 			};
 			{
 				let l_index2: i64 = jm_size_0(l_list);
-				let jfirst_N69452: bool = true;
+				let jfirst_N68296: bool = true;
 				for (true) {
-					jfirst_N69452 = false;
+					jfirst_N68296 = false;
 					if ((!jt(jb((jr_predec(&l_index2) >= 0))))) {
 						break;
 					};

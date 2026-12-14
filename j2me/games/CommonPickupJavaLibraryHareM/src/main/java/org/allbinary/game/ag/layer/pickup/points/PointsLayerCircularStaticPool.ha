@@ -35,7 +35,7 @@ fn PointsLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: i64, p
 	};
 	return this;
 };
-fn PointsLayerCircularStaticPool__m_visit_1__pO(this: i64, p_sourceLayerInterface: i64) i64 = {
+fn PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this: i64, p_sourceLayerInterface: i64) i64 = {
 	let l_sourceLayerInterface: i64 = p_sourceLayerInterface;
 	let l_pointsLayer: i64 = jm_getNextInstance_0(this);
 	if ((jexc != 0)) {

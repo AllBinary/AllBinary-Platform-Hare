@@ -85,7 +85,7 @@ fn RotationAnimation__m_setFrame_1__pI(this: i64, p_index: i64) i64 = {
 	};
 	return 0;
 };
-fn RotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) i64 = {
+fn RotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: i64, p_direction: i64) i64 = {
 	let l_direction: i64 = p_direction;
 	let l_angle: i64 = jm_getFrameAngle_1__hO__xDirection(RotationAnimation__uget_directionUtil(this), l_direction);
 	if ((jexc != 0)) {
@@ -97,7 +97,7 @@ fn RotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) i
 	};
 	return 0;
 };
-fn RotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) i64 = {
+fn RotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 = {
 	let l_angle: i64 = p_angle;
 	jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
 	if ((jexc != 0)) {
@@ -105,7 +105,7 @@ fn RotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) i64 = {
 	};
 	return 0;
 };
-fn RotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_angle: i64) i64 = {
+fn RotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 = {
 	let l_angle: i64 = p_angle;
 	jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle));
 	if ((jexc != 0)) {

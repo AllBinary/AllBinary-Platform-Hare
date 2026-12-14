@@ -47,7 +47,7 @@ fn PopupMenuInputProcessor__new_4(p_gameKeyEventList: i64, p_playerInputId: i64,
 	};
 	return this;
 };
-fn PopupMenuInputProcessor__m_init_1__pO(this: i64, p_rectangle: i64) i64 = {
+fn PopupMenuInputProcessor__m_init_1__pO__xRectangle(this: i64, p_rectangle: i64) i64 = {
 	let l_rectangle: i64 = p_rectangle;
 	PopupMenuInputProcessor__uset_rectangle(this, l_rectangle);
 	return 0;
@@ -85,12 +85,12 @@ fn PopupMenuInputProcessor__m_processInputList_0(this: i64) i64 = {
 		let l_gameKeyEvent: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N82909: bool = true;
+			let jfirst_N88769: bool = true;
 			for (true) {
-				if ((!jfirst_N82909)) {
+				if ((!jfirst_N88769)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N82909 = false;
+				jfirst_N88769 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -117,9 +117,17 @@ fn PopupMenuInputProcessor__m_processInputList_0(this: i64) i64 = {
 			break;
 		};
 		if (jt(jb((jt(jb((l_size > 0))) || jt(jb((l_motionInputsIndex >= 0))))))) {
-			return 1;
+			let jreturn_N89087: i64 = 1;
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N89087;
 		} else {
-			return ((-1));
+			let jreturn_N89067: i64 = ((-1));
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N89067;
 		};
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
@@ -157,7 +165,7 @@ fn PopupMenuInputProcessor__m_processMotionInputs_0(this: i64) i64 = {
 	};
 	return l_lastIndex;
 };
-fn PopupMenuInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	if (jt(jb((l_motionGestureEvent == 0)))) {
 		jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str("Exception: Bug"), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)));

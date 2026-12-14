@@ -48,7 +48,7 @@ fn HashtableUtil__s_getInstance_0() i64 = {
 	HashtableUtil__clinit();
 	return HashtableUtil__sget_instance();
 };
-fn HashtableUtil__m_putAll_2__pOO(this: i64, p_fromHashtable: i64, p_hashtable: i64) i64 = {
+fn HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this: i64, p_fromHashtable: i64, p_hashtable: i64) i64 = {
 	let l_fromHashtable: i64 = p_fromHashtable;
 	let l_hashtable: i64 = p_hashtable;
 	let l_enumeration: i64 = jm_keys_0(l_fromHashtable);
@@ -80,7 +80,7 @@ fn HashtableUtil__m_putAll_2__pOO(this: i64, p_fromHashtable: i64, p_hashtable: 
 	};
 	return 0;
 };
-fn HashtableUtil__m_getKeysAsArray_1__pO(this: i64, p_hashtable: i64) i64 = {
+fn HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_objectArray: i64 = jr_newArray(jm_size_0(l_hashtable));
 	if ((jexc != 0)) {
@@ -102,7 +102,7 @@ fn HashtableUtil__m_getKeysAsArray_1__pO(this: i64, p_hashtable: i64) i64 = {
 	};
 	return l_objectArray;
 };
-fn HashtableUtil__m_getKeysAsList_1__pO(this: i64, p_hashtable: i64) i64 = {
+fn HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_list: i64 = BasicArrayListS__new_1(jm_size_0(l_hashtable));
 	if ((jexc != 0)) {
@@ -113,7 +113,7 @@ fn HashtableUtil__m_getKeysAsList_1__pO(this: i64, p_hashtable: i64) i64 = {
 		return 0;
 	};
 	for (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-		jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+		jm_add_1__hU__xAny(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
 		if ((jexc != 0)) {
 			break;
 		};

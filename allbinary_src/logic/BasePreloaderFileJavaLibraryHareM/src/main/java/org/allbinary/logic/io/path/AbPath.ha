@@ -67,7 +67,11 @@ fn AbPath__s_createAbPath_0() i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+		let jreturn_N66720: i64 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N66720;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_ex: i64 = jexc;
@@ -212,7 +216,7 @@ fn AbPath__m_toString_0(this: i64) i64 = {
 			return 0;
 		};
 	};
-	jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)));
+	jm_append_1__hO(l_stringBuffer, jm_getPath_0(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -64,7 +64,7 @@ fn TextAnimation__new_2(p_text: i64, p_animationBehavior: i64) i64 = {
 	};
 	return this;
 };
-fn TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn TextAnimation__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -96,7 +96,7 @@ fn TextAnimation__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 fn TextAnimation__m_nextFrame_0(this: i64) i64 = {
 	return 0;
 };
-fn TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -110,7 +110,7 @@ fn TextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i
 	};
 	return 0;
 };
-fn TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -121,12 +121,12 @@ fn TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64
 	let l_size: i64 = jr_alen(TextAnimation__uget_textArrayP(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N77363: bool = true;
+		let jfirst_N69981: bool = true;
 		for (true) {
-			if ((!jfirst_N77363)) {
+			if ((!jfirst_N69981)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N77363 = false;
+			jfirst_N69981 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -141,7 +141,7 @@ fn TextAnimation__m_paintXYNoUpdate_3__pOII(this: i64, p_graphics: i64, p_x: i64
 	};
 	return 0;
 };
-fn TextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) i64 = {
+fn TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: i64, p_text: i64, p_textChangeListener: i64) i64 = {
 	let l_text: i64 = p_text;
 	let l_textChangeListener: i64 = p_textChangeListener;
 	jm_setText_1__hS(this, l_text);
@@ -198,12 +198,12 @@ fn TextAnimation__m_setText_1__pS(this: i64, p_text: i64) i64 = {
 		};
 		{
 			let l_index_d1: i64 = 0;
-			let jfirst_N78436: bool = true;
+			let jfirst_N71054: bool = true;
 			for (true) {
-				if ((!jfirst_N78436)) {
+				if ((!jfirst_N71054)) {
 					l_index_d1 = ji((l_index_d1 + 1));
 				};
-				jfirst_N78436 = false;
+				jfirst_N71054 = false;
 				if ((!jt(jb((l_index_d1 < l_size))))) {
 					break;
 				};

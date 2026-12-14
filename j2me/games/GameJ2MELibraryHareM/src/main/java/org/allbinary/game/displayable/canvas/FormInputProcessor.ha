@@ -95,7 +95,7 @@ fn FormInputProcessor__m_keyPressedByDevice_2__pII(this: i64, p_keyCode: i64, p_
 	};
 	return 0;
 };
-fn FormInputProcessor__m_keyReleasedByDevice_3__pOII(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) i64 = {
+fn FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: i64, p_canvas: i64, p_keyCode: i64, p_deviceId: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	let l_keyCode: i64 = p_keyCode;
 	let l_deviceId: i64 = p_deviceId;

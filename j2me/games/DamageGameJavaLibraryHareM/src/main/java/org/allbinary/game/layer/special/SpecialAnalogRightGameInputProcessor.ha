@@ -30,7 +30,7 @@ fn SpecialAnalogRightGameInputProcessor__new_1(p_collidableDestroyableDamageable
 	};
 	return this;
 };
-fn SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) i64 = {
+fn SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64, p_xAnalogValue: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	let l_xAnalogValue: i64 = p_xAnalogValue;

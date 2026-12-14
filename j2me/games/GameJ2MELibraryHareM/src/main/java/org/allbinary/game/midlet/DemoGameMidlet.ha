@@ -51,7 +51,7 @@ fn DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this: i64) i64 = {
 	};
 	return NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE();
 };
-fn DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this: i64, p_allBinaryGameLayerManager: i64) i64 = {
+fn DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this: i64, p_allBinaryGameLayerManager: i64) i64 = {
 	let l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))));
 	if ((jexc != 0)) {

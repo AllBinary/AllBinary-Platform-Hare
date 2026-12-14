@@ -32,7 +32,7 @@ fn ProgressPaintable__new_1(p_progressCanvas: i64) i64 = {
 	};
 	return this;
 };
-fn ProgressPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics);
 	if ((jexc != 0)) {

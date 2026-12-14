@@ -55,7 +55,7 @@ fn IndependentVectorExplosionRotationAnimationFactory__m_init_0(this: i64) i64 =
 	};
 	return 0;
 };
-fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) i64 = {
+fn IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: i64, p_animationInterface: i64) i64 = {
 	let l_animationInterface: i64 = p_animationInterface;
 	let l_frame: i64 = 0;
 	if (jt(jb((l_animationInterface != 0)))) {

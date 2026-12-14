@@ -65,12 +65,12 @@ fn StringValidationUtil__m_isNumber_1__pS(this: i64, p_value: i64) i64 = {
 	let l_numberOfDecimalPoints: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66526: bool = true;
+		let jfirst_N66237: bool = true;
 		for (true) {
-			if ((!jfirst_N66526)) {
+			if ((!jfirst_N66237)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66526 = false;
+			jfirst_N66237 = false;
 			if ((!jt(jb((l_index < jm_length_0(l_value)))))) {
 				break;
 			};

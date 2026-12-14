@@ -37,7 +37,7 @@ fn HighScoresHelperBase__new_0() i64 = {
 	};
 	return this;
 };
-fn HighScoresHelperBase__m_setHighScoresArray_1__pA(this: i64, p_highScoresArrayP: i64) i64 = {
+fn HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this: i64, p_highScoresArrayP: i64) i64 = {
 	let l_highScoresArrayP: i64 = p_highScoresArrayP;
 	if (jt(jb((l_highScoresArrayP != 0)))) {
 		let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -71,7 +71,7 @@ fn HighScoresHelperBase__m_isAnyHighScores_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: i64, p_selectedHighScores: i64) i64 = {
+fn HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this: i64, p_selectedHighScores: i64) i64 = {
 	let l_selectedHighScores: i64 = p_selectedHighScores;
 	return 0;
 };

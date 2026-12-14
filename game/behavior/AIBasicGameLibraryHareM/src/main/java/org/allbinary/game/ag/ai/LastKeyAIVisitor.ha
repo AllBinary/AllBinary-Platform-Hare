@@ -38,7 +38,7 @@ fn LastKeyAIVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn LastKeyAIVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+fn LastKeyAIVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	for (true) {
 		let l_basicAI: i64 = l_anyType;

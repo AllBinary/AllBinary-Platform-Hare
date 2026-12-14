@@ -82,7 +82,7 @@ fn RawKeyEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 = {
+fn RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this: i64, p_vector: i64) i64 = {
 	let l_vector: i64 = p_vector;
 	let l_eventListenerInterface: i64 = 0;
 	let l_size: i64 = jm_size_0(l_vector);
@@ -91,12 +91,12 @@ fn RawKeyEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68223: bool = true;
+		let jfirst_N67191: bool = true;
 		for (true) {
-			if ((!jfirst_N68223)) {
+			if ((!jfirst_N67191)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68223 = false;
+			jfirst_N67191 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -115,7 +115,7 @@ fn RawKeyEventHandler__m_addListeners_1__pO(this: i64, p_vector: i64) i64 = {
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
 		jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
@@ -125,7 +125,7 @@ fn RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: i64, p_eventListe
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_addListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	if (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)))) {
 		jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
@@ -135,7 +135,7 @@ fn RawKeyEventHandler__m_addListener_1__pO(this: i64, p_eventListenerInterface: 
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -143,7 +143,7 @@ fn RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventLi
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -191,7 +191,7 @@ fn RawKeyEventHandler__m_fireEvent_3__pIIZ(this: i64, p_keyCode: i64, p_deviceId
 	};
 	return 0;
 };
-fn RawKeyEventHandler__m_process_4__pIIZO(this: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64, p_eventListenerInterface: i64) i64 = {
+fn RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this: i64, p_keyCode: i64, p_deviceId: i64, p_repeated: i64, p_eventListenerInterface: i64) i64 = {
 	let l_keyCode: i64 = p_keyCode;
 	let l_deviceId: i64 = p_deviceId;
 	let l_repeated: i64 = p_repeated;

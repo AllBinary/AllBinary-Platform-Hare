@@ -71,15 +71,15 @@ fn HighScoresCanvas__init_6(this: i64, p_commandListener: i64, p_allBinaryGameLa
 		return 0;
 	};
 	HighScoresCanvas__uset_gameInfo(this, l_gameInfo);
-	jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+	jm_setBasicColorP_1__hU__xBasicColor(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+	jm_setBasicColorP_1__hU__xBasicColor(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+	HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -117,7 +117,7 @@ fn HighScoresCanvas__new_6(p_commandListener: i64, p_allBinaryGameLayerManager: 
 	};
 	return this;
 };
-fn HighScoresCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	jm_removeAllCommands_0(this);
 	if ((jexc != 0)) {
@@ -155,7 +155,7 @@ fn HighScoresCanvas__m_close_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn HighScoresCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HighScoresCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
 	if ((jexc != 0)) {
@@ -202,7 +202,7 @@ fn HighScoresCanvas__m_executeUpdate_0(this: i64) i64 = {
 fn HighScoresCanvas__m_getHighScoresPaintable_0(this: i64) i64 = {
 	return HighScoresCanvas__uget_highScoresPaintable(this);
 };
-fn HighScoresCanvas__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i64) i64 = {
+fn HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this: i64, p_highScoresArray: i64) i64 = {
 	let l_highScoresArray: i64 = p_highScoresArray;
 	for (true) {
 		if (jt(jb((l_highScoresArray != 0)))) {
@@ -216,7 +216,7 @@ fn HighScoresCanvas__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i6
 				break;
 			};
 		};
-		jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
+		jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -243,7 +243,7 @@ fn HighScoresCanvas__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i6
 	};
 	return 0;
 };
-fn HighScoresCanvas__m_updateCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn HighScoresCanvas__m_updateCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
 	if ((jexc != 0)) {
@@ -272,7 +272,7 @@ fn HighScoresCanvas__m_updateCommand_1__pO(this: i64, p_command: i64) i64 = {
 				return 0;
 			};
 		} else {
-			jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
+			jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -314,7 +314,7 @@ fn HighScoresCanvas__m_updateCommand_1__pO(this: i64, p_command: i64) i64 = {
 fn HighScoresCanvas__m_getGameInfo_0(this: i64) i64 = {
 	return HighScoresCanvas__uget_gameInfo(this);
 };
-fn HighScoresCanvas__m_setPaintable_1__pO(this: i64, p_paintable: i64) i64 = {
+fn HighScoresCanvas__m_setPaintable_1__pO__xPaintable(this: i64, p_paintable: i64) i64 = {
 	let l_paintable: i64 = p_paintable;
 	HighScoresCanvas__uset_paintable(this, l_paintable);
 	jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(this), this);

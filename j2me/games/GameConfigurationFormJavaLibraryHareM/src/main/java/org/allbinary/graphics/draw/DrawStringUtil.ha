@@ -52,7 +52,7 @@ fn DrawStringUtil__s_getInstance_0() i64 = {
 	DrawStringUtil__clinit();
 	return DrawStringUtil__sget_instance();
 };
-fn DrawStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 = {
+fn DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_offset: i64 = p_offset;
@@ -83,7 +83,7 @@ fn DrawStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: i64, p_s
 	};
 	return 0;
 };
-fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_charHeight: i64, p_x: i64, p_y: i64) i64 = {
+fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_charHeight: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_stringArray: i64 = p_stringArray;
 	let l_maxWidth: i64 = p_maxWidth;
@@ -93,12 +93,12 @@ fn DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: i64, p_graphics: i64, p_
 	let l_extraLines: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69122: bool = true;
+		let jfirst_N68218: bool = true;
 		for (true) {
-			if ((!jfirst_N69122)) {
+			if ((!jfirst_N68218)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69122 = false;
+			jfirst_N68218 = false;
 			if ((!jt(jb((l_index < jr_alen(l_stringArray)))))) {
 				break;
 			};

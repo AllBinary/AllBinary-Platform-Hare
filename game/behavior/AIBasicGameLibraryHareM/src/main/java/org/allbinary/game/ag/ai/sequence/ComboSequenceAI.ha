@@ -32,7 +32,7 @@ fn ComboSequenceAI__new_3(p_artificialIntelligenceInterface: i64, p_ownerLayerIn
 	};
 	return this;
 };
-fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_artificialIntelligenceInterfaceArray: i64 = jm_getArtificialIntelligenceInterface_0(this);
 	if ((jexc != 0)) {
@@ -41,12 +41,12 @@ fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i
 	let l_size: i64 = jr_alen(l_artificialIntelligenceInterfaceArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70259: bool = true;
+		let jfirst_N72156: bool = true;
 		for (true) {
-			if ((!jfirst_N70259)) {
+			if ((!jfirst_N72156)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70259 = false;
+			jfirst_N72156 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

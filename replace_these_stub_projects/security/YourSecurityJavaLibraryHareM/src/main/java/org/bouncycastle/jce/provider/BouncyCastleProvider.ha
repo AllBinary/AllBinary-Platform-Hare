@@ -51,7 +51,7 @@ fn BouncyCastleProvider__new_0() i64 = {
 	};
 	return this;
 };
-fn BouncyCastleProvider__m_setParameter_2__pSO(this: i64, p_parameterName: i64, p_parameter: i64) i64 = {
+fn BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this: i64, p_parameterName: i64, p_parameter: i64) i64 = {
 	let l_parameterName: i64 = p_parameterName;
 	let l_parameter: i64 = p_parameter;
 	return 0;

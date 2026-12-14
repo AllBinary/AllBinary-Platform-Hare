@@ -70,7 +70,7 @@ fn GameNotificationEvent__m_setString_1__pS(this: i64, p_string: i64) i64 = {
 	GameNotificationEvent__uset_string(this, l_string);
 	return 0;
 };
-fn GameNotificationEvent__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	GameNotificationEvent__uset_basicColor(this, l_basicColor);
 	return 0;

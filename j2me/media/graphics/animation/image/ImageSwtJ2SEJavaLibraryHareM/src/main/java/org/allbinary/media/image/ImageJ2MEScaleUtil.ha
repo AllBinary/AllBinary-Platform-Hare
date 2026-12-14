@@ -44,7 +44,7 @@ fn ImageJ2MEScaleUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i64, p_height: i64) i64 = {
+fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this: i64, p_images: i64, p_width: i64, p_height: i64) i64 = {
 	let l_images: i64 = p_images;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
@@ -54,9 +54,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i
 	};
 	{
 		let l_index: i64 = jr_alen(l_images);
-		let jfirst_N71433: bool = true;
+		let jfirst_N69601: bool = true;
 		for (true) {
-			jfirst_N71433 = false;
+			jfirst_N69601 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -71,7 +71,7 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i
 	};
 	return l_scaledImages;
 };
-fn ImageJ2MEScaleUtil__m_scale_3__pOII(this: i64, p_image: i64, p_width: i64, p_height: i64) i64 = {
+fn ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this: i64, p_image: i64, p_width: i64, p_height: i64) i64 = {
 	let l_image: i64 = p_image;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;

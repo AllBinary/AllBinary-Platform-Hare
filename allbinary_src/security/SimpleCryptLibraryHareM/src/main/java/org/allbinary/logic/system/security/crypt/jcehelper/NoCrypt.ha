@@ -28,11 +28,11 @@ fn NoCrypt__new_0() i64 = {
 	};
 	return this;
 };
-fn NoCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn NoCrypt__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	return l_array;
 };
-fn NoCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn NoCrypt__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	return l_array;
 };

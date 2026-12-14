@@ -42,14 +42,14 @@ fn ImageBaseRotationAnimation__new_4(p_image: i64, p_angleInfo: i64, p_totalAngl
 fn ImageBaseRotationAnimation__m_getAnimationSize_0(this: i64) i64 = {
 	return jm_getSize_0(this);
 };
-fn ImageBaseRotationAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn ImageBaseRotationAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
 fn ImageBaseRotationAnimation__m_getSequence_0(this: i64) i64 = {
 	return PrimitiveIntUtil__s_getArrayInstance_0();
 };
-fn ImageBaseRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

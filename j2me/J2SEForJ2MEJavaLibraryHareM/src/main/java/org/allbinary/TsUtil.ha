@@ -51,11 +51,11 @@ fn TsUtil__m_intBitsToFloat_1__pI(this: i64, p_bits: i64) i64 = {
 	let l_bits: i64 = p_bits;
 	return Float__s_intBitsToFloat_1__hI(l_bits);
 };
-fn TsUtil__m_hashCode_1__pO(this: i64, p_anyType: i64) i64 = {
+fn TsUtil__m_hashCode_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return jm_hashCode_0(l_anyType);
 };
-fn TsUtil__m_waitFor_2__pOL(this: i64, p_any: i64, p_timeoutMillis: i64) i64 = {
+fn TsUtil__m_waitFor_2__pOL__xAny_long(this: i64, p_any: i64, p_timeoutMillis: i64) i64 = {
 	let l_any: i64 = p_any;
 	let l_timeoutMillis: i64 = p_timeoutMillis;
 	let l_anyType: i64 = l_any;
@@ -65,7 +65,7 @@ fn TsUtil__m_waitFor_2__pOL(this: i64, p_any: i64, p_timeoutMillis: i64) i64 = {
 	};
 	return 0;
 };
-fn TsUtil__m_getRecord_2__pOI(this: i64, p_anyType: i64, p_recordId: i64) i64 = {
+fn TsUtil__m_getRecord_2__pOI__xAny_int(this: i64, p_anyType: i64, p_recordId: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_recordId: i64 = p_recordId;
 	let l_recordStore: i64 = l_anyType;
@@ -75,7 +75,7 @@ fn TsUtil__m_getRecord_2__pOI(this: i64, p_anyType: i64, p_recordId: i64) i64 = 
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+		jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -92,14 +92,14 @@ fn TsUtil__m_equalIgnoreCase_2__pSS(this: i64, p_a: i64, p_b: i64) i64 = {
 	let l_b: i64 = p_b;
 	return jm_equalsIgnoreCase_1__hS(l_a, l_b);
 };
-fn TsUtil__m_equalsNotstring_2__pOO(this: i64, p_anyType: i64, p_object2: i64) i64 = {
+fn TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this: i64, p_anyType: i64, p_object2: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_object2: i64 = p_object2;
 	return jm_equals_1__hO__xAny(l_anyType, l_object2);
 };
-fn TsUtil__m_getClassClassLoader_1__pO(this: i64, p_anyType: i64) i64 = {
+fn TsUtil__m_getClassClassLoader_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
-	return jm_getClassLoader_0(jr_classNameOf(l_anyType));
+	return jm_getClassLoader_0(jr_classOfObject(l_anyType));
 };
 fn TsUtil__m_toNumberFromChar_1__pC(this: i64, p_value: i64) i64 = {
 	let l_value: i64 = p_value;
@@ -113,7 +113,7 @@ fn TsUtil__m_getByteArray_1__pS(this: i64, p_string: i64) i64 = {
 	let l_string: i64 = p_string;
 	return jm_getBytes_0(l_string);
 };
-fn TsUtil__m_isItemListener_1__pO(this: i64, p_owner: i64) i64 = {
+fn TsUtil__m_isItemListener_1__pO__xDisplayable(this: i64, p_owner: i64) i64 = {
 	let l_owner: i64 = p_owner;
 	if (jt(jb(jisa(jclass(l_owner), jcid_Form)))) {
 		return 1;

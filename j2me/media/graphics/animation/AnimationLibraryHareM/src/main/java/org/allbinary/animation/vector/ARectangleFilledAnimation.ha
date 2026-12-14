@@ -33,7 +33,7 @@ fn ARectangleFilledAnimation__new_0() i64 = {
 fn ARectangleFilledAnimation__m_nextFrame_0(this: i64) i64 = {
 	return 0;
 };
-fn ARectangleFilledAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_unusedX: i64, p_unusedY: i64) i64 = {
+fn ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_unusedX: i64, p_unusedY: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_unusedX: i64 = p_unusedX;
 	let l_unusedY: i64 = p_unusedY;

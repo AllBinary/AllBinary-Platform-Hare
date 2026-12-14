@@ -56,7 +56,7 @@ fn MyFormUtil__s_getInstance_0() i64 = {
 	MyFormUtil__clinit();
 	return MyFormUtil__sget_instance();
 };
-fn MyFormUtil__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {

@@ -28,7 +28,7 @@ fn DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this: i64, p_diveBombAI: i64) i64 = {
+fn DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this: i64, p_diveBombAI: i64) i64 = {
 	let l_diveBombAI: i64 = p_diveBombAI;
 	return Visitor__s_getInstance_0();
 };

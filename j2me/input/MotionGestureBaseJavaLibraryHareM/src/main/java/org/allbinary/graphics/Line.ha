@@ -71,7 +71,7 @@ fn Line__m_getP1_0(this: i64) i64 = {
 fn Line__m_getP2_0(this: i64) i64 = {
 	return Line__uget_p2(this);
 };
-fn Line__m_setP1_1__pO(this: i64, p_p1: i64) i64 = {
+fn Line__m_setP1_1__pO__xGPoint(this: i64, p_p1: i64) i64 = {
 	let l_p1: i64 = p_p1;
 	Line__uset_p1(this, l_p1);
 	jm_update_0(this);
@@ -80,7 +80,7 @@ fn Line__m_setP1_1__pO(this: i64, p_p1: i64) i64 = {
 	};
 	return 0;
 };
-fn Line__m_setP2_1__pO(this: i64, p_p2: i64) i64 = {
+fn Line__m_setP2_1__pO__xGPoint(this: i64, p_p2: i64) i64 = {
 	let l_p2: i64 = p_p2;
 	Line__uset_p2(this, l_p2);
 	jm_update_0(this);

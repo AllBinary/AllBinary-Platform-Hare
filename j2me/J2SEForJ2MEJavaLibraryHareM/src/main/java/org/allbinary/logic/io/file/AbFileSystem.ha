@@ -82,9 +82,9 @@ fn AbFileSystem__m_readAsString_1__pS(this: i64, p_fileName: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+	return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
 };
-fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64) i64 = {
+fn AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: i64, p_fileName: i64, p_bytes: i64) i64 = {
 	let l_fileName: i64 = p_fileName;
 	let l_bytes: i64 = p_bytes;
 	let l_closeable: i64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
@@ -97,12 +97,16 @@ fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64)
 			break;
 		};
 		l_closeable = l_idFile;
-		let l_size: i64 = jm_read_1__hA(l_idFile, l_bytes);
+		let l_size: i64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes);
 		if ((jexc != 0)) {
 			break;
 		};
 		if (jt(jb((l_size > 0)))) {
-			return jr_newString3(l_bytes, 0, l_size);
+			let jreturn_N68642: i64 = jr_newString3(l_bytes, 0, l_size);
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N68642;
 		};
 		break;
 	};
@@ -115,14 +119,14 @@ fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64)
 		};
 	};
 	{
-		let jsave_N70581: i64 = jexc;
+		let jsave_N68437: i64 = jexc;
 		jexc = 0;
 		jm_close_1__hO__xAny(this, l_closeable);
 		if ((jexc != 0)) {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N70581;
+			jexc = jsave_N68437;
 		};
 	};
 	if ((jexc != 0)) {
@@ -130,7 +134,7 @@ fn AbFileSystem__m_readAsString_2__pSA(this: i64, p_fileName: i64, p_bytes: i64)
 	};
 	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 };
-fn AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) i64 = {
+fn AbFileSystem__m_close_1__pO__xAny(this: i64, p_closeable: i64) i64 = {
 	let l_closeable: i64 = p_closeable;
 	for (true) {
 		if (jt(jb((l_closeable != 0)))) {
@@ -140,7 +144,11 @@ fn AbFileSystem__m_close_1__pO(this: i64, p_closeable: i64) i64 = {
 				break;
 			};
 		};
-		return 1;
+		let jreturn_N69009: i64 = 1;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N69009;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

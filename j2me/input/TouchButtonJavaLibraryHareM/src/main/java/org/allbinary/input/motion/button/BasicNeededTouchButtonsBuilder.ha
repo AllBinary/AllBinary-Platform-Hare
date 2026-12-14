@@ -91,7 +91,11 @@ fn BasicNeededTouchButtonsBuilder__m_getList_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_list;
+		let jreturn_N69284: i64 = l_list;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N69284;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

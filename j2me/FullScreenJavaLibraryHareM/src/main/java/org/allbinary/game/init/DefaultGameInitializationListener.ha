@@ -54,7 +54,7 @@ fn DefaultGameInitializationListener__new_0() i64 = {
 	};
 	return this;
 };
-fn DefaultGameInitializationListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -62,7 +62,7 @@ fn DefaultGameInitializationListener__m_onEvent_1__pO(this: i64, p_eventObject: 
 	};
 	return 0;
 };
-fn DefaultGameInitializationListener__m_onGameInitialized_1__pO(this: i64, p_gameInitializedEvent: i64) i64 = {
+fn DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(this: i64, p_gameInitializedEvent: i64) i64 = {
 	let l_gameInitializedEvent: i64 = p_gameInitializedEvent;
 	let l_ON_GAME_INITIALIZED: i64 = jr_str("onGameInitialized");
 	let l_commonStrings: i64 = CommonStrings__s_getInstance_0();

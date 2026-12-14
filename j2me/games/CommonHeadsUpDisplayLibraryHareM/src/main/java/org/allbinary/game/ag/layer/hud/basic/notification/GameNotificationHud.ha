@@ -53,7 +53,7 @@ fn GameNotificationHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: i
 	};
 	return this;
 };
-fn GameNotificationHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -61,7 +61,7 @@ fn GameNotificationHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
 	};
 	return 0;
 };
-fn GameNotificationHud__m_onGameNotificationEvent_1__pO(this: i64, p_gameNotificationEvent: i64) i64 = {
+fn GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this: i64, p_gameNotificationEvent: i64) i64 = {
 	let l_gameNotificationEvent: i64 = p_gameNotificationEvent;
 	if (jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent)))) {
 		GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
@@ -70,13 +70,13 @@ fn GameNotificationHud__m_onGameNotificationEvent_1__pO(this: i64, p_gameNotific
 			return 0;
 		};
 	};
-	jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+	jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn GameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) i64 = {
+fn GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: i64, p_string: i64, p_seconds: i64, p_basicColor: i64, p_permanent: i64) i64 = {
 	let l_string: i64 = p_string;
 	let l_seconds: i64 = p_seconds;
 	let l_basicColor: i64 = p_basicColor;
@@ -86,7 +86,7 @@ fn GameNotificationHud__m_add_4__pSOOO(this: i64, p_string: i64, p_seconds: i64,
 fn GameNotificationHud__m_processTick_0(this: i64) i64 = {
 	return 0;
 };
-fn GameNotificationHud__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GameNotificationHud__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

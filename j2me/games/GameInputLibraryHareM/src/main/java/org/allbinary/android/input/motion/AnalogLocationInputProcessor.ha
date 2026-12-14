@@ -28,7 +28,7 @@ fn AnalogLocationInputProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn AnalogLocationInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) i64 = {
+fn AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_analogLocationInput: i64 = p_analogLocationInput;
 	return 0;

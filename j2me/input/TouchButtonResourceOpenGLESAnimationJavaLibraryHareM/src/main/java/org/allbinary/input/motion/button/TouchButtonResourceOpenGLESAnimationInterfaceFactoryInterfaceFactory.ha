@@ -31,7 +31,7 @@ fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__new_0()
 };
 fn TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: i64, p_level: i64) i64 = {
 	let l_level: i64 = p_level;
-	TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
+	TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level);
 	if ((jexc != 0)) {
 		return 0;
 	};

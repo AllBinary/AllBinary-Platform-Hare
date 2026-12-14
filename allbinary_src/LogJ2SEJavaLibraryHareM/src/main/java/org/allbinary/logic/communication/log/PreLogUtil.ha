@@ -61,8 +61,8 @@ fn PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: i64, p_anyType: i64, p_functio
 	if ((jexc != 0)) {
 		return 0;
 	};
-	if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
-		l_className = jr_newString1(jr_classNameOf(l_anyType));
+	if (jt(jb((jm_getName_0(jr_classOfObject(l_anyType)) != 0)))) {
+		l_className = jr_newString1(jm_getName_0(jr_classOfObject(l_anyType)));
 		if ((jexc != 0)) {
 			return 0;
 		};

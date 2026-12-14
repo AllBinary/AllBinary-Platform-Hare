@@ -47,7 +47,7 @@ fn VectorAnimationInterfaceFactory__m_getInstance_1__pI(this: i64, p_instanceId:
 	let l_instanceId: i64 = p_instanceId;
 	return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
 };
-fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor);
 	return 0;
@@ -55,7 +55,7 @@ fn VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: i64, p_basicCol
 fn VectorAnimationInterfaceFactory__m_getBasicColorP_0(this: i64) i64 = {
 	return VectorAnimationInterfaceFactory__uget_basicColor(this);
 };
-fn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };

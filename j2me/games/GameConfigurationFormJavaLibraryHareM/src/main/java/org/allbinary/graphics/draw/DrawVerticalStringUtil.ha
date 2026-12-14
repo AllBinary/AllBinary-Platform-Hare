@@ -56,7 +56,7 @@ fn DrawVerticalStringUtil__s_getInstance_0() i64 = {
 	DrawVerticalStringUtil__clinit();
 	return DrawVerticalStringUtil__sget_instance();
 };
-fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i64, p_string: i64) i64 = {
+fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this: i64, p_graphics: i64, p_string: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_openGLFeatureUtil: i64 = OpenGLFeatureUtil__s_getInstance_0();
@@ -93,12 +93,12 @@ fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i64
 	};
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N69181: bool = true;
+		let jfirst_N68277: bool = true;
 		for (true) {
-			if ((!jfirst_N69181)) {
+			if ((!jfirst_N68277)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69181 = false;
+			jfirst_N68277 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -120,7 +120,7 @@ fn DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: i64, p_graphics: i64
 	DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray);
 	return 0;
 };
-fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
+fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this: i64, p_graphics: i64, p_string: i64, p_x: i64, p_y: i64, p_anchor: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_x: i64 = p_x;
@@ -133,12 +133,12 @@ fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64,
 	let l_aChar: i64 = 0;
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N69573: bool = true;
+		let jfirst_N68669: bool = true;
 		for (true) {
-			if ((!jfirst_N69573)) {
+			if ((!jfirst_N68669)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69573 = false;
+			jfirst_N68669 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -157,7 +157,7 @@ fn DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: i64, p_graphics: i64,
 	};
 	return 0;
 };
-fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 = {
+fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: i64, p_graphics: i64, p_string: i64, p_offset: i64, p_length: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_offset: i64 = p_offset;
@@ -188,7 +188,7 @@ fn DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: i64, p_graphics: 
 	};
 	return 0;
 };
-fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_x: i64, p_y: i64) i64 = {
+fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this: i64, p_graphics: i64, p_stringArray: i64, p_maxWidth: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_stringArray: i64 = p_stringArray;
 	let l_maxWidth: i64 = p_maxWidth;
@@ -197,12 +197,12 @@ fn DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: i64, p_graphics: 
 	let l_extraLines: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70517: bool = true;
+		let jfirst_N69613: bool = true;
 		for (true) {
-			if ((!jfirst_N70517)) {
+			if ((!jfirst_N69613)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70517 = false;
+			jfirst_N69613 = false;
 			if ((!jt(jb((l_index < jr_alen(l_stringArray)))))) {
 				break;
 			};

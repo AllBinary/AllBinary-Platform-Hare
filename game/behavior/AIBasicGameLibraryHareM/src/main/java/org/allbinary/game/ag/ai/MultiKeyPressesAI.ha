@@ -45,7 +45,7 @@ fn MultiKeyPressesAI__new_3(p_hashtable: i64, p_ownerLayerInterface: i64, p_game
 	};
 	return this;
 };
-fn MultiKeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	return 0;
 };
@@ -59,12 +59,12 @@ fn MultiKeyPressesAI__m_update_0(this: i64) i64 = {
 	if (jt(jm_isOn_0(this))) {
 		{
 			let l_index: i64 = 0;
-			let jfirst_N71843: bool = true;
+			let jfirst_N72978: bool = true;
 			for (true) {
-				if ((!jfirst_N71843)) {
+				if ((!jfirst_N72978)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N71843 = false;
+				jfirst_N72978 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -86,12 +86,12 @@ fn MultiKeyPressesAI__m_update_0(this: i64) i64 = {
 	} else {
 		{
 			let l_index_d1: i64 = 0;
-			let jfirst_N71622: bool = true;
+			let jfirst_N72757: bool = true;
 			for (true) {
-				if ((!jfirst_N71622)) {
+				if ((!jfirst_N72757)) {
 					l_index_d1 = ji((l_index_d1 + 1));
 				};
-				jfirst_N71622 = false;
+				jfirst_N72757 = false;
 				if ((!jt(jb((l_index_d1 < l_size))))) {
 					break;
 				};

@@ -59,7 +59,7 @@ fn MineWeaponResources__init_0(this: i64) i64 = {
 	let l_SIZE_FIVE: i64 = l_SMALL;
 	let l_SIZE_SIX: i64 = l_SMALL;
 	let l_SIZE: i64 = jr_arrayOf([l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX]);
-	BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+	BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE);
 	if ((jexc != 0)) {
 		return 0;
 	};

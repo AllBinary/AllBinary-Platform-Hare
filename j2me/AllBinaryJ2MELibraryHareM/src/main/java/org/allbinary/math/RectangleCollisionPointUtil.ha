@@ -43,9 +43,9 @@ fn RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO(p_rectX1: i64, p_rec
 	let l_point: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(l_list);
-		let jfirst_N66480: bool = true;
+		let jfirst_N66193: bool = true;
 		for (true) {
-			jfirst_N66480 = false;
+			jfirst_N66193 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -79,9 +79,9 @@ fn RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII(p_rectX1: i64,
 	let l_point: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(l_list);
-		let jfirst_N66902: bool = true;
+		let jfirst_N66615: bool = true;
 		for (true) {
-			jfirst_N66902 = false;
+			jfirst_N66615 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};

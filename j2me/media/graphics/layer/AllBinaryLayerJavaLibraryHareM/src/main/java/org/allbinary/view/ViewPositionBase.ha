@@ -52,7 +52,7 @@ fn ViewPositionBase__m_getY2_0(this: i64) i64 = {
 fn ViewPositionBase__m_getZ2_0(this: i64) i64 = {
 	return jm_getZ_0(this);
 };
-fn ViewPositionBase__m_setAllbinaryLayer_1__pO(this: i64, p_allbinaryLayer: i64) i64 = {
+fn ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(this: i64, p_allbinaryLayer: i64) i64 = {
 	let l_allbinaryLayer: i64 = p_allbinaryLayer;
 	return 0;
 };

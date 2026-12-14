@@ -39,7 +39,7 @@ fn ColorFillBasePaintable__new_1(p_basicColor: i64) i64 = {
 	};
 	return this;
 };
-fn ColorFillBasePaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	ColorFillBasePaintable__uset_basicColor(this, l_basicColor);
 	jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)));
@@ -59,7 +59,7 @@ fn ColorFillBasePaintable__m_setColor_1__pI(this: i64, p_color: i64) i64 = {
 	ColorFillBasePaintable__uset_colorP(this, l_color);
 	return 0;
 };
-fn ColorFillBasePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ColorFillBasePaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

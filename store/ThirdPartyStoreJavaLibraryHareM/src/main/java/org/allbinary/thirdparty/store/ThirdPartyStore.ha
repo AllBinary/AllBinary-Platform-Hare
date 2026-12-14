@@ -32,7 +32,7 @@ fn ThirdPartyStore__new_1(p_name: i64) i64 = {
 	};
 	return this;
 };
-fn ThirdPartyStore__m_authorize_1__pO(this: i64, p_clientInformationInterface: i64) i64 = {
+fn ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this: i64, p_clientInformationInterface: i64) i64 = {
 	let l_clientInformationInterface: i64 = p_clientInformationInterface;
 	return 0;
 };

@@ -37,7 +37,7 @@ fn MotionGestureToMotionGestureActionAssociation__new_2(p_list: i64, p_commandAc
 fn MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(this: i64) i64 = {
 	return MotionGestureToMotionGestureActionAssociation__uget_list(this);
 };
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this: i64, p_list: i64) i64 = {
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list);
 	return 0;
@@ -45,12 +45,12 @@ fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this
 fn MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(this: i64) i64 = {
 	return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this);
 };
-fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this: i64, p_commandAction: i64) i64 = {
+fn MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this: i64, p_commandAction: i64) i64 = {
 	let l_commandAction: i64 = p_commandAction;
 	MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction);
 	return 0;
 };
-fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this: i64, p_aList: i64) i64 = {
+fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this: i64, p_aList: i64) i64 = {
 	let l_aList: i64 = p_aList;
 	let l_size: i64 = jm_size_0(l_aList);
 	if ((jexc != 0)) {
@@ -61,12 +61,12 @@ fn MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1
 	};
 	{
 		let l_i: i64 = ji((l_size - 1));
-		let jfirst_N67100: bool = true;
+		let jfirst_N66750: bool = true;
 		for (true) {
-			if ((!jfirst_N67100)) {
+			if ((!jfirst_N66750)) {
 				l_i = ji((l_i - 1));
 			};
-			jfirst_N67100 = false;
+			jfirst_N66750 = false;
 			if ((!jt(jb((l_i >= 0))))) {
 				break;
 			};

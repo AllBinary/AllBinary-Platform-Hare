@@ -40,7 +40,7 @@ fn AbeClientInformation__new_4(p_name: i64, p_version: i64, p_specialName: i64, 
 };
 fn AbeClientInformation__m_init_0(this: i64) i64 = {
 	for (true) {
-		jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
+		jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()));
 		if ((jexc != 0)) {
 			break;
 		};
@@ -52,7 +52,7 @@ fn AbeClientInformation__m_init_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo));
+		jm_setLicenseServers_1__hU__xBasicArrayList(this, jm_getServerList_0(l_licenseInitInfo));
 		if ((jexc != 0)) {
 			break;
 		};

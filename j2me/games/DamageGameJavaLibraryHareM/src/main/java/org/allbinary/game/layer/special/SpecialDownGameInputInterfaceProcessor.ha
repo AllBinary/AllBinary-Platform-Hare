@@ -30,7 +30,7 @@ fn SpecialDownGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageab
 	};
 	return this;
 };
-fn SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
+fn SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	jm_down_0(SpecialDownGameInputInterfaceProcessor__uget_specialGameInputInterface(this));

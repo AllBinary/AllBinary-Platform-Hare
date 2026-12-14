@@ -48,7 +48,7 @@ fn SWTJOGLProcessor__s_getInstance_0() i64 = {
 	SWTJOGLProcessor__clinit();
 	return SWTJOGLProcessor__sget_instance();
 };
-fn SWTJOGLProcessor__m_init_2__pOO(this: i64, p_display: i64, p_comp: i64) i64 = {
+fn SWTJOGLProcessor__m_init_2__pOO__xAny_Any(this: i64, p_display: i64, p_comp: i64) i64 = {
 	let l_display: i64 = p_display;
 	let l_comp: i64 = p_comp;
 	return 0;
@@ -56,7 +56,7 @@ fn SWTJOGLProcessor__m_init_2__pOO(this: i64, p_display: i64, p_comp: i64) i64 =
 fn SWTJOGLProcessor__m_isHolderCreated_0(this: i64) i64 = {
 	return jgetf_isCreated(SWTJOGLProcessor__uget_glHolder(this));
 };
-fn SWTJOGLProcessor__m_setRenderer_1__pO(this: i64, p_renderer: i64) i64 = {
+fn SWTJOGLProcessor__m_setRenderer_1__pO__xAny(this: i64, p_renderer: i64) i64 = {
 	let l_renderer: i64 = p_renderer;
 	return 0;
 };
@@ -69,7 +69,7 @@ fn SWTJOGLProcessor__m_createSurface_0(this: i64) i64 = {
 fn SWTJOGLProcessor__m_onSurfaceCreated_0(this: i64) i64 = {
 	return 0;
 };
-fn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(this: i64, p_event: i64) i64 = {
+fn SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(this: i64, p_event: i64) i64 = {
 	let l_event: i64 = p_event;
 	return 0;
 };
@@ -84,7 +84,7 @@ fn SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII(this: i64, p_width: i64, p_heig
 fn SWTJOGLProcessor__m_addListener_0(this: i64) i64 = {
 	return 0;
 };
-fn SWTJOGLProcessor__m_addListeners_1__pO(this: i64, p_midlet: i64) i64 = {
+fn SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(this: i64, p_midlet: i64) i64 = {
 	let l_midlet: i64 = p_midlet;
 	return 0;
 };
@@ -100,11 +100,11 @@ fn SWTJOGLProcessor__m_setCustom_3__pIID(this: i64, p_width: i64, p_height: i64,
 	let l_ratio: i64 = p_ratio;
 	return 0;
 };
-fn SWTJOGLProcessor__m_setRatioProcessor_1__pO(this: i64, p_ratioProcessor: i64) i64 = {
+fn SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(this: i64, p_ratioProcessor: i64) i64 = {
 	let l_ratioProcessor: i64 = p_ratioProcessor;
 	return 0;
 };
-fn SWTJOGLProcessor__m_charWidth_2__pOC(this: i64, p_font: i64, p_ch: i64) i64 = {
+fn SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(this: i64, p_font: i64, p_ch: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_ch: i64 = p_ch;
 	jthrow(RuntimeException__new_0());
@@ -113,7 +113,7 @@ fn SWTJOGLProcessor__m_charWidth_2__pOC(this: i64, p_font: i64, p_ch: i64) i64 =
 	};
 	return 0;
 };
-fn SWTJOGLProcessor__m_charsWidth_4__pOAII(this: i64, p_font: i64, p_ch: i64, p_offset: i64, p_length: i64) i64 = {
+fn SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(this: i64, p_font: i64, p_ch: i64, p_offset: i64, p_length: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_ch: i64 = p_ch;
 	let l_offset: i64 = p_offset;
@@ -124,7 +124,7 @@ fn SWTJOGLProcessor__m_charsWidth_4__pOAII(this: i64, p_font: i64, p_ch: i64, p_
 	};
 	return 0;
 };
-fn SWTJOGLProcessor__m_stringWidth_2__pOS(this: i64, p_font: i64, p_str: i64) i64 = {
+fn SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(this: i64, p_font: i64, p_str: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_str: i64 = p_str;
 	jthrow(RuntimeException__new_0());
@@ -133,7 +133,7 @@ fn SWTJOGLProcessor__m_stringWidth_2__pOS(this: i64, p_font: i64, p_str: i64) i6
 	};
 	return 0;
 };
-fn SWTJOGLProcessor__m_substringWidth_4__pOSII(this: i64, p_font: i64, p_str: i64, p_offset: i64, p_len: i64) i64 = {
+fn SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(this: i64, p_font: i64, p_str: i64, p_offset: i64, p_len: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_str: i64 = p_str;
 	let l_offset: i64 = p_offset;
@@ -166,7 +166,7 @@ fn SWTJOGLProcessor_1__new_1(p_jouter: i64) i64 = {
 	};
 	return this;
 };
-fn SWTJOGLProcessor_1__m_run_1__pO(this: i64, p_renderer: i64) i64 = {
+fn SWTJOGLProcessor_1__m_run_1__pO__xAny(this: i64, p_renderer: i64) i64 = {
 	let l_renderer: i64 = p_renderer;
 	return 0;
 };

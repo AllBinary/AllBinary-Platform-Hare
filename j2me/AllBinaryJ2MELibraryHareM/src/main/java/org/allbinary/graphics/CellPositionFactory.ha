@@ -96,23 +96,23 @@ fn CellPositionFactory__m_init_2__pII(this: i64, p_columns: i64, p_rows: i64) i6
 	CellPositionFactory__uset_rows(this, l_rows);
 	{
 		let l_column: i64 = 0;
-		let jfirst_N68153: bool = true;
+		let jfirst_N67145: bool = true;
 		for (true) {
-			if ((!jfirst_N68153)) {
+			if ((!jfirst_N67145)) {
 				l_column = ji((l_column + 1));
 			};
-			jfirst_N68153 = false;
+			jfirst_N67145 = false;
 			if ((!jt(jb((l_column < l_columns))))) {
 				break;
 			};
 			{
 				let l_row: i64 = 0;
-				let jfirst_N68161: bool = true;
+				let jfirst_N67153: bool = true;
 				for (true) {
-					if ((!jfirst_N68161)) {
+					if ((!jfirst_N67153)) {
 						l_row = ji((l_row + 1));
 					};
-					jfirst_N68161 = false;
+					jfirst_N67153 = false;
 					if ((!jt(jb((l_row < l_rows))))) {
 						break;
 					};
@@ -136,8 +136,29 @@ fn CellPositionFactory__m_getInstanceColRow_2__pII(this: i64, p_i_column: i64, p
 	let l_i_column: i64 = p_i_column;
 	let l_i_row: i64 = p_i_row;
 	for (true) {
-		return jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+		let jreturn_N67397: i64 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67397;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		};
+		jm_put_4__hSOSU(CellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("columns: ")), jm_getColumns_0(this)), jr_str(" rows: ")), jm_getRows_0(this)), jr_str(" col: ")), l_i_column), jr_str(" row: ")), l_i_row)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return CellPositionFactory__uget_NONE(this);
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 fn CellPositionFactory__m_createInstance_2__pII(this: i64, p_i_column: i64, p_i_row: i64) i64 = {
 	let l_i_column: i64 = p_i_column;

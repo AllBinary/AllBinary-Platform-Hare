@@ -79,7 +79,7 @@ fn MotionGestureEvent__new_3(p_source: i64, p_id: i64, p_motionGesture: i64) i64
 fn MotionGestureEvent__m_getMotionGesture_0(this: i64) i64 = {
 	return MotionGestureEvent__uget_motionGesture(this);
 };
-fn MotionGestureEvent__m_setMotionGesture_1__pO(this: i64, p_motionGesture: i64) i64 = {
+fn MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this: i64, p_motionGesture: i64) i64 = {
 	let l_motionGesture: i64 = p_motionGesture;
 	MotionGestureEvent__uset_motionGesture(this, l_motionGesture);
 	return 0;
@@ -87,7 +87,7 @@ fn MotionGestureEvent__m_setMotionGesture_1__pO(this: i64, p_motionGesture: i64)
 fn MotionGestureEvent__m_getPreviousPoint_0(this: i64) i64 = {
 	return MotionGestureEvent__uget_previousPoint(this);
 };
-fn MotionGestureEvent__m_setPreviousPoint_1__pO(this: i64, p_previousPoint: i64) i64 = {
+fn MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this: i64, p_previousPoint: i64) i64 = {
 	let l_previousPoint: i64 = p_previousPoint;
 	MotionGestureEvent__uset_previousPoint(this, l_previousPoint);
 	return 0;
@@ -95,7 +95,7 @@ fn MotionGestureEvent__m_setPreviousPoint_1__pO(this: i64, p_previousPoint: i64)
 fn MotionGestureEvent__m_getCurrentPoint_0(this: i64) i64 = {
 	return MotionGestureEvent__uget_currentPoint(this);
 };
-fn MotionGestureEvent__m_setCurrentPoint_1__pO(this: i64, p_currentPoint: i64) i64 = {
+fn MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this: i64, p_currentPoint: i64) i64 = {
 	let l_currentPoint: i64 = p_currentPoint;
 	MotionGestureEvent__uset_currentPoint(this, l_currentPoint);
 	return 0;

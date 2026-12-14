@@ -31,7 +31,7 @@ fn UniformLightPositionOpenGLProcessor__new_2(p_shaderComposite: i64, p_handleIn
 	};
 	return this;
 };
-fn UniformLightPositionOpenGLProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_unused: i64) i64 = {
+fn UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: i64, p_gl: i64, p_unused: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_unused: i64 = p_unused;
 	return 0;

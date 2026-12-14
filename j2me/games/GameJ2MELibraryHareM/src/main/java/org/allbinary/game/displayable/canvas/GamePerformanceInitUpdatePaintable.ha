@@ -49,7 +49,7 @@ fn GamePerformanceInitUpdatePaintable__new_0() i64 = {
 	};
 	return this;
 };
-fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -75,7 +75,7 @@ fn GamePerformanceInitUpdatePaintable__m_update_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -92,12 +92,12 @@ fn GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: i64, p_graphics: i64)
 	let l_size: i64 = ji((jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2));
 	{
 		let l_index: i64 = l_size;
-		let jfirst_N71240: bool = true;
+		let jfirst_N70362: bool = true;
 		for (true) {
-			if ((!jfirst_N71240)) {
+			if ((!jfirst_N70362)) {
 				l_index = ji((l_index - 2));
 			};
-			jfirst_N71240 = false;
+			jfirst_N70362 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -111,11 +111,11 @@ fn GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: i64, p_graphics: i64)
 			};
 			l_size2 = jr_alen(l_charArray);
 			l_size3 = jr_alen(l_charArray2);
-			jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0);
+			jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0);
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji((l_index + 1))), 0);
+			jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji((l_index + 1))), 0);
 			if ((jexc != 0)) {
 				break;
 			};

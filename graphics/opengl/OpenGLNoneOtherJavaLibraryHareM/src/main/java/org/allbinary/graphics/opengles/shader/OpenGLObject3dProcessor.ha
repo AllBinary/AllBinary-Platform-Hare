@@ -33,12 +33,12 @@ fn OpenGLObject3dProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLObject3dProcessor__m_process_2__pOO(this: i64, p_gl: i64, p_object3d: i64) i64 = {
+fn OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this: i64, p_gl: i64, p_object3d: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_object3d: i64 = p_object3d;
 	return 0;
 };
-fn OpenGLObject3dProcessor__m_process_3__pOOI(this: i64, p_gl: i64, p_object3d: i64, p_index: i64) i64 = {
+fn OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this: i64, p_gl: i64, p_object3d: i64, p_index: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_object3d: i64 = p_object3d;
 	let l_index: i64 = p_index;

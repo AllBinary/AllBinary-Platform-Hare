@@ -56,7 +56,7 @@ fn BasicArrayListUtil__s_getInstance_0() i64 = {
 	BasicArrayListUtil__clinit();
 	return BasicArrayListUtil__sget_instance();
 };
-fn BasicArrayListUtil__m_getRandom_1__pO(this: i64, p_list: i64) i64 = {
+fn BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_i_random: i64 = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
 	if ((jexc != 0)) {
@@ -64,11 +64,11 @@ fn BasicArrayListUtil__m_getRandom_1__pO(this: i64, p_list: i64) i64 = {
 	};
 	return jr_aget(jgetf_objectArray(l_list), l_i_random);
 };
-fn BasicArrayListUtil__m_getRandomIndex_1__pO(this: i64, p_list: i64) i64 = {
+fn BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list));
 };
-fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) i64 = {
+fn BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_lastMinusOneIndex: i64 = ji((jm_size_0(l_list) - 2));
 	if ((jexc != 0)) {
@@ -79,12 +79,12 @@ fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) i64 = {
 	let l_secondSwapIndex: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68114: bool = true;
+		let jfirst_N67362: bool = true;
 		for (true) {
-			if ((!jfirst_N68114)) {
+			if ((!jfirst_N67362)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68114 = false;
+			jfirst_N67362 = false;
 			if ((!jt(jb((l_index <= l_size))))) {
 				break;
 			};
@@ -93,7 +93,7 @@ fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
+			jm_addAt_2__hIU__xint_Any(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -108,7 +108,7 @@ fn BasicArrayListUtil__m_reverse_1__pO(this: i64, p_list: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicArrayListUtil__m_log_1__pO(this: i64, p_list: i64) i64 = {
+fn BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_S_LABEL: i64 = jr_str(" s: ");
 	let l_size: i64 = jm_size_0(l_list);
@@ -129,12 +129,12 @@ fn BasicArrayListUtil__m_log_1__pO(this: i64, p_list: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N68640: bool = true;
+		let jfirst_N67888: bool = true;
 		for (true) {
-			if ((!jfirst_N68640)) {
+			if ((!jfirst_N67888)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68640 = false;
+			jfirst_N67888 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

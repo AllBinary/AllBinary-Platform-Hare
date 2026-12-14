@@ -53,7 +53,7 @@ fn LicenseUtil__m_setRunning_1__pZ(this: i64, p_running: i64) i64 = {
 	let l_running: i64 = p_running;
 	return 0;
 };
-fn LicenseUtil__m_shouldWait_1__pO(this: i64, p_commandListener: i64) i64 = {
+fn LicenseUtil__m_shouldWait_1__pO__xCommandListener(this: i64, p_commandListener: i64) i64 = {
 	let l_commandListener: i64 = p_commandListener;
 	return jm_isRunning_0(this);
 };

@@ -30,22 +30,22 @@ fn CollidableNeverCollideBehavior__new_1(p_isCollidable: i64) i64 = {
 	};
 	return this;
 };
-fn CollidableNeverCollideBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) i64 = {
+fn CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
 	return 0;
 };
-fn CollidableNeverCollideBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) i64 = {
+fn CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: i64, p_ownerLayer: i64, p_allbinaryCollidableLayer: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_allbinaryCollidableLayer: i64 = p_allbinaryCollidableLayer;
 	return 0;
 };
-fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	return 0;
 };
-fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	return 0;

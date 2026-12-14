@@ -27,7 +27,7 @@ fn BasicGameDemoPaintable__init_3(this: i64, p_mainDemoStatePaintable: i64, p_ow
 	};
 	BasicGameDemoPaintable__initFields(this);
 	BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable);
-	jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0());
+	jm_setCurrentStatePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0());
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -64,7 +64,7 @@ fn BasicGameDemoPaintable__m_setState_1__pI(this: i64, p_state: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicGameDemoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn BasicGameDemoPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics);
 	if ((jexc != 0)) {
@@ -75,7 +75,7 @@ fn BasicGameDemoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 fn BasicGameDemoPaintable__m_getHelpPaintableInterface_0(this: i64) i64 = {
 	return BasicGameDemoPaintable__uget_helpPaintableInterface(this);
 };
-fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(this: i64, p_currentStatePaintable: i64) i64 = {
+fn BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(this: i64, p_currentStatePaintable: i64) i64 = {
 	let l_currentStatePaintable: i64 = p_currentStatePaintable;
 	BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable);
 	return 0;

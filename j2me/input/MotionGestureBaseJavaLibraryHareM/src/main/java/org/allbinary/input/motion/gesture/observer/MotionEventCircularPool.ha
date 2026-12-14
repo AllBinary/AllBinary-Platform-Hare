@@ -48,7 +48,7 @@ fn MotionEventCircularPool__new_1(p_id: i64) i64 = {
 	};
 	return this;
 };
-fn MotionEventCircularPool__m_getInstance_1__pO(this: i64, p_motionGestureInput: i64) i64 = {
+fn MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(this: i64, p_motionGestureInput: i64) i64 = {
 	let l_motionGestureInput: i64 = p_motionGestureInput;
 	return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this))));
 };

@@ -24,7 +24,7 @@ fn BasicPaintablesCanvas__init_4(this: i64, p_cmdListener: i64, p_name: i64, p_a
 	};
 	BasicPaintablesCanvas__initFields(this);
 	BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray);
-	BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+	BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -39,7 +39,7 @@ fn BasicPaintablesCanvas__new_4(p_cmdListener: i64, p_name: i64, p_allBinaryGame
 	};
 	return this;
 };
-fn BasicPaintablesCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
 	if ((jexc != 0)) {
@@ -51,12 +51,12 @@ fn BasicPaintablesCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1));
-		let jfirst_N79104: bool = true;
+		let jfirst_N85173: bool = true;
 		for (true) {
-			if ((!jfirst_N79104)) {
+			if ((!jfirst_N85173)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N79104 = false;
+			jfirst_N85173 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

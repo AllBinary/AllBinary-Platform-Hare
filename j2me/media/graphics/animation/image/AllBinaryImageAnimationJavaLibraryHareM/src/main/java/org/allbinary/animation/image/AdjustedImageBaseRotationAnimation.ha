@@ -47,7 +47,7 @@ fn AdjustedImageBaseRotationAnimation__m_init_2__pII(this: i64, p_dx: i64, p_dy:
 	AdjustedImageBaseRotationAnimation__uset_dy(this, l_dy);
 	return 0;
 };
-fn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

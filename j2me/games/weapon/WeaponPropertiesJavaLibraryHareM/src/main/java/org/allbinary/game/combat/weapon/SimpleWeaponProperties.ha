@@ -29,7 +29,7 @@ fn SimpleWeaponProperties__new_0() i64 = {
 	};
 	return this;
 };
-fn SimpleWeaponProperties__m_set_1__pO(this: i64, p_simpleWeaponProperties: i64) i64 = {
+fn SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this: i64, p_simpleWeaponProperties: i64) i64 = {
 	let l_simpleWeaponProperties: i64 = p_simpleWeaponProperties;
 	jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties));
 	if ((jexc != 0)) {

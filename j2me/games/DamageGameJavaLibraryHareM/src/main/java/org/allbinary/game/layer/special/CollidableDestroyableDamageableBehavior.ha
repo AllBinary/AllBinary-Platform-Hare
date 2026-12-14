@@ -35,7 +35,7 @@ fn CollidableDestroyableDamageableBehavior__new_1(p_collidable: i64) i64 = {
 	};
 	return this;
 };
-fn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) i64 = {
+fn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collisionLayer: i64 = p_collisionLayer;
 	if (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))) {
@@ -43,7 +43,7 @@ fn CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this: i64, p_ow
 	};
 	return 0;
 };
-fn CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	let l_ownerCollidableDestroyableDamageableLayer: i64 = l_ownerLayer;
@@ -54,7 +54,7 @@ fn CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this: i64, p_ownerL
 	};
 	return 0;
 };
-fn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);
@@ -63,7 +63,7 @@ fn CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this: 
 	};
 	return 0;
 };
-fn CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
+fn CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);

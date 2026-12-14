@@ -36,7 +36,7 @@ fn OnDemandLoader__new_3(p_onDemandResourcesFactory: i64, p_gameLayerPlacementIn
 	};
 	return this;
 };
-fn OnDemandLoader__m_init_3__pOIS(this: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) i64 = {
+fn OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) i64 = {
 	let l_imageCache: i64 = p_imageCache;
 	let l_level: i64 = p_level;
 	let l_loadingString: i64 = p_loadingString;
@@ -64,7 +64,7 @@ fn OnDemandLoader__m_init_3__pOIS(this: i64, p_imageCache: i64, p_level: i64, p_
 	};
 	return 0;
 };
-fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_loadingString: i64) i64 = {
+fn OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: i64, p_imageCache: i64, p_loadingString: i64) i64 = {
 	let l_imageCache: i64 = p_imageCache;
 	let l_loadingString: i64 = p_loadingString;
 	let l_index: i64 = 0;
@@ -72,13 +72,13 @@ fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_loadingStrin
 	let l_onDemandResources: i64 = 0;
 	{
 		let l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-		let jfirst_N70819: bool = true;
+		let jfirst_N69161: bool = true;
 		for (true) {
-			jfirst_N70819 = false;
+			jfirst_N69161 = false;
 			if ((!jt(jb((jr_predec(&l_onDemandIndex) >= 0))))) {
 				break;
 			};
-			l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
+			l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -95,7 +95,7 @@ fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_loadingStrin
 	};
 	return 0;
 };
-fn OnDemandLoader__m_initLevel_4__pOOIS(this: i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) i64 = {
+fn OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this: i64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: i64, p_imageCache: i64, p_level: i64, p_loadingString: i64) i64 = {
 	let l_layerPlacementInterfaceBasicArrayListFactoryInterface: i64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
 	let l_imageCache: i64 = p_imageCache;
 	let l_level: i64 = p_level;
@@ -117,13 +117,13 @@ fn OnDemandLoader__m_initLevel_4__pOOIS(this: i64, p_layerPlacementInterfaceBasi
 	let l_onDemandResources: i64 = 0;
 	{
 		let l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-		let jfirst_N71443: bool = true;
+		let jfirst_N69785: bool = true;
 		for (true) {
-			jfirst_N71443 = false;
+			jfirst_N69785 = false;
 			if ((!jt(jb((jr_predec(&l_onDemandIndex) >= 0))))) {
 				break;
 			};
-			l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
+			l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
 			if ((jexc != 0)) {
 				break;
 			};

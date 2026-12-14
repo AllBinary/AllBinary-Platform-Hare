@@ -48,7 +48,7 @@ fn ShaderInitializer__s_getInstance_0() i64 = {
 	ShaderInitializer__clinit();
 	return ShaderInitializer__sget_instance();
 };
-fn ShaderInitializer__m_init_3__pOAA(this: i64, p_gl: i64, p_shader: i64, p_attributeArray: i64) i64 = {
+fn ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this: i64, p_gl: i64, p_shader: i64, p_attributeArray: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_shader: i64 = p_shader;
 	let l_attributeArray: i64 = p_attributeArray;

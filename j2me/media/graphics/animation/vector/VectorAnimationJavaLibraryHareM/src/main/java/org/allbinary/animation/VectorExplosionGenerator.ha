@@ -61,7 +61,7 @@ fn VectorExplosionGenerator__new_0() i64 = {
 	};
 	return this;
 };
-fn VectorExplosionGenerator__m_createList_3__pOIO(this: i64, p_list: i64, p_howMuch: i64, p_type: i64) i64 = {
+fn VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(this: i64, p_list: i64, p_howMuch: i64, p_type: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_howMuch: i64 = p_howMuch;
 	let l_type: i64 = p_type;
@@ -76,12 +76,12 @@ fn VectorExplosionGenerator__m_createList_3__pOIO(this: i64, p_list: i64, p_howM
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67412: bool = true;
+		let jfirst_N67013: bool = true;
 		for (true) {
-			if ((!jfirst_N67412)) {
+			if ((!jfirst_N67013)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67412 = false;
+			jfirst_N67013 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -102,13 +102,13 @@ fn VectorExplosionGenerator__m_createList_3__pOIO(this: i64, p_list: i64, p_howM
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type);
+	return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type);
 };
-fn VectorExplosionGenerator__m_getInstance_3__pAIO(this: i64, p_points: i64, p_howMuch: i64, p_type: i64) i64 = {
+fn VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(this: i64, p_points: i64, p_howMuch: i64, p_type: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_howMuch: i64 = p_howMuch;
 	let l_type: i64 = p_type;
-	let l_pointsBasicArrayList: i64 = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1);
+	let l_pointsBasicArrayList: i64 = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -122,7 +122,7 @@ fn VectorExplosionGenerator__m_getInstance_3__pAIO(this: i64, p_points: i64, p_h
 	};
 	return l_newPoints;
 };
-fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_points: i64, p_howMuch: i64, p_type: i64, p_startFrame: i64) i64 = {
+fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(this: i64, p_points: i64, p_howMuch: i64, p_type: i64, p_startFrame: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_howMuch: i64 = p_howMuch;
 	let l_type: i64 = p_type;
@@ -132,7 +132,7 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_point
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points));
+		jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points));
 		if ((jexc != 0)) {
 			break;
 		};
@@ -144,7 +144,7 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_point
 			if ((jexc != 0)) {
 				break;
 			};
-			l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
+			l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -163,7 +163,11 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_point
 				break;
 			};
 		};
-		return l_pointsBasicArrayList;
+		let jreturn_N68236: i64 = l_pointsBasicArrayList;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68236;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -178,7 +182,7 @@ fn VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this: i64, p_point
 	};
 	return 0;
 };
-fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64, p_tempBasicArrayList: i64, p_points: i64, p_howMuch: i64, p_type: i64) i64 = {
+fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this: i64, p_tempBasicArrayList: i64, p_points: i64, p_howMuch: i64, p_type: i64) i64 = {
 	let l_tempBasicArrayList: i64 = p_tempBasicArrayList;
 	let l_points: i64 = p_points;
 	let l_howMuch: i64 = p_howMuch;
@@ -223,12 +227,12 @@ fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64, p_tempBa
 		};
 		{
 			let l_index2: i64 = 0;
-			let jfirst_N69374: bool = true;
+			let jfirst_N68975: bool = true;
 			for (true) {
-				if ((!jfirst_N69374)) {
+				if ((!jfirst_N68975)) {
 					l_index2 = ji((l_index2 + 1));
 				};
-				jfirst_N69374 = false;
+				jfirst_N68975 = false;
 				if ((!jt(jb((l_index2 < l_size))))) {
 					break;
 				};
@@ -256,7 +260,7 @@ fn VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this: i64, p_tempBa
 	};
 	return l_pointBasicArrayList;
 };
-fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this: i64, p_points: i64) i64 = {
+fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this: i64, p_points: i64) i64 = {
 	let l_points: i64 = p_points;
 	if (jt(jb((jr_alen(l_points) == 0)))) {
 		jthrow(Exception__new_1(jr_str("Not Points Provided")));
@@ -274,16 +278,16 @@ fn VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this: i64, p_poi
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70022: bool = true;
+		let jfirst_N69623: bool = true;
 		for (true) {
-			if ((!jfirst_N70022)) {
+			if ((!jfirst_N69623)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70022 = false;
+			jfirst_N69623 = false;
 			if ((!jt(jb((l_index < jr_alen(l_points)))))) {
 				break;
 			};
-			jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
+			jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)));
 			if ((jexc != 0)) {
 				break;
 			};

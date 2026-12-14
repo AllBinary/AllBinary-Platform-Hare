@@ -34,11 +34,11 @@ fn GameAdState__new_1(p_adConfiguration: i64) i64 = {
 	};
 	return this;
 };
-fn GameAdState__m_onVirtualKeyboardEvent_1__pO(this: i64, p_virtualKeyboardEvent: i64) i64 = {
+fn GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: i64, p_virtualKeyboardEvent: i64) i64 = {
 	let l_virtualKeyboardEvent: i64 = p_virtualKeyboardEvent;
 	return 0;
 };
-fn GameAdState__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
 	if ((jexc != 0)) {

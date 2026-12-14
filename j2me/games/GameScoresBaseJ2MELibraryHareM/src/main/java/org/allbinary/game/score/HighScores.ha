@@ -44,7 +44,7 @@ fn HighScores__new_3(p_name: i64, p_heading: i64, p_columnTwoHeading: i64) i64 =
 	};
 	return this;
 };
-fn HighScores__m_setList_1__pO(this: i64, p_orderedHighScoresList: i64) i64 = {
+fn HighScores__m_setList_1__pO__xBasicArrayList(this: i64, p_orderedHighScoresList: i64) i64 = {
 	let l_orderedHighScoresList: i64 = p_orderedHighScoresList;
 	HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList);
 	return 0;
@@ -58,7 +58,7 @@ fn HighScores__m_getName_0(this: i64) i64 = {
 fn HighScores__m_getTotal_0(this: i64) i64 = {
 	return jm_size_0(jm_getList_0(this));
 };
-fn HighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i64 = {
+fn HighScores__m_addHighScore_1__pO__xHighScore(this: i64, p_newHighScore: i64) i64 = {
 	let l_newHighScore: i64 = p_newHighScore;
 	jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
 	if ((jexc != 0)) {
@@ -75,7 +75,7 @@ fn HighScores__m_getColumnOneHeading_0(this: i64) i64 = {
 fn HighScores__m_getColumnTwoHeading_0(this: i64) i64 = {
 	return HighScores__uget_columnTwoHeading(this);
 };
-fn HighScores__m_isBestScore_1__pO(this: i64, p_newHighScore: i64) i64 = {
+fn HighScores__m_isBestScore_1__pO__xHighScore(this: i64, p_newHighScore: i64) i64 = {
 	let l_newHighScore: i64 = p_newHighScore;
 	return 0;
 };

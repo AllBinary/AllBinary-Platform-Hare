@@ -32,19 +32,19 @@ fn ReleaseHelper__new_1(p_touchButtonRecognizer: i64) i64 = {
 	};
 	return this;
 };
-fn ReleaseHelper__m_release_2__pOI(this: i64, p_touchButtonInput: i64, p_deviceId: i64) i64 = {
+fn ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this: i64, p_touchButtonInput: i64, p_deviceId: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	let l_deviceId: i64 = p_deviceId;
 	let l_nextTouchButtonInput: i64 = 0;
 	let l_gameKeyEvent: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this))) - 1));
-		let jfirst_N67207: bool = true;
+		let jfirst_N66788: bool = true;
 		for (true) {
-			if ((!jfirst_N67207)) {
+			if ((!jfirst_N66788)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67207 = false;
+			jfirst_N66788 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

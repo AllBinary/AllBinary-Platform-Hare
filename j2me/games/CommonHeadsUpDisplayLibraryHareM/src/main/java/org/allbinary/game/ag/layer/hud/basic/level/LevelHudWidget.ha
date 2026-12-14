@@ -60,7 +60,7 @@ fn LevelHudWidget__new_3(p_maxlevel: i64, p_location: i64, p_direction: i64) i64
 	};
 	return this;
 };
-fn LevelHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -126,7 +126,7 @@ fn LevelHudWidget__m_isComplete_0(this: i64) i64 = {
 		return 1;
 	};
 };
-fn LevelHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LevelHudWidget__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this));
 	if ((jexc != 0)) {
@@ -134,7 +134,7 @@ fn LevelHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn LevelHudWidget__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LevelHudWidget__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

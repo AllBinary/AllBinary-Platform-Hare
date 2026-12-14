@@ -37,7 +37,7 @@ fn OpenGLProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLProcessor__m_process_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLProcessor__m_process_1__pO__xGL10(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };

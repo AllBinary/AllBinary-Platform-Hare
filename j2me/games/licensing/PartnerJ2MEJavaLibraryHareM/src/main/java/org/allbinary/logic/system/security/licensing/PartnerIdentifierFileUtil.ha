@@ -70,7 +70,7 @@ fn PartnerIdentifierFileUtil__m_get_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_size: i64 = jm_read_1__hA(l_inputStreamReader, l_chars);
+		let l_size: i64 = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -88,7 +88,11 @@ fn PartnerIdentifierFileUtil__m_get_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_partnerString;
+		let jreturn_N68191: i64 = l_partnerString;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68191;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

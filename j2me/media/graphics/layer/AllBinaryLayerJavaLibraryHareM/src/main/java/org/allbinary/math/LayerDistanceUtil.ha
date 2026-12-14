@@ -48,7 +48,7 @@ fn LayerDistanceUtil__s_getInstance_0() i64 = {
 	LayerDistanceUtil__clinit();
 	return LayerDistanceUtil__sget_instance();
 };
-fn LayerDistanceUtil__m_getDistance_2__pOO(this: i64, p_layerInterface: i64, p_layerInterface2: i64) i64 = {
+fn LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: i64, p_layerInterface: i64, p_layerInterface2: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_layerInterface2: i64 = p_layerInterface2;
 	let l_dx: i64 = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))));
@@ -61,7 +61,7 @@ fn LayerDistanceUtil__m_getDistance_2__pOO(this: i64, p_layerInterface: i64, p_l
 	};
 	return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))));
 };
-fn LayerDistanceUtil__m_getDistance3D_2__pOO(this: i64, p_layerInterface: i64, p_layerInterface2: i64) i64 = {
+fn LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: i64, p_layerInterface: i64, p_layerInterface2: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_layerInterface2: i64 = p_layerInterface2;
 	let l_dx: i64 = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))));
@@ -78,7 +78,7 @@ fn LayerDistanceUtil__m_getDistance3D_2__pOO(this: i64, p_layerInterface: i64, p
 	};
 	return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz))))));
 };
-fn LayerDistanceUtil__m_getDistanceAt_2__pOO(this: i64, p_layerInterface: i64, p_point: i64) i64 = {
+fn LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this: i64, p_layerInterface: i64, p_point: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_point: i64 = p_point;
 	let l_dx: i64 = ji((jm_getXP_0(l_layerInterface) - jm_getX_0(l_point)));

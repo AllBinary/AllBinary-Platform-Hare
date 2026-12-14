@@ -35,7 +35,7 @@ fn OscillateVelocityMovement__new_3(p_speedBasicDecimal: i64, p_oscillateMin: i6
 	};
 	return this;
 };
-fn OscillateVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) i64 = {
+fn OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
 	if ((jexc != 0)) {

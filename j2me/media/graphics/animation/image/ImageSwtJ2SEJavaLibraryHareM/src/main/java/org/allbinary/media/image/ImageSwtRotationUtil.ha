@@ -69,7 +69,7 @@ fn ImageSwtRotationUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this: i64, p_bufferedImage: i64, p_totalAngle: i64) i64 = {
+fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(this: i64, p_bufferedImage: i64, p_totalAngle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_totalAngle: i64 = p_totalAngle;
 	if (jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this)))))) {
@@ -81,7 +81,7 @@ fn ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this: i64, p_bufferedImage: i6
 	};
 	return l_bufferedImage;
 };
-fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this: i64, p_bufferedImage: i64, p_newBufferedImage: i64, p_gc: i64, p_angle: i64) i64 = {
+fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(this: i64, p_bufferedImage: i64, p_newBufferedImage: i64, p_gc: i64, p_angle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newBufferedImage: i64 = p_newBufferedImage;
 	let l_gc: i64 = p_gc;
@@ -95,21 +95,21 @@ fn ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this: i64, p_bufferedImage:
 	};
 	return l_bufferedImage;
 };
-fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: i64, p_originalSwtImage: i64, p_newSwtImage: i64, p_gc: i64, p_totalAngle: i64) i64 = {
+fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: i64, p_originalSwtImage: i64, p_newSwtImage: i64, p_gc: i64, p_totalAngle: i64) i64 = {
 	let l_originalSwtImage: i64 = p_originalSwtImage;
 	let l_newSwtImage: i64 = p_newSwtImage;
 	let l_gc: i64 = p_gc;
 	let l_totalAngle: i64 = p_totalAngle;
 	return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
 };
-fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: i64, p_bufferedImage: i64, p_newSwtImage: i64, p_gc: i64, p_totalAngle: i64) i64 = {
+fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: i64, p_bufferedImage: i64, p_newSwtImage: i64, p_gc: i64, p_totalAngle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newSwtImage: i64 = p_newSwtImage;
 	let l_gc: i64 = p_gc;
 	let l_totalAngle: i64 = p_totalAngle;
 	return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
 };
-fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: i64, p_numberOfFrames: i64, p_totalAngle: i64) i64 = {
+fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(this: i64, p_bufferedImage: i64, p_numberOfFrames: i64, p_totalAngle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_numberOfFrames: i64 = p_numberOfFrames;
 	let l_totalAngle: i64 = p_totalAngle;
@@ -121,12 +121,12 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: 
 	let l_size: i64 = jr_alen(l_bufferedImageArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N76648: bool = true;
+		let jfirst_N78339: bool = true;
 		for (true) {
-			if ((!jfirst_N76648)) {
+			if ((!jfirst_N78339)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N76648 = false;
+			jfirst_N78339 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -142,7 +142,7 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: 
 	};
 	return l_bufferedImageArray;
 };
-fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: i64, p_bufferedImageArray: i64) i64 = {
+fn ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this: i64, p_bufferedImageArray: i64) i64 = {
 	let l_bufferedImageArray: i64 = p_bufferedImageArray;
 	let l_columns: i64 = 9;
 	let l_rows: i64 = 0;
@@ -183,12 +183,12 @@ fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: i64, p_bufferedImageArr
 	let l_nextBufferedImage: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N77638: bool = true;
+		let jfirst_N79329: bool = true;
 		for (true) {
-			if ((!jfirst_N77638)) {
+			if ((!jfirst_N79329)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N77638 = false;
+			jfirst_N79329 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

@@ -86,11 +86,15 @@ fn WeakCrypt__new_1(p_key: i64) i64 = {
 fn WeakCrypt__m_encrypt_1__pS(this: i64, p_value: i64) i64 = {
 	let l_value: i64 = p_value;
 	for (true) {
-		let l_crypted: i64 = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
+		let l_crypted: i64 = jm_encrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
 		if ((jexc != 0)) {
 			break;
 		};
-		return DatabaseEncoder__s_encode_1__hA(l_crypted);
+		let jreturn_N67172: i64 = DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67172;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -109,11 +113,15 @@ fn WeakCrypt__m_encrypt_1__pS(this: i64, p_value: i64) i64 = {
 fn WeakCrypt__m_decrypt_1__pS(this: i64, p_value: i64) i64 = {
 	let l_value: i64 = p_value;
 	for (true) {
-		let l_decrypted: i64 = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
+		let l_decrypted: i64 = jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
 		if ((jexc != 0)) {
 			break;
 		};
-		return jr_newString1(l_decrypted);
+		let jreturn_N67465: i64 = jr_newString1(l_decrypted);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67465;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

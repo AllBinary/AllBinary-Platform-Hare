@@ -53,7 +53,7 @@ fn VirtualKeyboardEventHandler__s_getInstance_0() i64 = {
 	VirtualKeyboardEventHandler__clinit();
 	return VirtualKeyboardEventHandler__sget_gameKeyEventHandler();
 };
-fn VirtualKeyboardEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
+fn VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_virtualKeyboardEventListenerInterface: i64 = l_eventListenerInterface;

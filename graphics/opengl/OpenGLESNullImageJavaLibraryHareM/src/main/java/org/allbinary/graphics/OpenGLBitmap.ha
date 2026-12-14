@@ -32,7 +32,7 @@ fn OpenGLBitmap__new_1(p_bitmap: i64) i64 = {
 	};
 	return this;
 };
-fn OpenGLBitmap__m_getPixels_7__pAIIIIII(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) i64 = {
+fn OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) i64 = {
 	let l_pixels: i64 = p_pixels;
 	let l_offset: i64 = p_offset;
 	let l_stride: i64 = p_stride;
@@ -42,7 +42,7 @@ fn OpenGLBitmap__m_getPixels_7__pAIIIIII(this: i64, p_pixels: i64, p_offset: i64
 	let l_height: i64 = p_height;
 	return 0;
 };
-fn OpenGLBitmap__m_setPixels_7__pAIIIIII(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) i64 = {
+fn OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: i64, p_pixels: i64, p_offset: i64, p_stride: i64, p_x: i64, p_y: i64, p_width: i64, p_height: i64) i64 = {
 	let l_pixels: i64 = p_pixels;
 	let l_offset: i64 = p_offset;
 	let l_stride: i64 = p_stride;

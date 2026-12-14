@@ -43,7 +43,7 @@ fn PostGameCommandFactory__s_getInstance_0() i64 = {
 	PostGameCommandFactory__clinit();
 	return PostGameCommandFactory__sget_instance();
 };
-fn PostGameCommandFactory__m_addCommands_1__pO(this: i64, p_canvas: i64) i64 = {
+fn PostGameCommandFactory__m_addCommands_1__pO__xCanvas(this: i64, p_canvas: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
 	if ((jexc != 0)) {

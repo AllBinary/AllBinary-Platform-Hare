@@ -52,7 +52,7 @@ fn GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() i64 = {
 	GameKeyCompleteMotionGestureInputEventFactory__clinit();
 	return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON();
 };
-fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this: i64, p_gameKeyCompleteMotionGestureInputEvent: i64) i64 = {
+fn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(this: i64, p_gameKeyCompleteMotionGestureInputEvent: i64) i64 = {
 	let l_gameKeyCompleteMotionGestureInputEvent: i64 = p_gameKeyCompleteMotionGestureInputEvent;
 	jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent);
 	if ((jexc != 0)) {
@@ -67,12 +67,12 @@ fn GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0(this: i64) i64 =
 	};
 	{
 		let l_index: i64 = ji((jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)) - 1));
-		let jfirst_N68532: bool = true;
+		let jfirst_N67547: bool = true;
 		for (true) {
-			if ((!jfirst_N68532)) {
+			if ((!jfirst_N67547)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68532 = false;
+			jfirst_N67547 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

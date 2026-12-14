@@ -74,7 +74,7 @@ fn CommandFormInputProcessor__new_4(p_gameKeyEventList: i64, p_playerInputId: i6
 fn CommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) i64 = {
 	let l_key: i64 = p_key;
 	if (jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN()))))))) {
-		jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+		jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -84,7 +84,7 @@ fn CommandFormInputProcessor__m_processInput_1__pI(this: i64, p_key: i64) i64 = 
 		};
 		return 1;
 	} else if (jt(jb((l_key == Canvas__sget_FIRE())))) {
-		jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+		jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -145,12 +145,12 @@ fn CommandFormInputProcessor__m_processInputList_0(this: i64) i64 = {
 		let l_gameKeyEvent: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N83635: bool = true;
+			let jfirst_N89174: bool = true;
 			for (true) {
-				if ((!jfirst_N83635)) {
+				if ((!jfirst_N89174)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N83635 = false;
+				jfirst_N89174 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -177,9 +177,17 @@ fn CommandFormInputProcessor__m_processInputList_0(this: i64) i64 = {
 			break;
 		};
 		if (jt(jb((jt(jb((l_size > 0))) || jt(jb((l_motionInputsIndex >= 0))))))) {
-			return 1;
+			let jreturn_N89512: i64 = 1;
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N89512;
 		} else {
-			return ((-1));
+			let jreturn_N89492: i64 = ((-1));
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N89492;
 		};
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
@@ -217,7 +225,7 @@ fn CommandFormInputProcessor__m_processMotionInputs_0(this: i64) i64 = {
 	};
 	return l_lastIndex;
 };
-fn CommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	let l_touchMotionGestureFactory: i64 = TouchMotionGestureFactory__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -238,7 +246,7 @@ fn CommandFormInputProcessor__m_processMotionInput_1__pO(this: i64, p_motionGest
 				return 0;
 			};
 			if (jt(jb((l_index != ((-1)))))) {
-				jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+				jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
 				if ((jexc != 0)) {
 					return 0;
 				};

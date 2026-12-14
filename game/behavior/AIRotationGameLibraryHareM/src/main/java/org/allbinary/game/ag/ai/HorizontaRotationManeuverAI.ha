@@ -90,7 +90,7 @@ fn HorizontaRotationManeuverAI__m_transition_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn HorizontaRotationManeuverAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_rotationAnimationInterface: i64 = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this));
 	let l_angleIncrementInfo: i64 = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));

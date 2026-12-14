@@ -197,7 +197,7 @@ fn Health__m_setHealth_1__pI(this: i64, p_health: i64) i64 = {
 fn Health__m_getHealth_0(this: i64) i64 = {
 	return Health__uget_health(this);
 };
-fn Health__m_addListener_1__pO(this: i64, p_healthGraphic: i64) i64 = {
+fn Health__m_addListener_1__pO__xHealthListenerInterface(this: i64, p_healthGraphic: i64) i64 = {
 	let l_healthGraphic: i64 = p_healthGraphic;
 	Health__uset_healthListenerInterface(this, l_healthGraphic);
 	return 0;

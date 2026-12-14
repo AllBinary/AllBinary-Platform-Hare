@@ -78,7 +78,7 @@ fn BasicVelocityProperties__m_getVelocityYBasicDecimalP_0(this: i64) i64 = {
 fn BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(this: i64) i64 = {
 	return BasicVelocityProperties__uget_velocityZBasicDecimal(this);
 };
-fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) i64 = {
+fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) i64 = {
 	let l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
 	let l_direction: i64 = p_direction;
 	let l_otherDirection: i64 = p_otherDirection;
@@ -96,7 +96,7 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) i64 = {
+fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) i64 = {
 	let l_magnitude: i64 = p_magnitude;
 	let l_direction: i64 = p_direction;
 	let l_otherDirection: i64 = p_otherDirection;
@@ -114,7 +114,7 @@ fn BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: i64, p_magn
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) i64 = {
+fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: i64, p_magnitudeBasicDecimal: i64, p_direction: i64, p_otherDirection: i64) i64 = {
 	let l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
 	let l_direction: i64 = p_direction;
 	let l_otherDirection: i64 = p_otherDirection;
@@ -132,7 +132,7 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) i64 = {
+fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: i64, p_magnitude: i64, p_direction: i64, p_otherDirection: i64) i64 = {
 	let l_magnitude: i64 = p_magnitude;
 	let l_direction: i64 = p_direction;
 	let l_otherDirection: i64 = p_otherDirection;
@@ -150,7 +150,7 @@ fn BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: i64, p_magn
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
@@ -164,7 +164,7 @@ fn BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: i64, p_mag
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: i64, p_magnitudeBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_magnitudeBasicDecimal: i64 = p_magnitudeBasicDecimal;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
@@ -178,7 +178,7 @@ fn BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: i64, p_mag
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_setVelocity_3__pLOO(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_magnitude: i64 = p_magnitude;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
@@ -188,7 +188,7 @@ fn BasicVelocityProperties__m_setVelocity_3__pLOO(this: i64, p_magnitude: i64, p
 	};
 	return 0;
 };
-fn BasicVelocityProperties__m_addVelocity_3__pLOO(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(this: i64, p_magnitude: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_magnitude: i64 = p_magnitude;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;

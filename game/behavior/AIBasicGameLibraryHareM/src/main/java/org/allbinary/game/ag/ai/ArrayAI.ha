@@ -34,17 +34,17 @@ fn ArrayAI__new_3(p_artificialIntelligenceInterface: i64, p_ownerLayerInterface:
 	};
 	return this;
 };
-fn ArrayAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_size: i64 = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70209: bool = true;
+		let jfirst_N72106: bool = true;
 		for (true) {
-			if ((!jfirst_N70209)) {
+			if ((!jfirst_N72106)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70209 = false;
+			jfirst_N72106 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

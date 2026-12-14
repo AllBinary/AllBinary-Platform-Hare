@@ -48,12 +48,12 @@ fn CommandUriAction__s_getInstance_0() i64 = {
 	CommandUriAction__clinit();
 	return CommandUriAction__sget_instance();
 };
-fn CommandUriAction__m_add_2__pOS(this: i64, p_command: i64, p_url: i64) i64 = {
+fn CommandUriAction__m_add_2__pOS__xCommand_String(this: i64, p_command: i64, p_url: i64) i64 = {
 	let l_command: i64 = p_command;
 	let l_url: i64 = p_url;
 	return 0;
 };
-fn CommandUriAction__m_process_1__pO(this: i64, p_command: i64) i64 = {
+fn CommandUriAction__m_process_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	return 0;
 };

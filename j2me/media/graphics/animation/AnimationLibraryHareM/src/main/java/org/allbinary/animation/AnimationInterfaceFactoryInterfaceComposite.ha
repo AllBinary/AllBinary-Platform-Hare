@@ -39,7 +39,7 @@ fn AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this: i64, p
 fn AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0(this: i64) i64 = {
 	return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this);
 };
-fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };

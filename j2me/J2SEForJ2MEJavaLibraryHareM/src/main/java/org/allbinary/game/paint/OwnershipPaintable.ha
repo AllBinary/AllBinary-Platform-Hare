@@ -62,7 +62,7 @@ fn OwnershipPaintable__new_0() i64 = {
 	};
 	return this;
 };
-fn OwnershipPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -82,7 +82,7 @@ fn OwnershipPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64
 	};
 	return 0;
 };
-fn OwnershipPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	OwnershipPaintable__uset_basicColor(this, l_basicColor);
 	OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor));
@@ -94,7 +94,7 @@ fn OwnershipPaintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 
 fn OwnershipPaintable__m_getBasicColorP_0(this: i64) i64 = {
 	return OwnershipPaintable__uget_basicColor(this);
 };
-fn OwnershipPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn OwnershipPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {

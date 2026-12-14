@@ -29,12 +29,12 @@ fn GPointCircularPool__init_1(this: i64, p_size: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N66444: bool = true;
+		let jfirst_N66086: bool = true;
 		for (true) {
-			if ((!jfirst_N66444)) {
+			if ((!jfirst_N66086)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N66444 = false;
+			jfirst_N66086 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

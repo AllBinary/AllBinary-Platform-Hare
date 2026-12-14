@@ -32,16 +32,16 @@ fn PaintableComposite__new_1(p_paintableArray: i64) i64 = {
 	};
 	return this;
 };
-fn PaintableComposite__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn PaintableComposite__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	{
 		let l_index: i64 = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1));
-		let jfirst_N66519: bool = true;
+		let jfirst_N66464: bool = true;
 		for (true) {
-			if ((!jfirst_N66519)) {
+			if ((!jfirst_N66464)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N66519 = false;
+			jfirst_N66464 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -56,16 +56,16 @@ fn PaintableComposite__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn PaintableComposite__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn PaintableComposite__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	{
 		let l_index: i64 = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1));
-		let jfirst_N66722: bool = true;
+		let jfirst_N66667: bool = true;
 		for (true) {
-			if ((!jfirst_N66722)) {
+			if ((!jfirst_N66667)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N66722 = false;
+			jfirst_N66667 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

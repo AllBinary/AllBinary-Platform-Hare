@@ -43,7 +43,7 @@ fn ItemPaintableFactory__s_getInstance_0() i64 = {
 	ItemPaintableFactory__clinit();
 	return ItemPaintableFactory__sget_instance();
 };
-fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this: i64, p_paintableForm: i64) i64 = {
+fn ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: i64, p_paintableForm: i64) i64 = {
 	let l_paintableForm: i64 = p_paintableForm;
 	return ItemPaintableFactory__sget_instance();
 };

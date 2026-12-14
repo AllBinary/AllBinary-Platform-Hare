@@ -29,11 +29,11 @@ fn LifeLayer__new_0() i64 = {
 	};
 	return this;
 };
-fn LifeLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LifeLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
-fn LifeLayer__m_visit_1__pO(this: i64, p_lifeInterface: i64) i64 = {
+fn LifeLayer__m_visit_1__pO__xLife(this: i64, p_lifeInterface: i64) i64 = {
 	let l_lifeInterface: i64 = p_lifeInterface;
 	jm_add_1__hI(l_lifeInterface, jr_i16(1));
 	if ((jexc != 0)) {

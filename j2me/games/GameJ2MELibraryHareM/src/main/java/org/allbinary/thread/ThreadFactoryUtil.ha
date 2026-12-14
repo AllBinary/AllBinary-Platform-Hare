@@ -48,15 +48,15 @@ fn ThreadFactoryUtil__s_getInstance_0() i64 = {
 	ThreadFactoryUtil__clinit();
 	return ThreadFactoryUtil__sget_instance();
 };
-fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this: i64, p_runnable: i64) i64 = {
+fn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(this: i64, p_runnable: i64) i64 = {
 	let l_runnable: i64 = p_runnable;
 	return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable));
 };
-fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this: i64, p_runnable: i64) i64 = {
+fn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(this: i64, p_runnable: i64) i64 = {
 	let l_runnable: i64 = p_runnable;
 	return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable));
 };
-fn ThreadFactoryUtil__m_getInstanceType_2__pOI(this: i64, p_runnable: i64, p_type: i64) i64 = {
+fn ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(this: i64, p_runnable: i64, p_type: i64) i64 = {
 	let l_runnable: i64 = p_runnable;
 	let l_type: i64 = p_type;
 	let l_commonStrings: i64 = CommonStrings__s_getInstance_0();
@@ -106,7 +106,7 @@ fn ThreadFactoryUtil__m_getInstanceType_2__pOI(this: i64, p_runnable: i64, p_typ
 	};
 	return l_thread;
 };
-fn ThreadFactoryUtil__m_start_1__pO(this: i64, p_thread: i64) i64 = {
+fn ThreadFactoryUtil__m_start_1__pO__xThread(this: i64, p_thread: i64) i64 = {
 	let l_thread: i64 = p_thread;
 	jm_start_0(l_thread);
 	if ((jexc != 0)) {

@@ -63,7 +63,7 @@ fn LayerInterfaceFactory__m_init_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -86,7 +86,7 @@ fn LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: i64, p_hashtable: i64,
 	};
 	return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
 };
-fn LayerInterfaceFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
+fn LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
 	let l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
 	jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface);
 	if ((jexc != 0)) {

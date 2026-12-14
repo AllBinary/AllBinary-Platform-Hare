@@ -67,12 +67,12 @@ fn CheatGameInputProcessor__m_update_0(this: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N83214: bool = true;
+			let jfirst_N89080: bool = true;
 			for (true) {
-				if ((!jfirst_N83214)) {
+				if ((!jfirst_N89080)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N83214 = false;
+				jfirst_N89080 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};

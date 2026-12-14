@@ -125,7 +125,7 @@ fn GLUtil__m_makeFloatBuffer4_4__pDDDD(this: i64, p_p_a: i64, p_p_b: i64, p_p_c:
 	};
 	return l_buffer;
 };
-fn GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) i64 = {
+fn GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this: i64, p_byteBuffer: i64) i64 = {
 	let l_byteBuffer: i64 = p_byteBuffer;
 	let l_b: i64 = ByteBuffer__s_allocateDirect_1__hU(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this))));
 	if ((jexc != 0)) {
@@ -161,12 +161,12 @@ fn GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) i64 = {
 	};
 	return l_buffer;
 };
-fn GLUtil__m_position_2__pOI(this: i64, p_buffer: i64, p_newPosition: i64) i64 = {
+fn GLUtil__m_position_2__pOI__xBuffer_int(this: i64, p_buffer: i64, p_newPosition: i64) i64 = {
 	let l_buffer: i64 = p_buffer;
 	let l_newPosition: i64 = p_newPosition;
 	return jm_position_1__hI(l_buffer, l_newPosition);
 };
-fn GLUtil__m_rotateUVs_4__pADDD(this: i64, p_uvs: i64, p_angleDegrees: i64, p_pivotU: i64, p_pivotV: i64) i64 = {
+fn GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this: i64, p_uvs: i64, p_angleDegrees: i64, p_pivotU: i64, p_pivotV: i64) i64 = {
 	let l_uvs: i64 = p_uvs;
 	let l_angleDegrees: i64 = p_angleDegrees;
 	let l_pivotU: i64 = p_pivotU;
@@ -185,12 +185,12 @@ fn GLUtil__m_rotateUVs_4__pADDD(this: i64, p_uvs: i64, p_angleDegrees: i64, p_pi
 	};
 	{
 		let l_i: i64 = 0;
-		let jfirst_N67646: bool = true;
+		let jfirst_N67505: bool = true;
 		for (true) {
-			if ((!jfirst_N67646)) {
+			if ((!jfirst_N67505)) {
 				l_i = ji((l_i + 2));
 			};
-			jfirst_N67646 = false;
+			jfirst_N67505 = false;
 			if ((!jt(jb((l_i < jr_alen(l_uvs)))))) {
 				break;
 			};

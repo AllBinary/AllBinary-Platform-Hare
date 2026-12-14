@@ -43,7 +43,7 @@ fn OpenGLESImageTranslate__s_getInstance_0() i64 = {
 	OpenGLESImageTranslate__clinit();
 	return OpenGLESImageTranslate__sget_instance();
 };
-fn OpenGLESImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) i64 = {
+fn OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_openGLESImage: i64 = p_openGLESImage;
 	let l_x: i64 = p_x;
@@ -54,7 +54,7 @@ fn OpenGLESImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_openGLES
 	};
 	return 0;
 };
-fn OpenGLESImageTranslate__m_translate2_2__pOO(this: i64, p_gl: i64, p_openGLESImage: i64) i64 = {
+fn OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: i64, p_gl: i64, p_openGLESImage: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_openGLESImage: i64 = p_openGLESImage;
 	return 0;

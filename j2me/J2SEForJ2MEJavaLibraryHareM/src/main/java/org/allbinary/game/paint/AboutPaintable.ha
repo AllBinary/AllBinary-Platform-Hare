@@ -68,7 +68,7 @@ fn AboutPaintable__new_2(p_info: i64, p_developers: i64) i64 = {
 	};
 	return this;
 };
-fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -85,12 +85,12 @@ fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70383: bool = true;
+		let jfirst_N69576: bool = true;
 		for (true) {
-			if ((!jfirst_N70383)) {
+			if ((!jfirst_N69576)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70383 = false;
+			jfirst_N69576 = false;
 			if ((!jt(jb((l_index < l_infoSize))))) {
 				break;
 			};
@@ -106,12 +106,12 @@ fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N70593: bool = true;
+		let jfirst_N69786: bool = true;
 		for (true) {
-			if ((!jfirst_N70593)) {
+			if ((!jfirst_N69786)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N70593 = false;
+			jfirst_N69786 = false;
 			if ((!jt(jb((l_index_d1 < l_size))))) {
 				break;
 			};
@@ -133,7 +133,7 @@ fn AboutPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 fn AboutPaintable__m_getPaintableArrayInstance_0(this: i64) i64 = {
 	return AboutPaintable__uget_paintableArray(this);
 };
-fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn AboutPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -150,12 +150,12 @@ fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_infoSize: i64 = jr_alen(AboutPaintable__uget_info(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71124: bool = true;
+		let jfirst_N70317: bool = true;
 		for (true) {
-			if ((!jfirst_N71124)) {
+			if ((!jfirst_N70317)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71124 = false;
+			jfirst_N70317 = false;
 			if ((!jt(jb((l_index < l_infoSize))))) {
 				break;
 			};
@@ -171,12 +171,12 @@ fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_size: i64 = jr_alen(AboutPaintable__uget_developers(this));
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N71377: bool = true;
+		let jfirst_N70570: bool = true;
 		for (true) {
-			if ((!jfirst_N71377)) {
+			if ((!jfirst_N70570)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N71377 = false;
+			jfirst_N70570 = false;
 			if ((!jt(jb((l_index_d1 < l_size))))) {
 				break;
 			};

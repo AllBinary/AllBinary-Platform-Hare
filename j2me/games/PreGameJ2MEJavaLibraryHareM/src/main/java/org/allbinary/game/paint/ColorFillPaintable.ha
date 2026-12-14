@@ -35,7 +35,7 @@ fn ColorFillPaintable__new_1(p_basicColor: i64) i64 = {
 	};
 	return this;
 };
-fn ColorFillPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ColorFillPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this));
 	if ((jexc != 0)) {

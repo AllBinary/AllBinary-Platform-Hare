@@ -28,7 +28,7 @@ fn LicenseCheckRunnableFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn LicenseCheckRunnableFactory__m_getInstance_1__pO(this: i64, p_specialDemoGameMidlet: i64) i64 = {
+fn LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this: i64, p_specialDemoGameMidlet: i64) i64 = {
 	let l_specialDemoGameMidlet: i64 = p_specialDemoGameMidlet;
 	return NullABRunnable__s_getInstance_0();
 };

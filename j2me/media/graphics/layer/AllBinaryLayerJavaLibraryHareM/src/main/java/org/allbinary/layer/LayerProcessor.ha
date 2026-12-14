@@ -36,7 +36,7 @@ fn LayerProcessor__new_1(p_layerManager: i64) i64 = {
 	};
 	return this;
 };
-fn LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 = {
+fn LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: i64, p_allBinaryLayerManager: i64, p_layerInterface: i64, p_index: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_index: i64 = p_index;
@@ -46,7 +46,7 @@ fn LayerProcessor__m_processAt_3__pOOI(this: i64, p_allBinaryLayerManager: i64, 
 	};
 	return 0;
 };
-fn LayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
 	if ((jexc != 0)) {
@@ -57,7 +57,7 @@ fn LayerProcessor__m_isProcessorLayer_1__pO(this: i64, p_layerInterface: i64) i6
 fn LayerProcessor__m_getLayerManager_0(this: i64) i64 = {
 	return LayerProcessor__uget_layerManager(this);
 };
-fn LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_layerManager: i64 = jm_getLayerManager_0(this);
 	if ((jexc != 0)) {
@@ -69,12 +69,12 @@ fn LayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69940: bool = true;
+		let jfirst_N71867: bool = true;
 		for (true) {
-			if ((!jfirst_N69940)) {
+			if ((!jfirst_N71867)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69940 = false;
+			jfirst_N71867 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

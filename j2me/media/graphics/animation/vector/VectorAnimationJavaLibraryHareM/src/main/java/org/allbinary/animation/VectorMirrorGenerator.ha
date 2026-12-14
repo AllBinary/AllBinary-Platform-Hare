@@ -53,7 +53,7 @@ fn VectorMirrorGenerator__new_0() i64 = {
 	};
 	return this;
 };
-fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width: i64) i64 = {
+fn VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this: i64, p_points: i64, p_width: i64) i64 = {
 	let l_points: i64 = p_points;
 	let l_width: i64 = p_width;
 	for (true) {
@@ -71,12 +71,12 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width
 		};
 		{
 			let l_frame: i64 = 0;
-			let jfirst_N68710: bool = true;
+			let jfirst_N67442: bool = true;
 			for (true) {
-				if ((!jfirst_N68710)) {
+				if ((!jfirst_N67442)) {
 					l_frame = ji((l_frame + 1));
 				};
-				jfirst_N68710 = false;
+				jfirst_N67442 = false;
 				if ((!jt(jb((l_frame < l_size))))) {
 					break;
 				};
@@ -91,16 +91,16 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width
 				};
 				{
 					let l_index: i64 = 0;
-					let jfirst_N68828: bool = true;
+					let jfirst_N67560: bool = true;
 					for (true) {
-						if ((!jfirst_N68828)) {
+						if ((!jfirst_N67560)) {
 							l_index = ji((l_index + 1));
 						};
-						jfirst_N68828 = false;
+						jfirst_N67560 = false;
 						if ((!jt(jb((l_index < l_size2))))) {
 							break;
 						};
-						jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
+						jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)));
 						if ((jexc != 0)) {
 							break;
 						};
@@ -120,12 +120,12 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width
 		};
 		{
 			let l_index_d1: i64 = 0;
-			let jfirst_N69097: bool = true;
+			let jfirst_N67829: bool = true;
 			for (true) {
-				if ((!jfirst_N69097)) {
+				if ((!jfirst_N67829)) {
 					l_index_d1 = ji((l_index_d1 + 1));
 				};
-				jfirst_N69097 = false;
+				jfirst_N67829 = false;
 				if ((!jt(jb((l_index_d1 < jr_alen(l_points)))))) {
 					break;
 				};
@@ -142,7 +142,11 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_newPoints;
+		let jreturn_N68064: i64 = l_newPoints;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68064;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -162,7 +166,7 @@ fn VectorMirrorGenerator__m_getInstance_2__pAI(this: i64, p_points: i64, p_width
 	};
 	return 0;
 };
-fn VectorMirrorGenerator__m_getInstance_2__pOI(this: i64, p_pointBasicArrayList: i64, p_width: i64) i64 = {
+fn VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this: i64, p_pointBasicArrayList: i64, p_width: i64) i64 = {
 	let l_pointBasicArrayList: i64 = p_pointBasicArrayList;
 	let l_width: i64 = p_width;
 	let l_graphicsPipe: i64 = BasicGraphicsPipeline__new_1(l_pointBasicArrayList);

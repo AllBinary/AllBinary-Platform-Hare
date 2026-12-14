@@ -49,11 +49,11 @@ fn PlayerGameInputGameLayer__m_getPlayerGameInput_0(this: i64) i64 = {
 fn PlayerGameInputGameLayer__m_initInputProcessors_0(this: i64) i64 = {
 	return 0;
 };
-fn PlayerGameInputGameLayer__m_processInput_1__pO(this: i64, p_myManager: i64) i64 = {
+fn PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: i64, p_myManager: i64) i64 = {
 	let l_myManager: i64 = p_myManager;
 	return 0;
 };
-fn PlayerGameInputGameLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

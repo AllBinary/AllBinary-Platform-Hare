@@ -39,7 +39,7 @@ fn NullCommandListener__new_0() i64 = {
 	};
 	return this;
 };
-fn NullCommandListener__m_commandAction_2__pOO(this: i64, p_c: i64, p_d: i64) i64 = {
+fn NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this: i64, p_c: i64, p_d: i64) i64 = {
 	let l_c: i64 = p_c;
 	let l_d: i64 = p_d;
 	return 0;

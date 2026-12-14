@@ -34,7 +34,7 @@ fn MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface: i64, p_menuP
 	};
 	return this;
 };
-fn MainGameDemoStatePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn MainGameDemoStatePaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
 	if ((jexc != 0)) {

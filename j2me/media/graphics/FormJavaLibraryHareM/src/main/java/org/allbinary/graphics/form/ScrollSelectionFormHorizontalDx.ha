@@ -32,7 +32,7 @@ fn ScrollSelectionFormHorizontalDx__new_1(p_scrollSelectionForm: i64) i64 = {
 	};
 	return this;
 };
-fn ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
+fn ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
 	let l_index: i64 = p_index;
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;

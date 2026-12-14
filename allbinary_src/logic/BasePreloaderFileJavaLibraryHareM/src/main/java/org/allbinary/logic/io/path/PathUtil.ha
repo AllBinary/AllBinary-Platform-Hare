@@ -53,19 +53,19 @@ fn PathUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn PathUtil__m_getExtensionWithAbFilePath_1__pO(this: i64, p_abFilePath: i64) i64 = {
+fn PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this: i64, p_abFilePath: i64) i64 = {
 	let l_abFilePath: i64 = p_abFilePath;
 	return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath));
 };
-fn PathUtil__m_getExtensionWithAbPath_1__pO(this: i64, p_abPath: i64) i64 = {
+fn PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this: i64, p_abPath: i64) i64 = {
 	let l_abPath: i64 = p_abPath;
 	return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath));
 };
-fn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this: i64, p_abFilePath: i64) i64 = {
+fn PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this: i64, p_abFilePath: i64) i64 = {
 	let l_abFilePath: i64 = p_abFilePath;
 	return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath));
 };
-fn PathUtil__m_getWithoutExtensionWithAbPath_1__pO(this: i64, p_abPath: i64) i64 = {
+fn PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this: i64, p_abPath: i64) i64 = {
 	let l_abPath: i64 = p_abPath;
 	return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath));
 };

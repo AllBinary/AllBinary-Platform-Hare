@@ -52,11 +52,11 @@ fn RepaintBehavior__s_getInstance_0() i64 = {
 	RepaintBehavior__clinit();
 	return RepaintBehavior__sget_instance();
 };
-fn RepaintBehavior__m_repaint_1__pO(this: i64, p_canvas: i64) i64 = {
+fn RepaintBehavior__m_repaint_1__pO__xCanvas(this: i64, p_canvas: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	return 0;
 };
-fn RepaintBehavior__m_onChangeRepaint_1__pO(this: i64, p_canvas: i64) i64 = {
+fn RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this: i64, p_canvas: i64) i64 = {
 	let l_canvas: i64 = p_canvas;
 	let l_features: i64 = Features__s_getInstance_0();
 	if ((jexc != 0)) {

@@ -28,15 +28,15 @@ fn Paintable__new_0() i64 = {
 	};
 	return this;
 };
-fn Paintable__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn Paintable__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	return 0;
 };
-fn Paintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn Paintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
-fn Paintable__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn Paintable__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

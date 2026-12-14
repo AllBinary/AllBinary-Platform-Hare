@@ -94,7 +94,7 @@ fn BasicHud__new_4(p_location: i64, p_direction: i64, p_bufferZone: i64, p_basic
 	};
 	return this;
 };
-fn BasicHud__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn BasicHud__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	for (true) {
 		BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)));
@@ -181,7 +181,7 @@ fn BasicHud__m_getHudGraphicsPositionWH_4__pIIII(this: i64, p_width: i64, p_heig
 	};
 	return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor);
 };
-fn BasicHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn BasicHud__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -189,7 +189,7 @@ fn BasicHud__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
 	};
 	return 0;
 };
-fn BasicHud__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) i64 = {
+fn BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: i64, p_displayChangeEvent: i64) i64 = {
 	let l_displayChangeEvent: i64 = p_displayChangeEvent;
 	BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this));
 	return 0;
@@ -236,7 +236,7 @@ fn BasicHud__m_setX_1__pI(this: i64, p_x: i64) i64 = {
 	BasicHud__uset_x(this, l_x);
 	return 0;
 };
-fn BasicHud__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn BasicHud__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	BasicHud__uset_basicColor(this, l_basicColor);
 	return 0;
@@ -252,7 +252,7 @@ fn BasicHud__m_setY_1__pI(this: i64, p_y: i64) i64 = {
 fn BasicHud__m_getY_0(this: i64) i64 = {
 	return BasicHud__uget_y(this);
 };
-fn BasicHud__m_paintSSO_4__pOSSI(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64) i64 = {
+fn BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_string2: i64 = p_string2;
@@ -275,7 +275,7 @@ fn BasicHud__m_paintSSO_4__pOSSI(this: i64, p_graphics: i64, p_string: i64, p_st
 	};
 	return 0;
 };
-fn BasicHud__m_paintSSOO_5__pOSSII(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64, p_offset2: i64) i64 = {
+fn BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(this: i64, p_graphics: i64, p_string: i64, p_string2: i64, p_offset: i64, p_offset2: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_string2: i64 = p_string2;
@@ -299,7 +299,7 @@ fn BasicHud__m_paintSSOO_5__pOSSII(this: i64, p_graphics: i64, p_string: i64, p_
 	};
 	return 0;
 };
-fn BasicHud__m_paintDXY_9__pOAIIAIIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64, p_xOffset2: i64) i64 = {
+fn BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64, p_xOffset2: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_charArray: i64 = p_charArray;
 	let l_offset: i64 = p_offset;
@@ -321,17 +321,17 @@ fn BasicHud__m_paintDXY_9__pOAIIAIIII(this: i64, p_graphics: i64, p_charArray: i
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+	jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+	jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn BasicHud__m_paintDX_8__pOAIIAIII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64) i64 = {
+fn BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64, p_charArray2: i64, p_offset2: i64, p_len2: i64, p_xOffset: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_charArray: i64 = p_charArray;
 	let l_offset: i64 = p_offset;
@@ -352,17 +352,17 @@ fn BasicHud__m_paintDX_8__pOAIIAIII(this: i64, p_graphics: i64, p_charArray: i64
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+	jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+	jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn BasicHud__m_paintOffsetAndLength_4__pOAII(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64) i64 = {
+fn BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(this: i64, p_graphics: i64, p_charArray: i64, p_offset: i64, p_len: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_charArray: i64 = p_charArray;
 	let l_offset: i64 = p_offset;
@@ -379,13 +379,13 @@ fn BasicHud__m_paintOffsetAndLength_4__pOAII(this: i64, p_graphics: i64, p_charA
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
+	jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn BasicHud__m_paintString_2__pOS(this: i64, p_graphics: i64, p_string: i64) i64 = {
+fn BasicHud__m_paintString_2__pOS__xGraphics_String(this: i64, p_graphics: i64, p_string: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);

@@ -29,7 +29,7 @@ fn NullAI__new_0() i64 = {
 	};
 	return this;
 };
-fn NullAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn NullAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	return 0;
 };

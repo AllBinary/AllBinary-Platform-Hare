@@ -28,19 +28,19 @@ fn VelocityBehaviorBase__new_0() i64 = {
 	};
 	return this;
 };
-fn VelocityBehaviorBase__m_reduce_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
+fn VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
 	let l_velocityProperties: i64 = p_velocityProperties;
 	let l_nominator: i64 = p_nominator;
 	let l_denominator: i64 = p_denominator;
 	return 0;
 };
-fn VelocityBehaviorBase__m_reduceX_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
+fn VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
 	let l_velocityProperties: i64 = p_velocityProperties;
 	let l_nominator: i64 = p_nominator;
 	let l_denominator: i64 = p_denominator;
 	return 0;
 };
-fn VelocityBehaviorBase__m_reduceY_3__pOII(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
+fn VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this: i64, p_velocityProperties: i64, p_nominator: i64, p_denominator: i64) i64 = {
 	let l_velocityProperties: i64 = p_velocityProperties;
 	let l_nominator: i64 = p_nominator;
 	let l_denominator: i64 = p_denominator;

@@ -56,7 +56,7 @@ fn ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1_
 	};
 	return l_listCanBeNull;
 };
-fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: i64, p_resource: i64, p_hardPoint: i64) i64 = {
+fn ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this: i64, p_resource: i64, p_hardPoint: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	let l_hardPoint: i64 = p_hardPoint;
 	let l_list: i64 = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource);

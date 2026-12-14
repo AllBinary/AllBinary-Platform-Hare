@@ -29,7 +29,7 @@ fn AllCommandsVisitor__new_0() i64 = {
 	};
 	return this;
 };
-fn AllCommandsVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 = {
+fn AllCommandsVisitor__m_visit_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return jgetf_TRUE(BooleanFactory__s_getInstance_0());
 };

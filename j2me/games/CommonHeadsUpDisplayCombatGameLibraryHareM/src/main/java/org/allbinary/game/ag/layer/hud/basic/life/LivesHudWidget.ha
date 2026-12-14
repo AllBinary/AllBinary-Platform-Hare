@@ -49,7 +49,7 @@ fn LivesHudWidget__new_4(p_animationInterface: i64, p_lifeInterface: i64, p_loca
 	};
 	return this;
 };
-fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
@@ -61,12 +61,12 @@ fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69809: bool = true;
+		let jfirst_N69194: bool = true;
 		for (true) {
-			if ((!jfirst_N69809)) {
+			if ((!jfirst_N69194)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69809 = false;
+			jfirst_N69194 = false;
 			if ((!jt(jb((l_index < l_maxLives))))) {
 				break;
 			};
@@ -81,7 +81,7 @@ fn LivesHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) i64 = {
+fn LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: i64, p_displayChangeEvent: i64) i64 = {
 	let l_displayChangeEvent: i64 = p_displayChangeEvent;
 	BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent);
 	if ((jexc != 0)) {
@@ -99,7 +99,7 @@ fn LivesHudWidget__m_setX_1__pI(this: i64, p_x: i64) i64 = {
 	LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
 	return 0;
 };
-fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LivesHudWidget__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -107,9 +107,9 @@ fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index: i64 = jm_get_0(jm_getLifeInterface_0(this));
-		let jfirst_N70275: bool = true;
+		let jfirst_N69660: bool = true;
 		for (true) {
-			jfirst_N70275 = false;
+			jfirst_N69660 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -124,7 +124,7 @@ fn LivesHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn LivesHudWidget__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn LivesHudWidget__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

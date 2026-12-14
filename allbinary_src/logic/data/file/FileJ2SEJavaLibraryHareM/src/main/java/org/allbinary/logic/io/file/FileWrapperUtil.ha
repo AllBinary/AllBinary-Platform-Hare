@@ -38,12 +38,12 @@ fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) i64 = {
 		};
 		{
 			let l_index: i64 = ji((jr_alen(l_files) - 1));
-			let jfirst_N67319: bool = true;
+			let jfirst_N66317: bool = true;
 			for (true) {
-				if ((!jfirst_N67319)) {
+				if ((!jfirst_N66317)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N67319 = false;
+				jfirst_N66317 = false;
 				if ((!jt(jb((l_index >= 0))))) {
 					break;
 				};
@@ -56,7 +56,11 @@ fn FileWrapperUtil__s_wrapFiles_1__pA(p_files: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_abFileArray;
+		let jreturn_N66484: i64 = l_abFileArray;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N66484;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -76,7 +80,24 @@ fn FileWrapperUtil__s_wrapFile_1__pO(p_file: i64) i64 = {
 	FileWrapperUtil__clinit();
 	let l_file: i64 = p_file;
 	for (true) {
-		return AbFile__new_1(l_file);
+		let jreturn_N66676: i64 = AbFile__new_1(l_file);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N66676;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		PreLogUtil__s_putSE_4__hSSSU(jr_str("Exception Wrapping File"), jr_str("FileWrapperUtil"), jr_str("wrapFile"), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return AbFile__sget_NULL_FILE();
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 

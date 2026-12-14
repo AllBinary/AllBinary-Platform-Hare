@@ -43,7 +43,7 @@ fn AllBinaryRenderer__s_getInstance_0() i64 = {
 	AllBinaryRenderer__clinit();
 	return AllBinaryRenderer__sget_instance();
 };
-fn AllBinaryRenderer__m_setRunnable_1__pO(this: i64, p_runnable: i64) i64 = {
+fn AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this: i64, p_runnable: i64) i64 = {
 	let l_runnable: i64 = p_runnable;
 	return 0;
 };

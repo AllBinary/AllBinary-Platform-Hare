@@ -46,7 +46,7 @@ fn ResolveCompleteMotionGestureListener__new_0() i64 = {
 	};
 	return this;
 };
-fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: i64, p_list: i64) i64 = {
+fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_configuration: i64 = MotionGestureConfigurationFactory__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -62,12 +62,12 @@ fn ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: 
 	};
 	{
 		let l_index: i64 = ji((l_size - 1));
-		let jfirst_N69522: bool = true;
+		let jfirst_N68375: bool = true;
 		for (true) {
-			if ((!jfirst_N69522)) {
+			if ((!jfirst_N68375)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69522 = false;
+			jfirst_N68375 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

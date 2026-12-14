@@ -52,7 +52,7 @@ fn ShaderUpdater__s_getInstance_0() i64 = {
 	ShaderUpdater__clinit();
 	return ShaderUpdater__sget_instance();
 };
-fn ShaderUpdater__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_eglConfig: i64) i64 = {
+fn ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: i64, p_gl: i64, p_eglConfig: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_eglConfig: i64 = p_eglConfig;
 	return 0;

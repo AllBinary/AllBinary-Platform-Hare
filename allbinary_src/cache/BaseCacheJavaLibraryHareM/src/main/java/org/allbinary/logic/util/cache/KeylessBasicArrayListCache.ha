@@ -50,7 +50,11 @@ fn KeylessBasicArrayListCache__m_get_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_list;
+		let jreturn_N67174: i64 = l_list;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67174;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -74,12 +78,12 @@ fn KeylessBasicArrayListCache__m_clear_0(this: i64) i64 = {
 	let l_basicArrayList: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1));
-		let jfirst_N68422: bool = true;
+		let jfirst_N67390: bool = true;
 		for (true) {
-			if ((!jfirst_N68422)) {
+			if ((!jfirst_N67390)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68422 = false;
+			jfirst_N67390 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -115,12 +119,12 @@ fn KeylessBasicArrayListCache__m_log_0(this: i64) i64 = {
 	let l_basicArrayList: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1));
-		let jfirst_N68816: bool = true;
+		let jfirst_N67784: bool = true;
 		for (true) {
-			if ((!jfirst_N68816)) {
+			if ((!jfirst_N67784)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68816 = false;
+			jfirst_N67784 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

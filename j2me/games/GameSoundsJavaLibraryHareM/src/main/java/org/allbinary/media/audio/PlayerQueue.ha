@@ -51,7 +51,7 @@ fn PlayerQueue__new_1(p_max: i64) i64 = {
 	};
 	return this;
 };
-fn PlayerQueue__m_add_1__pO(this: i64, p_sound: i64) i64 = {
+fn PlayerQueue__m_add_1__pO__xSound(this: i64, p_sound: i64) i64 = {
 	let l_sound: i64 = p_sound;
 	for (true) {
 		if (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)))) {
@@ -104,7 +104,11 @@ fn PlayerQueue__m_process_0(this: i64) i64 = {
 			};
 			l_played = 1;
 		};
-		return l_played;
+		let jreturn_N67701: i64 = l_played;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67701;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

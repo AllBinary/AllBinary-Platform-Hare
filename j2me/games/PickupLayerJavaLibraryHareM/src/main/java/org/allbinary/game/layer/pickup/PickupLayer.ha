@@ -34,7 +34,7 @@ fn PickupLayer__init_7(this: i64, p_name: i64, p_remoteInfo: i64, p_total: i64, 
 		return 0;
 	};
 	PickupLayer__initFields(this);
-	jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+	jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -61,7 +61,7 @@ fn PickupLayer__new_7(p_name: i64, p_remoteInfo: i64, p_total: i64, p_pickedUpLa
 	};
 	return this;
 };
-fn PickupLayer__m_init_2__pOO(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_animationInterface: i64) i64 = {
+fn PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this: i64, p_pickedUpLayerInterfaceFactoryInterface: i64, p_animationInterface: i64) i64 = {
 	let l_pickedUpLayerInterfaceFactoryInterface: i64 = p_pickedUpLayerInterfaceFactoryInterface;
 	let l_animationInterface: i64 = p_animationInterface;
 	PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
@@ -82,7 +82,7 @@ fn PickupLayer__m_initXYZ_3__pIII(this: i64, p_x: i64, p_y: i64, p_z: i64) i64 =
 	};
 	return 0;
 };
-fn PickupLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn PickupLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_viewPosition: i64 = jm_getViewPosition_0(this);
 	if ((jexc != 0)) {
@@ -102,7 +102,7 @@ fn PickupLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn PickupLayer__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn PickupLayer__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_viewPosition: i64 = jm_getViewPosition_0(this);
 	if ((jexc != 0)) {
@@ -155,7 +155,7 @@ fn PickupLayer__m_getDamage_1__pI(this: i64, p_damageType: i64) i64 = {
 	let l_damageType: i64 = p_damageType;
 	return 0;
 };
-fn PickupLayer__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn PickupLayer__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_openGLSurfaceChangedInterface: i64 = PickupLayer__uget_animationInterface(this);
 	jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl);

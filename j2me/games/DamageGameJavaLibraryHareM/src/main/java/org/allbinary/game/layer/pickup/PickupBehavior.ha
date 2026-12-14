@@ -59,7 +59,7 @@ fn PickupBehavior__new_2(p_ownerLayerInterface: i64, p_countedIndex: i64) i64 = 
 	};
 	return this;
 };
-fn PickupBehavior__m_doPickup_1__pO(this: i64, p_pickupProcessorInterface: i64) i64 = {
+fn PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(this: i64, p_pickupProcessorInterface: i64) i64 = {
 	let l_pickupProcessorInterface: i64 = p_pickupProcessorInterface;
 	for (true) {
 		let l_healthInterfaceCompositeInterface: i64 = PickupBehavior__uget_ownerLayerInterface(this);
@@ -88,7 +88,7 @@ fn PickupBehavior__m_doPickup_1__pO(this: i64, p_pickupProcessorInterface: i64) 
 	};
 	return 0;
 };
-fn PickupBehavior__m_doPickupLayer_1__pO(this: i64, p_pickupLayerInterface: i64) i64 = {
+fn PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(this: i64, p_pickupLayerInterface: i64) i64 = {
 	let l_pickupLayerInterface: i64 = p_pickupLayerInterface;
 	for (true) {
 		let l_pickedUpLayerInterfaceFactoryInterface: i64 = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface);
@@ -146,7 +146,7 @@ fn PickupBehavior__m_doPickupLayer_1__pO(this: i64, p_pickupLayerInterface: i64)
 	};
 	return 0;
 };
-fn PickupBehavior__m_add_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64) i64 = {
+fn PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64) i64 = {
 	let l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
 	let l_partIndex: i64 = ji((jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this)));
 	if ((jexc != 0)) {
@@ -158,7 +158,7 @@ fn PickupBehavior__m_add_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactory
 	};
 	return 0;
 };
-fn PickupBehavior__m_addAt_2__pOI(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64, p_partIndex: i64) i64 = {
+fn PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this: i64, p_countedPickedUpLayerInterfaceFactoryInterface: i64, p_partIndex: i64) i64 = {
 	let l_countedPickedUpLayerInterfaceFactoryInterface: i64 = p_countedPickedUpLayerInterfaceFactoryInterface;
 	let l_partIndex: i64 = p_partIndex;
 	let l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(this);
@@ -172,7 +172,7 @@ fn PickupBehavior__m_addAt_2__pOI(this: i64, p_countedPickedUpLayerInterfaceFact
 	};
 	return 0;
 };
-fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: i64, p_pickedUpLayerTypeArray: i64) i64 = {
+fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this: i64, p_pickedUpLayerTypeArray: i64) i64 = {
 	let l_pickedUpLayerTypeArray: i64 = p_pickedUpLayerTypeArray;
 	let l_collidableDestroyableDamageableLayer: i64 = PickupBehavior__uget_ownerLayerInterface(this);
 	let l_partInterfaceArray: i64 = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer);
@@ -184,12 +184,12 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: i
 	let l_countedPickedUpLayerInterfaceFactory: i64 = 0;
 	{
 		let l_index: i64 = PickupBehavior__uget_countedIndex(this);
-		let jfirst_N74692: bool = true;
+		let jfirst_N75908: bool = true;
 		for (true) {
-			if ((!jfirst_N74692)) {
+			if ((!jfirst_N75908)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N74692 = false;
+			jfirst_N75908 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -203,9 +203,9 @@ fn PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: i
 			};
 			{
 				let l_index2: i64 = jr_alen(l_pickedUpLayerTypeArray);
-				let jfirst_N74790: bool = true;
+				let jfirst_N76006: bool = true;
 				for (true) {
-					jfirst_N74790 = false;
+					jfirst_N76006 = false;
 					if ((!jt(jb((jr_predec(&l_index2) >= 0))))) {
 						break;
 					};
@@ -238,12 +238,12 @@ fn PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this: i64, p_s
 	let l_nextCountedLayerInterfaceFactory: i64 = 0;
 	{
 		let l_index: i64 = PickupBehavior__uget_countedIndex(this);
-		let jfirst_N75325: bool = true;
+		let jfirst_N76541: bool = true;
 		for (true) {
-			if ((!jfirst_N75325)) {
+			if ((!jfirst_N76541)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75325 = false;
+			jfirst_N76541 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

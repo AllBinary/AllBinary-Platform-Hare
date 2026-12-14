@@ -69,7 +69,7 @@ fn AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_keySpec: i64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
+		let l_keySpec: i64 = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -104,16 +104,50 @@ fn AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 = {
 	};
 	return 0;
 };
-fn AbCrypt__m_encrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn AbCrypt__m_encrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	for (true) {
-		return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+		let jreturn_N67657: i64 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67657;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		PreLogUtil__s_putOE_4__hSOSU(jr_str("Encrypt Failed"), this, jr_str("encrypt"), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
-fn AbCrypt__m_decrypt_1__pA(this: i64, p_array: i64) i64 = {
+fn AbCrypt__m_decrypt_1__pA__xbyteA(this: i64, p_array: i64) i64 = {
 	let l_array: i64 = p_array;
 	for (true) {
-		return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+		let jreturn_N67881: i64 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67881;
 	};
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		let l_e: i64 = jexc;
+		jexc = 0;
+		PreLogUtil__s_putOE_4__hSOSU(jr_str("decrypt Failed"), this, jr_str("decrypt"), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		};
+		return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+	};
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return 0;
 };
 

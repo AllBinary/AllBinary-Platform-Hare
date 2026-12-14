@@ -35,7 +35,7 @@ fn KeyValuePersistance__new_1(p_recordId: i64) i64 = {
 	};
 	return this;
 };
-fn KeyValuePersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1);
 	if ((jexc != 0)) {
@@ -43,7 +43,7 @@ fn KeyValuePersistance__m_loadAll_1__pO(this: i64, p_abeClientInformation: i64) 
 	};
 	return 0;
 };
-fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: i64, p_size: i64) i64 = {
+fn KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(this: i64, p_abeClientInformation: i64, p_size: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_size: i64 = p_size;
 	let l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -102,12 +102,12 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: 
 				};
 				{
 					let l_index: i64 = 0;
-					let jfirst_N72872: bool = true;
+					let jfirst_N69264: bool = true;
 					for (true) {
-						if ((!jfirst_N72872)) {
+						if ((!jfirst_N69264)) {
 							l_index = ji((l_index + 1));
 						};
-						jfirst_N72872 = false;
+						jfirst_N69264 = false;
 						if ((!jt(jb((l_index < l_size))))) {
 							break;
 						};
@@ -136,7 +136,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: 
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+				jm_add_1__hU__xInteger(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -156,7 +156,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: 
 		};
 	};
 	{
-		let jsave_N71900: i64 = jexc;
+		let jsave_N68292: i64 = jexc;
 		jexc = 0;
 		if (jt(jb((l_recordStore != 0)))) {
 			PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
@@ -169,7 +169,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: 
 			};
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N71900;
+			jexc = jsave_N68292;
 		};
 	};
 	if ((jexc != 0)) {
@@ -177,7 +177,7 @@ fn KeyValuePersistance__m_loadAllSize_2__pOI(this: i64, p_abeClientInformation: 
 	};
 	return 0;
 };
-fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_hashtable: i64) i64 = {
+fn KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: i64, p_abeClientInformation: i64, p_hashtable: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_hashtable: i64 = p_hashtable;
 	let l_recordStore: i64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -211,12 +211,12 @@ fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_
 		let l_size: i64 = jr_alen(l_objectArray);
 		{
 			let l_index: i64 = 0;
-			let jfirst_N74004: bool = true;
+			let jfirst_N70396: bool = true;
 			for (true) {
-				if ((!jfirst_N74004)) {
+				if ((!jfirst_N70396)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N74004 = false;
+				jfirst_N70396 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -253,7 +253,7 @@ fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
+		jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes));
 		if ((jexc != 0)) {
 			break;
 		};
@@ -268,7 +268,7 @@ fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_
 		};
 	};
 	{
-		let jsave_N73345: i64 = jexc;
+		let jsave_N69737: i64 = jexc;
 		jexc = 0;
 		if (jt(jb((l_recordStore != 0)))) {
 			PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
@@ -281,7 +281,7 @@ fn KeyValuePersistance__m_save_2__pOO(this: i64, p_abeClientInformation: i64, p_
 			};
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N73345;
+			jexc = jsave_N69737;
 		};
 	};
 	if ((jexc != 0)) {

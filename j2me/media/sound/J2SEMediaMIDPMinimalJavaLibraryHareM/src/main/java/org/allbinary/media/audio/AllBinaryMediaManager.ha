@@ -121,7 +121,11 @@ fn AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			return PCClipWavPlayer__new_1(l_bufferedInputStream);
+			let jreturn_N75066: i64 = PCClipWavPlayer__new_1(l_bufferedInputStream);
+			if ((jexc != 0)) {
+				break;
+			};
+			return jreturn_N75066;
 		};
 		if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 			let l_e: i64 = jexc;

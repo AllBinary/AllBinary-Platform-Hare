@@ -47,7 +47,7 @@ fn PathFindingThreadPool__new_3(p_poolName: i64, p_numThreads: i64, p_priority: 
 	};
 	return this;
 };
-fn PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 = {
+fn PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
 	if ((jexc != 0)) {
@@ -55,7 +55,7 @@ fn PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i6
 	};
 	return 0;
 };
-fn PathFindingThreadPool__m_runTask_1__pO(this: i64, p_task: i64) i64 = {
+fn PathFindingThreadPool__m_runTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
 	if ((jexc != 0)) {
@@ -63,11 +63,11 @@ fn PathFindingThreadPool__m_runTask_1__pO(this: i64, p_task: i64) i64 = {
 	};
 	return 0;
 };
-fn PathFindingThreadPool__m_startTask_1__pO(this: i64, p_task: i64) i64 = {
+fn PathFindingThreadPool__m_startTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	return 0;
 };
-fn PathFindingThreadPool__m_completedTask_1__pO(this: i64, p_task: i64) i64 = {
+fn PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this: i64, p_task: i64) i64 = {
 	let l_task: i64 = p_task;
 	return 0;
 };

@@ -71,7 +71,7 @@ fn CountedLayerInterfaceFactoryPart__new_2(p_total: i64, p_countedPickedUpLayerI
 	};
 	return this;
 };
-fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -87,7 +87,7 @@ fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: i64, p_grap
 	};
 	return 0;
 };
-fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: i64, p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(this: i64, p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) i64 = {
 	let l_total: i64 = p_total;
 	let l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
 	jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
@@ -97,7 +97,7 @@ fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: i64, p_total: i64, p_co
 	CountedLayerInterfaceFactoryPart__uset_total(this, l_total);
 	return 0;
 };
-fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(this: i64, p_hashtable: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -129,7 +129,7 @@ fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: i64, p_total: i64) i
 	CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this));
 	return 0;
 };
-fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -137,14 +137,14 @@ fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: i64, p_graphics: i64) i
 	};
 	return 0;
 };
-fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
 fn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(this: i64) i64 = {
 	return CountedLayerInterfaceFactoryPart__uget_animationInterface(this);
 };
-fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(this: i64, p_animationInterface: i64) i64 = {
 	let l_animationInterface: i64 = p_animationInterface;
 	CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface);
 	return 0;
@@ -163,7 +163,7 @@ fn CountedLayerInterfaceFactoryPart__m_getTotalString_0(this: i64) i64 = {
 fn CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0(this: i64) i64 = {
 	return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this);
 };
-fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this: i64, p_countedPickedUpLayerInterfaceFactory: i64) i64 = {
+fn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(this: i64, p_countedPickedUpLayerInterfaceFactory: i64) i64 = {
 	let l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
 	CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
 	return 0;

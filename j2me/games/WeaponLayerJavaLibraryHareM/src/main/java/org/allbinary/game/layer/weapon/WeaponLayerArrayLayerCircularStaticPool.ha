@@ -67,12 +67,12 @@ fn WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() i64 = {
 fn WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: i64) i64 = {
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72132: bool = true;
+		let jfirst_N73676: bool = true;
 		for (true) {
-			if ((!jfirst_N72132)) {
+			if ((!jfirst_N73676)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72132 = false;
+			jfirst_N73676 = false;
 			if ((!jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)))))) {
 				break;
 			};

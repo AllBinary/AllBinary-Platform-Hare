@@ -38,7 +38,7 @@ fn AllBinaryEventCircularPool__new_1(p_max: i64) i64 = {
 	};
 	return this;
 };
-fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this: i64, p_allBinaryEventObjectFactoryInterface: i64) i64 = {
+fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this: i64, p_allBinaryEventObjectFactoryInterface: i64) i64 = {
 	let l_allBinaryEventObjectFactoryInterface: i64 = p_allBinaryEventObjectFactoryInterface;
 	jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0);
 	if ((jexc != 0)) {
@@ -50,12 +50,12 @@ fn AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this: i64,
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66453: bool = true;
+		let jfirst_N66095: bool = true;
 		for (true) {
-			if ((!jfirst_N66453)) {
+			if ((!jfirst_N66095)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66453 = false;
+			jfirst_N66095 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

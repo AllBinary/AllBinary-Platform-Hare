@@ -86,12 +86,12 @@ fn FeaturedResourceFactory__m_init_1__pI(this: i64, p_level: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68986: bool = true;
+		let jfirst_N68103: bool = true;
 		for (true) {
-			if ((!jfirst_N68986)) {
+			if ((!jfirst_N68103)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68986 = false;
+			jfirst_N68103 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -205,7 +205,7 @@ fn FeaturedResourceFactory__m_clear_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn FeaturedResourceFactory__m_add_1__pO(this: i64, p_featureInterface: i64) i64 = {
+fn FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(this: i64, p_featureInterface: i64) i64 = {
 	let l_featureInterface: i64 = p_featureInterface;
 	jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)));
 	if ((jexc != 0)) {

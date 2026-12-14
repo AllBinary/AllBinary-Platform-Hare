@@ -48,7 +48,7 @@ fn GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() i64 = {
 	GameLevelDisplayChangeEventListenersFactory__clinit();
 	return GameLevelDisplayChangeEventListenersFactory__sget_instance();
 };
-fn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this: i64, p_displayChangeEventListener: i64) i64 = {
+fn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(this: i64, p_displayChangeEventListener: i64) i64 = {
 	let l_displayChangeEventListener: i64 = p_displayChangeEventListener;
 	jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
 	if ((jexc != 0)) {
@@ -68,9 +68,9 @@ fn GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: i64) i64 = {
 	let l_displayChangeEventListener: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this));
-		let jfirst_N67390: bool = true;
+		let jfirst_N67040: bool = true;
 		for (true) {
-			jfirst_N67390 = false;
+			jfirst_N67040 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};

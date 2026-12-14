@@ -218,7 +218,7 @@ fn StartCanvas__new_7(p_abeClientInformation: i64, p_commandListener: i64, p_hig
 	};
 	return this;
 };
-fn StartCanvas__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -226,7 +226,7 @@ fn StartCanvas__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
 	};
 	return 0;
 };
-fn StartCanvas__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) i64 = {
+fn StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: i64, p_displayChangeEvent: i64) i64 = {
 	let l_displayChangeEvent: i64 = p_displayChangeEvent;
 	for (true) {
 		let l_scrollSelectionForm: i64 = jm_getMenuForm_0(this);
@@ -350,7 +350,7 @@ fn StartCanvas__m_getCustomCommands_0(this: i64) i64 = {
 		return l_commandArray_d1;
 	};
 };
-fn StartCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn StartCanvas__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	jm_removeAllCommands_0(this);
 	if ((jexc != 0)) {
@@ -363,12 +363,12 @@ fn StartCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
 	let l_size: i64 = jr_alen(l_commandArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N100746: bool = true;
+		let jfirst_N102770: bool = true;
 		for (true) {
-			if ((!jfirst_N100746)) {
+			if ((!jfirst_N102770)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N100746 = false;
+			jfirst_N102770 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -395,13 +395,13 @@ fn StartCanvas__m_initPostPaint_0(this: i64) i64 = {
 	return 0;
 };
 fn StartCanvas__m_mediaInit_0(this: i64) i64 = {
-	AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0());
+	AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0());
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn StartCanvas__m_itemStateChanged_1__pO(this: i64, p_item: i64) i64 = {
+fn StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: i64, p_item: i64) i64 = {
 	let l_item: i64 = p_item;
 	ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this)), this);
 	if ((jexc != 0)) {
@@ -610,7 +610,7 @@ fn StartCanvas__m_isGameOver_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn StartCanvas__m_setLoadStateHashtable_1__pO(this: i64, p_hashtable: i64) i64 = {
+fn StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this, jr_str("setLoadStateHashtable"));
 	if ((jexc != 0)) {
@@ -636,7 +636,7 @@ fn StartCanvas__m_setHighScoreSubmitted_1__pZ(this: i64, p_isNotUsed: i64) i64 =
 	let l_isNotUsed: i64 = p_isNotUsed;
 	return 0;
 };
-fn StartCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn StartCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
 	if ((jexc != 0)) {
@@ -664,7 +664,7 @@ fn StartCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn StartCanvas__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn StartCanvas__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
 	if ((jexc != 0)) {
@@ -1015,7 +1015,7 @@ fn StartCanvas__m_end_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn StartCanvas__m_setGameState_1__pO(this: i64, p_gameState: i64) i64 = {
+fn StartCanvas__m_setGameState_1__pO__xGameState(this: i64, p_gameState: i64) i64 = {
 	let l_gameState: i64 = p_gameState;
 	return 0;
 };
@@ -1040,7 +1040,7 @@ fn StartCanvas__m_isHighScoreSubmitted_0(this: i64) i64 = {
 fn StartCanvas__m_getRealHighScoresPaintable_0(this: i64) i64 = {
 	return StartCanvas__uget_realHighScoresPaintable(this);
 };
-fn StartCanvas__m_setSpecialAnimationInterface_1__pO(this: i64, p_specialAnimationInterface: i64) i64 = {
+fn StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this: i64, p_specialAnimationInterface: i64) i64 = {
 	let l_specialAnimationInterface: i64 = p_specialAnimationInterface;
 	jm_setFrame_1__hI(l_specialAnimationInterface, 0);
 	if ((jexc != 0)) {
@@ -1052,7 +1052,7 @@ fn StartCanvas__m_setSpecialAnimationInterface_1__pO(this: i64, p_specialAnimati
 fn StartCanvas__m_getSpecialAnimationInterface_0(this: i64) i64 = {
 	return StartCanvas__uget_specialAnimationInterface(this);
 };
-fn StartCanvas__m_setPaintableInterface_1__pO(this: i64, p_paintableInterface: i64) i64 = {
+fn StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this: i64, p_paintableInterface: i64) i64 = {
 	let l_paintableInterface: i64 = p_paintableInterface;
 	StartCanvas__uset_paintableInterface(this, l_paintableInterface);
 	return 0;
@@ -1060,7 +1060,7 @@ fn StartCanvas__m_setPaintableInterface_1__pO(this: i64, p_paintableInterface: i
 fn StartCanvas__m_getPaintableInterface_0(this: i64) i64 = {
 	return StartCanvas__uget_paintableInterface(this);
 };
-fn StartCanvas__m_setDefaultPaintableInterface_1__pO(this: i64, p_defaultPaintableInterface: i64) i64 = {
+fn StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this: i64, p_defaultPaintableInterface: i64) i64 = {
 	let l_defaultPaintableInterface: i64 = p_defaultPaintableInterface;
 	StartCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface);
 	return 0;
@@ -1071,7 +1071,7 @@ fn StartCanvas__m_getDefaultPaintableInterface_0(this: i64) i64 = {
 fn StartCanvas__m_getHighScoresFactoryInterface_0(this: i64) i64 = {
 	return StartCanvas__uget_highScoresFactoryInterface(this);
 };
-fn StartCanvas__m_setMenuInputProcessor_1__pO(this: i64, p_menuInputProcessor: i64) i64 = {
+fn StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: i64, p_menuInputProcessor: i64) i64 = {
 	let l_menuInputProcessor: i64 = p_menuInputProcessor;
 	StartCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
 	return 0;
@@ -1082,7 +1082,7 @@ fn StartCanvas__m_getMenuInputProcessor_0(this: i64) i64 = {
 fn StartCanvas__m_getMenuForm_0(this: i64) i64 = {
 	return StartCanvas__uget_menuForm(this);
 };
-fn StartCanvas__m_setMenuForm_1__pO(this: i64, p_menuForm: i64) i64 = {
+fn StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this: i64, p_menuForm: i64) i64 = {
 	let l_menuForm: i64 = p_menuForm;
 	StartCanvas__uset_menuForm(this, l_menuForm);
 	return 0;
@@ -1093,7 +1093,7 @@ fn StartCanvas__m_isInitialized_0(this: i64) i64 = {
 fn StartCanvas__m_getOverlayPaintable_0(this: i64) i64 = {
 	return StartCanvas__uget_overlayPaintable(this);
 };
-fn StartCanvas__m_setBasicGameDemoPaintable_1__pO(this: i64, p_basicGameDemoPaintable: i64) i64 = {
+fn StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this: i64, p_basicGameDemoPaintable: i64) i64 = {
 	let l_basicGameDemoPaintable: i64 = p_basicGameDemoPaintable;
 	StartCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable);
 	return 0;

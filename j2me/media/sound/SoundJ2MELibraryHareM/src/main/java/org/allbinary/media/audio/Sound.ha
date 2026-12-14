@@ -42,7 +42,7 @@ fn Sound__m_getResource_0(this: i64) i64 = {
 fn Sound__m_getPlayerP_0(this: i64) i64 = {
 	return Sound__uget_player(this);
 };
-fn Sound__m_setPlayerP_1__pO(this: i64, p_player: i64) i64 = {
+fn Sound__m_setPlayerP_1__pO__xPlayer(this: i64, p_player: i64) i64 = {
 	let l_player: i64 = p_player;
 	Sound__uset_player(this, l_player);
 	return 0;

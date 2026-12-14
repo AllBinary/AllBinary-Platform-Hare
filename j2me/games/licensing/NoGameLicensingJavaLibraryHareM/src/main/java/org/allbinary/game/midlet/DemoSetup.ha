@@ -28,7 +28,7 @@ fn DemoSetup__new_0() i64 = {
 	};
 	return this;
 };
-fn DemoSetup__m_init_1__pO(this: i64, p_gameMidlet: i64) i64 = {
+fn DemoSetup__m_init_1__pO__xGameMidlet(this: i64, p_gameMidlet: i64) i64 = {
 	let l_gameMidlet: i64 = p_gameMidlet;
 	return 0;
 };

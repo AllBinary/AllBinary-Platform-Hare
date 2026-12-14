@@ -52,7 +52,7 @@ fn DestroyedLayerProcessor__s_getInstance_0() i64 = {
 	DestroyedLayerProcessor__clinit();
 	return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR();
 };
-fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_list: i64 = jm_getList_0(this);
 	if ((jexc != 0)) {
@@ -74,12 +74,12 @@ fn DestroyedLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: 
 	let l_layerInterface: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N74061: bool = true;
+		let jfirst_N75432: bool = true;
 		for (true) {
-			if ((!jfirst_N74061)) {
+			if ((!jfirst_N75432)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N74061 = false;
+			jfirst_N75432 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

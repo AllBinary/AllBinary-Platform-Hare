@@ -56,7 +56,7 @@ fn CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this: i64, p_index: i6
 	let l_index: i64 = p_index;
 	return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index);
 };
-fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this: i64, p_touchButtonInput: i64) i64 = {
+fn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput(this: i64, p_touchButtonInput: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
 };
@@ -64,11 +64,11 @@ fn CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this: i64, p_index: i64) i6
 	let l_index: i64 = p_index;
 	return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index);
 };
-fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this: i64, p_touchButtonInput: i64) i64 = {
+fn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput(this: i64, p_touchButtonInput: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
 };
-fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this: i64, p_touchButtonInput: i64) i64 = {
+fn CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput(this: i64, p_touchButtonInput: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
 	if ((jexc != 0)) {

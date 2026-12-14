@@ -39,11 +39,11 @@ fn NullInputMappingEventListener__new_0() i64 = {
 	};
 	return this;
 };
-fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this: i64, p_inputMappingEvent: i64) i64 = {
+fn NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this: i64, p_inputMappingEvent: i64) i64 = {
 	let l_inputMappingEvent: i64 = p_inputMappingEvent;
 	return 0;
 };
-fn NullInputMappingEventListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	return 0;
 };

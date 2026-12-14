@@ -43,7 +43,7 @@ fn NotificationUtil__s_getInstance_0() i64 = {
 	NotificationUtil__clinit();
 	return NotificationUtil__sget_SINGLETON();
 };
-fn NotificationUtil__m_notify_3__pOSS(this: i64, p_command: i64, p_resource: i64, p_message: i64) i64 = {
+fn NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: i64, p_command: i64, p_resource: i64, p_message: i64) i64 = {
 	let l_command: i64 = p_command;
 	let l_resource: i64 = p_resource;
 	let l_message: i64 = p_message;

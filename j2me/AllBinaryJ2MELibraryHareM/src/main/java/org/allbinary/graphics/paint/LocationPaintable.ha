@@ -43,7 +43,7 @@ fn LocationPaintable__s_getInstance_0() i64 = {
 	LocationPaintable__clinit();
 	return LocationPaintable__sget_instance();
 };
-fn LocationPaintable__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

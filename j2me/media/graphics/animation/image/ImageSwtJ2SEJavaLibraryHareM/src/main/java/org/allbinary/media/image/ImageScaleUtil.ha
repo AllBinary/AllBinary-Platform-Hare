@@ -69,7 +69,7 @@ fn ImageScaleUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64) i64 = {
+fn ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64) i64 = {
 	let l_imageCache: i64 = p_imageCache;
 	let l_originalImage: i64 = p_originalImage;
 	let l_scaleNominatorX: i64 = p_scaleNominatorX;
@@ -79,7 +79,7 @@ fn ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: i64, p_imageCache: i64, p_or
 	let l_cached: i64 = p_cached;
 	return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
 };
-fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64, p_mutable: i64) i64 = {
+fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this: i64, p_imageCache: i64, p_originalImage: i64, p_scaleNominatorX: i64, p_scaleDenominatorX: i64, p_scaleNominatorY: i64, p_scaleDenominatorY: i64, p_cached: i64, p_mutable: i64) i64 = {
 	let l_imageCache: i64 = p_imageCache;
 	let l_originalImage: i64 = p_originalImage;
 	let l_scaleNominatorX: i64 = p_scaleNominatorX;
@@ -111,7 +111,7 @@ fn ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: i64, p_imageCache: i64, p_o
 	};
 	return l_scaledImage;
 };
-fn ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64) i64 = {
+fn ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
 	let l_originalImageArray: i64 = p_originalImageArray;
 	let l_ximageToShowArray: i64 = p_ximageToShowArray;
@@ -120,13 +120,13 @@ fn ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: i64, p_originalImage: i64, p_orig
 	let l_scaleY: i64 = p_scaleY;
 	let l_maxScaleX: i64 = p_maxScaleX;
 	let l_maxScaleY: i64 = p_maxScaleY;
-	jm_scale_9__hOAAIDDDDZ(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1);
+	jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
-fn ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64, p_mutable: i64) i64 = {
+fn ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean(this: i64, p_originalImage: i64, p_originalImageArray: i64, p_ximageToShowArray: i64, p_unused: i64, p_scaleX: i64, p_scaleY: i64, p_maxScaleX: i64, p_maxScaleY: i64, p_mutable: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
 	let l_originalImageArray: i64 = p_originalImageArray;
 	let l_ximageToShowArray: i64 = p_ximageToShowArray;

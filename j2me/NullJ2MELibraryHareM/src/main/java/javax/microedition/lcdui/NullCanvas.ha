@@ -56,7 +56,7 @@ fn NullCanvas__m_getCommandStack_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn NullCanvas__m_isCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn NullCanvas__m_isCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	jthrow(RuntimeException__new_0());
 	if ((jexc != 0)) {
@@ -64,18 +64,18 @@ fn NullCanvas__m_isCommand_1__pO(this: i64, p_command: i64) i64 = {
 	};
 	return 0;
 };
-fn NullCanvas__m_addCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn NullCanvas__m_addCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	return 0;
 };
-fn NullCanvas__m_removeCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn NullCanvas__m_removeCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	return 0;
 };
 fn NullCanvas__m_removeAllCommands_0(this: i64) i64 = {
 	return 0;
 };
-fn NullCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) i64 = {
+fn NullCanvas__m_setCommandListener_1__pO__xCommandListener(this: i64, p_l: i64) i64 = {
 	let l_l: i64 = p_l;
 	return 0;
 };
@@ -105,7 +105,7 @@ fn NullCanvas__m_unPause_0(this: i64) i64 = {
 fn NullCanvas__m_process_0(this: i64) i64 = {
 	return 0;
 };
-fn NullCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn NullCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

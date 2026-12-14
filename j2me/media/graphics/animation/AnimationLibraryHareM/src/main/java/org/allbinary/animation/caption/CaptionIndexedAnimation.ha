@@ -106,14 +106,14 @@ fn CaptionIndexedAnimation__m_getFrame_0(this: i64) i64 = {
 fn CaptionIndexedAnimation__m_getSize_0(this: i64) i64 = {
 	return jm_getSize_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
 };
-fn CaptionIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn CaptionIndexedAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
 fn CaptionIndexedAnimation__m_getSequence_0(this: i64) i64 = {
 	return PrimitiveIntUtil__s_getArrayInstance_0();
 };
-fn CaptionIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -127,7 +127,7 @@ fn CaptionIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i
 	};
 	return 0;
 };
-fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

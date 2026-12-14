@@ -71,12 +71,12 @@ fn InputFactory__init_0(this: i64) i64 = {
 	let l_size: i64 = jr_alen(InputFactory__uget_inputIntegerArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68488: bool = true;
+		let jfirst_N67265: bool = true;
 		for (true) {
-			if ((!jfirst_N68488)) {
+			if ((!jfirst_N67265)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68488 = false;
+			jfirst_N67265 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -100,7 +100,7 @@ fn InputFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn InputFactory__m_add_2__pIO(this: i64, p_id: i64, p_input: i64) i64 = {
+fn InputFactory__m_add_2__pIO__xint_Input(this: i64, p_id: i64, p_input: i64) i64 = {
 	let l_id: i64 = p_id;
 	let l_input: i64 = p_input;
 	jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input);

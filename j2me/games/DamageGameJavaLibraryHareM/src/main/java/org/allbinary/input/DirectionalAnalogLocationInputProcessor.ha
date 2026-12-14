@@ -106,7 +106,7 @@ fn DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray: i64) i6
 	};
 	return this;
 };
-fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) i64 = {
+fn DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this: i64, p_allbinaryLayerManager: i64, p_analogLocationInput: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_analogLocationInput: i64 = p_analogLocationInput;
 	for (true) {

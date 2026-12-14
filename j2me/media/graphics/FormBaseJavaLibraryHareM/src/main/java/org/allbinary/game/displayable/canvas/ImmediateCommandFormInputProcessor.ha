@@ -39,7 +39,7 @@ fn ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList: i64, p_playerIn
 	};
 	return this;
 };
-fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	for (true) {
 		CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
@@ -71,7 +71,7 @@ fn ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this: i64, p_
 	};
 	return 0;
 };
-fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	for (true) {
 		CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
@@ -103,7 +103,7 @@ fn ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this: i64, p_g
 	};
 	return 0;
 };
-fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
+fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
 	for (true) {
 		CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
@@ -135,7 +135,7 @@ fn ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: i64, p_gam
 	};
 	return 0;
 };
-fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this: i64, p_motionGestureEvent: i64) i64 = {
+fn ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: i64, p_motionGestureEvent: i64) i64 = {
 	let l_motionGestureEvent: i64 = p_motionGestureEvent;
 	for (true) {
 		CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);

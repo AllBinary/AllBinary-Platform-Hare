@@ -38,7 +38,7 @@ fn Intermission__new_0() i64 = {
 	};
 	return this;
 };
-fn Intermission__m_setListener_1__pO(this: i64, p_enableListener: i64) i64 = {
+fn Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this: i64, p_enableListener: i64) i64 = {
 	let l_enableListener: i64 = p_enableListener;
 	Intermission__uset_intermissionEnableListener(this, l_enableListener);
 	return 0;

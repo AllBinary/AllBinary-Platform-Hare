@@ -34,7 +34,7 @@ fn SpinnerAI__new_3(p_direction: i64, p_ownerLayerInterface: i64, p_gameInput: i
 	};
 	return this;
 };
-fn SpinnerAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	if (jt(SpinnerAI__uget_isEven(this))) {
 		BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0));

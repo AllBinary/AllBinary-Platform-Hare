@@ -44,12 +44,12 @@ fn InApplicationPurchaseFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn InApplicationPurchaseFactory__m_init_2__pOO(this: i64, p_anyType: i64, p_stateObject: i64) i64 = {
+fn InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(this: i64, p_anyType: i64, p_stateObject: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_stateObject: i64 = p_stateObject;
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_onCreate_2__pOO(this: i64, p_anyType: i64, p_stateObject: i64) i64 = {
+fn InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(this: i64, p_anyType: i64, p_stateObject: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_stateObject: i64 = p_stateObject;
 	return 0;
@@ -57,13 +57,13 @@ fn InApplicationPurchaseFactory__m_onCreate_2__pOO(this: i64, p_anyType: i64, p_
 fn InApplicationPurchaseFactory__m_onStart_0(this: i64) i64 = {
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_onResult_3__pIIO(this: i64, p_requestCode: i64, p_resultCode: i64, p_data: i64) i64 = {
+fn InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(this: i64, p_requestCode: i64, p_resultCode: i64, p_data: i64) i64 = {
 	let l_requestCode: i64 = p_requestCode;
 	let l_resultCode: i64 = p_resultCode;
 	let l_data: i64 = p_data;
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_onSaveState_1__pO(this: i64, p_anyType: i64) i64 = {
+fn InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	return 0;
 };
@@ -73,15 +73,15 @@ fn InApplicationPurchaseFactory__m_onStop_0(this: i64) i64 = {
 fn InApplicationPurchaseFactory__m_onDestroy_0(this: i64) i64 = {
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_purchase_1__pO(this: i64, p_lockableFeature: i64) i64 = {
+fn InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) i64 = {
 	let l_lockableFeature: i64 = p_lockableFeature;
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_isPurchased_1__pO(this: i64, p_lockableFeature: i64) i64 = {
+fn InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) i64 = {
 	let l_lockableFeature: i64 = p_lockableFeature;
 	return 0;
 };
-fn InApplicationPurchaseFactory__m_add_1__pO(this: i64, p_lockableFeature: i64) i64 = {
+fn InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(this: i64, p_lockableFeature: i64) i64 = {
 	let l_lockableFeature: i64 = p_lockableFeature;
 	return 0;
 };

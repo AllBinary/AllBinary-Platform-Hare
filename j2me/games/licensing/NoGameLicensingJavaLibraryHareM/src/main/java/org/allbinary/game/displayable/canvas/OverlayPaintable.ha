@@ -55,7 +55,7 @@ fn OverlayPaintable__m_update_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn OverlayPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn OverlayPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

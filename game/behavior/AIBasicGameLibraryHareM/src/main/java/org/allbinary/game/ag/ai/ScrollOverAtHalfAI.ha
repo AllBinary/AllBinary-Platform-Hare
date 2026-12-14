@@ -31,7 +31,7 @@ fn ScrollOverAtHalfAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) i64 =
 	};
 	return this;
 };
-fn ScrollOverAtHalfAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_ownerLayerInterface: i64 = jm_getOwnerLayerInterface_0(this);
 	if ((jexc != 0)) {

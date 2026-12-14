@@ -36,13 +36,13 @@ fn PreciseConstantVelocityMovement__new_2(p_basicDecimal: i64, p_velocityPropert
 	};
 	return this;
 };
-fn PreciseConstantVelocityMovement__m_init_3__pOII(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
+fn PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: i64, p_speedBasicDecimal: i64, p_angle: i64, p_otherAngle: i64) i64 = {
 	let l_speedBasicDecimal: i64 = p_speedBasicDecimal;
 	let l_angle: i64 = p_angle;
 	let l_otherAngle: i64 = p_otherAngle;
 	return 0;
 };
-fn PreciseConstantVelocityMovement__m_process_1__pO(this: i64, p_layer: i64) i64 = {
+fn PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: i64, p_layer: i64) i64 = {
 	let l_layer: i64 = p_layer;
 	let l_mathUtil: i64 = MathUtil__s_getInstance_0();
 	if ((jexc != 0)) {

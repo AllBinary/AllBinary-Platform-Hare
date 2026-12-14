@@ -44,7 +44,7 @@ fn GameInitializedEventHandler__s_getInstance_0() i64 = {
 	GameInitializedEventHandler__clinit();
 	return GameInitializedEventHandler__sget_gameKeyEventHandler();
 };
-fn GameInitializedEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
+fn GameInitializedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_gameInitializedListenerInterface: i64 = (l_eventListenerInterface);

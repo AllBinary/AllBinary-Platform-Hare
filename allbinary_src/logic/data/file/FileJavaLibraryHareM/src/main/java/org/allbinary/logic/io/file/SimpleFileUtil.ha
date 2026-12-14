@@ -80,13 +80,13 @@ fn SimpleFileUtil__s_nullReader_0() i64 = {
 	SimpleFileUtil__clinit();
 	return NullReader__sget_NULL_READER();
 };
-fn SimpleFileUtil__m_loadFileAsList_3__pOIA(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64) i64 = {
+fn SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64) i64 = {
 	let l_inputStream: i64 = p_inputStream;
 	let l_max: i64 = p_max;
 	let l_byteArray1: i64 = p_byteArray1;
-	return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0);
+	return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0);
 };
-fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64, p_includeReturnLine: i64) i64 = {
+fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this: i64, p_inputStream: i64, p_max: i64, p_byteArray1: i64, p_includeReturnLine: i64) i64 = {
 	let l_inputStream: i64 = p_inputStream;
 	let l_max: i64 = p_max;
 	let l_byteArray1: i64 = p_byteArray1;
@@ -104,7 +104,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream:
 		if ((jexc != 0)) {
 			break;
 		};
-		l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
+		l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -166,7 +166,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream:
 	};
 	return l_stringList;
 };
-fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: i64, p_stringArray: i64) i64 = {
+fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this: i64, p_stringArray: i64) i64 = {
 	let l_stringArray: i64 = p_stringArray;
 	let l_stringMaker: i64 = StringMaker__new_0();
 	if ((jexc != 0)) {
@@ -175,12 +175,12 @@ fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: i64, p_stringArr
 	let l_size: i64 = jr_alen(l_stringArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N73413: bool = true;
+		let jfirst_N70357: bool = true;
 		for (true) {
-			if ((!jfirst_N73413)) {
+			if ((!jfirst_N70357)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N73413 = false;
+			jfirst_N70357 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

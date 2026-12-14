@@ -29,7 +29,7 @@ fn GameFeatureCanvas__new_0() i64 = {
 	};
 	return this;
 };
-fn GameFeatureCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GameFeatureCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

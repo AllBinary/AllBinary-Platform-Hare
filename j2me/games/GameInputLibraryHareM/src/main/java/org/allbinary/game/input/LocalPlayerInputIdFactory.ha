@@ -60,12 +60,12 @@ fn LocalPlayerInputIdFactory__init_0(this: i64) i64 = {
 	LocalPlayerInputIdFactory__initFields(this);
 	{
 		let l_index: i64 = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1));
-		let jfirst_N67697: bool = true;
+		let jfirst_N66741: bool = true;
 		for (true) {
-			if ((!jfirst_N67697)) {
+			if ((!jfirst_N66741)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67697 = false;
+			jfirst_N66741 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -111,12 +111,12 @@ fn LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this: i64, p_deviceId: 
 	} else {
 		{
 			l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1));
-			let jfirst_N68032: bool = true;
+			let jfirst_N67076: bool = true;
 			for (true) {
-				if ((!jfirst_N68032)) {
+				if ((!jfirst_N67076)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N68032 = false;
+				jfirst_N67076 = false;
 				if ((!jt(jb((l_index >= 0))))) {
 					break;
 				};
@@ -160,12 +160,12 @@ fn LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this: i64) i64 = {
 	let l_total: i64 = 0;
 	{
 		let l_index: i64 = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1));
-		let jfirst_N68841: bool = true;
+		let jfirst_N67885: bool = true;
 		for (true) {
-			if ((!jfirst_N68841)) {
+			if ((!jfirst_N67885)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68841 = false;
+			jfirst_N67885 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

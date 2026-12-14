@@ -49,7 +49,7 @@ fn DestroyEventCircularStaticPool__new_0() i64 = {
 	};
 	return this;
 };
-fn DestroyEventCircularStaticPool__m_init_1__pO(this: i64, p_combatGameCanvas: i64) i64 = {
+fn DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(this: i64, p_combatGameCanvas: i64) i64 = {
 	let l_combatGameCanvas: i64 = p_combatGameCanvas;
 	jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas));
 	if ((jexc != 0)) {
@@ -57,7 +57,7 @@ fn DestroyEventCircularStaticPool__m_init_1__pO(this: i64, p_combatGameCanvas: i
 	};
 	return 0;
 };
-fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_destroyedEvent: i64 = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this));
 	if ((jexc != 0)) {

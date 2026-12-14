@@ -100,7 +100,7 @@ fn DiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface: i64, p_artificialI
 	};
 	return this;
 };
-fn DiveAndDirectionalTrackingAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	if (jt(jm_isBeyondTarget_0(this))) {
 		jm_init_0(this);
@@ -145,7 +145,7 @@ fn DiveAndDirectionalTrackingAI__m_init_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn DiveAndDirectionalTrackingAI__m_target_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	if (jt(jb((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0)))) {
 		return 0;
@@ -414,7 +414,7 @@ fn DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this: i64) i64 = {
 		return 0;
 	};
 };
-fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -422,7 +422,7 @@ fn DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this: i64, p_eventObject: i64) 
 	};
 	return 0;
 };
-fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this: i64, p_trackingEvent: i64) i64 = {
 	let l_trackingEvent: i64 = p_trackingEvent;
 	jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
 	if ((jexc != 0)) {
@@ -430,7 +430,7 @@ fn DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this: i64, p_trackingEvent: 
 	};
 	return 0;
 };
-fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: i64, p_destroyedEvent: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this: i64, p_destroyedEvent: i64) i64 = {
 	let l_destroyedEvent: i64 = p_destroyedEvent;
 	if (jt(jb((jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent))))) {
 		jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
@@ -444,7 +444,7 @@ fn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: i64, p_destroyedEvent
 	};
 	return 0;
 };
-fn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this: i64, p_lastDirection: i64) i64 = {
+fn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this: i64, p_lastDirection: i64) i64 = {
 	let l_lastDirection: i64 = p_lastDirection;
 	DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection);
 	let l_value: i64 = jm_getValue_0(jm_getLastDirection_0(this));

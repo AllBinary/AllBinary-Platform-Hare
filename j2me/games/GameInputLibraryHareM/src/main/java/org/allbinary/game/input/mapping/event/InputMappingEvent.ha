@@ -35,7 +35,7 @@ fn InputMappingEvent__new_1(p_anyType: i64) i64 = {
 	};
 	return this;
 };
-fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this: i64, p_inputToGameKeyMapping: i64) i64 = {
+fn InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this: i64, p_inputToGameKeyMapping: i64) i64 = {
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping);
 	return 0;

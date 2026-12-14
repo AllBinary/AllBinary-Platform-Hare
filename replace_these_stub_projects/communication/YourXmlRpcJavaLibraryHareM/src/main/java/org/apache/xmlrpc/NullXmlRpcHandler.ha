@@ -39,7 +39,7 @@ fn NullXmlRpcHandler__new_0() i64 = {
 	};
 	return this;
 };
-fn NullXmlRpcHandler__m_execute_2__pSO(this: i64, p_method: i64, p_params: i64) i64 = {
+fn NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this: i64, p_method: i64, p_params: i64) i64 = {
 	let l_method: i64 = p_method;
 	let l_params: i64 = p_params;
 	return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());

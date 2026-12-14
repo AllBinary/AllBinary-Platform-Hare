@@ -48,7 +48,7 @@ fn NullTickable__s_getInstance_0() i64 = {
 	NullTickable__clinit();
 	return NullTickable__sget_SINGLETON();
 };
-fn NullTickable__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	return 0;
 };

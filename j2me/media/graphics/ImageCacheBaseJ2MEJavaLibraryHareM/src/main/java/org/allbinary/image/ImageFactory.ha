@@ -53,7 +53,7 @@ fn ImageFactory__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i64, p
 	let l_height: i64 = p_height;
 	return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height);
 };
-fn ImageFactory__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) i64 = {
+fn ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: i64, p_key: i64, p_inputStream: i64) i64 = {
 	let l_key: i64 = p_key;
 	let l_inputStream: i64 = p_inputStream;
 	let l_image: i64 = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
@@ -62,7 +62,7 @@ fn ImageFactory__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_in
 	};
 	return l_image;
 };
-fn ImageFactory__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) i64 = {
+fn ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this: i64, p_inputStream: i64) i64 = {
 	let l_inputStream: i64 = p_inputStream;
 	return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
 };

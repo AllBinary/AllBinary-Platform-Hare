@@ -103,7 +103,11 @@ fn WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) i64 
 				};
 			};
 		};
-		return l_operatingSystemInterface;
+		let jreturn_N67931: i64 = l_operatingSystemInterface;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67931;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

@@ -76,7 +76,7 @@ fn ImageSegmentAnimation__m_getFrame_0(this: i64) i64 = {
 fn ImageSegmentAnimation__m_getSize_0(this: i64) i64 = {
 	return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
 };
-fn ImageSegmentAnimation__m_setSequence_1__pA(this: i64, p_sequenceArray: i64) i64 = {
+fn ImageSegmentAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequenceArray: i64) i64 = {
 	let l_sequenceArray: i64 = p_sequenceArray;
 	ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray);
 	return 0;
@@ -84,7 +84,7 @@ fn ImageSegmentAnimation__m_setSequence_1__pA(this: i64, p_sequenceArray: i64) i
 fn ImageSegmentAnimation__m_getSequence_0(this: i64) i64 = {
 	return ImageSegmentAnimation__uget_sequenceArray(this);
 };
-fn ImageSegmentAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

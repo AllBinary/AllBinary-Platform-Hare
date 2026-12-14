@@ -43,15 +43,15 @@ fn EnumerationUtil__s_getInstance_0() i64 = {
 	EnumerationUtil__clinit();
 	return EnumerationUtil__sget_instance();
 };
-fn EnumerationUtil__m_hasMoreElements_1__pO(this: i64, p_enumeration: i64) i64 = {
+fn EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this: i64, p_enumeration: i64) i64 = {
 	let l_enumeration: i64 = p_enumeration;
 	return jm_hasMoreElements_0(l_enumeration);
 };
-fn EnumerationUtil__m_nextElement_1__pO(this: i64, p_enumeration: i64) i64 = {
+fn EnumerationUtil__m_nextElement_1__pO__xEnumeration(this: i64, p_enumeration: i64) i64 = {
 	let l_enumeration: i64 = p_enumeration;
 	return jm_nextElement_0(l_enumeration);
 };
-fn EnumerationUtil__m_getAsArray_1__pO(this: i64, p_enumeration: i64) i64 = {
+fn EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this: i64, p_enumeration: i64) i64 = {
 	let l_enumeration: i64 = p_enumeration;
 	let l_basicArrayList: i64 = BasicArrayListD__new_0();
 	if ((jexc != 0)) {

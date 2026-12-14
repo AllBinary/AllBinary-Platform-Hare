@@ -45,7 +45,7 @@ fn BaseChangedGameFeatureListener__new_0() i64 = {
 	};
 	return this;
 };
-fn BaseChangedGameFeatureListener__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -53,13 +53,13 @@ fn BaseChangedGameFeatureListener__m_onEvent_1__pO(this: i64, p_eventObject: i64
 	};
 	return 0;
 };
-fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: i64, p_gameFeatureEvent: i64) i64 = {
+fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this: i64, p_gameFeatureEvent: i64) i64 = {
 	let l_gameFeatureEvent: i64 = p_gameFeatureEvent;
 	jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
+	jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -69,7 +69,7 @@ fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: i64, p_game
 	};
 	return 0;
 };
-fn BaseChangedGameFeatureListener__m_add_1__pO(this: i64, p_gameFeature: i64) i64 = {
+fn BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
 	jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {
@@ -77,7 +77,7 @@ fn BaseChangedGameFeatureListener__m_add_1__pO(this: i64, p_gameFeature: i64) i6
 	};
 	return 0;
 };
-fn BaseChangedGameFeatureListener__m_remove_1__pO(this: i64, p_gameFeature: i64) i64 = {
+fn BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
 	jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {
@@ -96,7 +96,7 @@ fn BaseChangedGameFeatureListener__m_setChanged_1__pZ(this: i64, p_initialized: 
 	};
 	return 0;
 };
-fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: i64, p_gameFeature: i64) i64 = {
+fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
 	let l_isChanged: i64 = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {

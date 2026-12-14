@@ -59,7 +59,7 @@ fn ViewPosition__m_getY2_0(this: i64) i64 = {
 fn ViewPosition__m_getZ2_0(this: i64) i64 = {
 	return ji((jladd(jm_getZ_0(this), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this)))));
 };
-fn ViewPosition__m_setAllbinaryLayer_1__pO(this: i64, p_allbinaryLayer: i64) i64 = {
+fn ViewPosition__m_setAllbinaryLayer_1__pO__xAny(this: i64, p_allbinaryLayer: i64) i64 = {
 	let l_allbinaryLayer: i64 = p_allbinaryLayer;
 	ViewPosition__uset_allbinaryLayer(this, l_allbinaryLayer);
 	return 0;

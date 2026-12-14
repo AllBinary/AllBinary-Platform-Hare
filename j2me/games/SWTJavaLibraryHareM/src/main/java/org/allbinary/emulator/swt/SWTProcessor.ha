@@ -49,7 +49,7 @@ fn SWTProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn SWTProcessor__m_process_1__pO(this: i64, p_display: i64) i64 = {
+fn SWTProcessor__m_process_1__pO__xEclipseDisplay(this: i64, p_display: i64) i64 = {
 	let l_display: i64 = p_display;
 	jm_sleep_0(l_display);
 	if ((jexc != 0)) {

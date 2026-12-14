@@ -49,11 +49,11 @@ fn GameScrollMenuPaintable__m_setState_1__pI(this: i64, p_state: i64) i64 = {
 	};
 	return 0;
 };
-fn GameScrollMenuPaintable__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	return 0;
 };
-fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_mainGameDemoStatePaintable: i64 = jm_getMainDemoStatePaintable_0(this);
 	if ((jexc != 0)) {
@@ -79,12 +79,12 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: i64) i64 =
 	let l_stringComponent: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(l_scrollSelectionForm) - 1));
-		let jfirst_N74595: bool = true;
+		let jfirst_N77423: bool = true;
 		for (true) {
-			if ((!jfirst_N74595)) {
+			if ((!jfirst_N77423)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N74595 = false;
+			jfirst_N77423 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

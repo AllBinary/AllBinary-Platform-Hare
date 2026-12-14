@@ -44,7 +44,7 @@ fn PlatformTextureBaseFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn PlatformTextureBaseFactory__m_load_6__pOIIOIZ(this: i64, p_gl: i64, p_target: i64, p_level: i64, p_image: i64, p_border: i64, p_flip: i64) i64 = {
+fn PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this: i64, p_gl: i64, p_target: i64, p_level: i64, p_image: i64, p_border: i64, p_flip: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_target: i64 = p_target;
 	let l_level: i64 = p_level;

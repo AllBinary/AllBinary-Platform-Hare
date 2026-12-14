@@ -48,7 +48,7 @@ fn DisposalUtil__s_getInstance_0() i64 = {
 	DisposalUtil__clinit();
 	return DisposalUtil__sget_instance();
 };
-fn DisposalUtil__m_disposeImage_1__pO(this: i64, p_image: i64) i64 = {
+fn DisposalUtil__m_disposeImage_1__pO__xImage(this: i64, p_image: i64) i64 = {
 	let l_image: i64 = p_image;
 	if (jt(jb((l_image == 0)))) {
 		return 0;
@@ -64,7 +64,7 @@ fn DisposalUtil__m_disposeImage_1__pO(this: i64, p_image: i64) i64 = {
 	};
 	return 0;
 };
-fn DisposalUtil__m_disposeResource_1__pO(this: i64, p_resource: i64) i64 = {
+fn DisposalUtil__m_disposeResource_1__pO__xResource(this: i64, p_resource: i64) i64 = {
 	let l_resource: i64 = p_resource;
 	if (jt(jnot(jm_isDisposed_0(l_resource)))) {
 		jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)));

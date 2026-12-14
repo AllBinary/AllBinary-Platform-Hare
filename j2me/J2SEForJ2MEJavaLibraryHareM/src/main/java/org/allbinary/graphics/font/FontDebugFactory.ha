@@ -43,7 +43,7 @@ fn FontDebugFactory__s_getInstance_0() i64 = {
 	FontDebugFactory__clinit();
 	return FontDebugFactory__sget_instance();
 };
-fn FontDebugFactory__m_setFont_2__pOO(this: i64, p_font: i64, p_graphics: i64) i64 = {
+fn FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this: i64, p_font: i64, p_graphics: i64) i64 = {
 	let l_font: i64 = p_font;
 	let l_graphics: i64 = p_graphics;
 	jm_setFont_1__hO__xFont(l_graphics, l_font);

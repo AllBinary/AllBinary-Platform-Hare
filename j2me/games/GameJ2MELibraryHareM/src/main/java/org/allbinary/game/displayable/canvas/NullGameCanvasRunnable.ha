@@ -72,7 +72,7 @@ fn NullGameCanvasRunnable__m_processGameOver_0(this: i64) i64 = {
 fn NullGameCanvasRunnable__m_isGameOver_0(this: i64) i64 = {
 	return 0;
 };
-fn NullGameCanvasRunnable__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	return 0;
 };
@@ -82,29 +82,29 @@ fn NullGameCanvasRunnable__m_getCurrentStateHashtable_0(this: i64) i64 = {
 fn NullGameCanvasRunnable__m_getLoadStateHashtable_0(this: i64) i64 = {
 	return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
 };
-fn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this: i64, p_hashtable: i64) i64 = {
+fn NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	return 0;
 };
 fn NullGameCanvasRunnable__m_getType_0(this: i64) i64 = {
 	return ((-1));
 };
-fn NullGameCanvasRunnable__m_setGameState_1__pO(this: i64, p_gameState: i64) i64 = {
+fn NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this: i64, p_gameState: i64) i64 = {
 	let l_gameState: i64 = p_gameState;
 	return 0;
 };
 fn NullGameCanvasRunnable__m_getGameState_0(this: i64) i64 = {
 	return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this));
 };
-fn NullGameCanvasRunnable__m_itemStateChanged_1__pO(this: i64, p_item: i64) i64 = {
+fn NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this: i64, p_item: i64) i64 = {
 	let l_item: i64 = p_item;
 	return 0;
 };
-fn NullGameCanvasRunnable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn NullGameCanvasRunnable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
-fn NullGameCanvasRunnable__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
@@ -115,7 +115,7 @@ fn NullGameCanvasRunnable__m_setRunning_1__pZ(this: i64, p_isRunning: i64) i64 =
 	let l_isRunning: i64 = p_isRunning;
 	return 0;
 };
-fn NullGameCanvasRunnable__m_setThread_1__pO(this: i64, p_thread: i64) i64 = {
+fn NullGameCanvasRunnable__m_setThread_1__pO__xThread(this: i64, p_thread: i64) i64 = {
 	let l_thread: i64 = p_thread;
 	return 0;
 };

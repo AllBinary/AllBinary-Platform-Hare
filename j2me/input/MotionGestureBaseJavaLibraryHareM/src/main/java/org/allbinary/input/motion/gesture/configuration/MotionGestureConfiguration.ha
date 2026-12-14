@@ -62,7 +62,7 @@ fn MotionGestureConfiguration__new_0() i64 = {
 	};
 	return this;
 };
-fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: i64, p_list: i64, p_commandAction: i64) i64 = {
+fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this: i64, p_list: i64, p_commandAction: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_commandAction: i64 = p_commandAction;
 	jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
@@ -124,7 +124,7 @@ fn MotionGestureConfiguration__m_setButton_1__pS(this: i64, p_button: i64) i64 =
 fn MotionGestureConfiguration__m_getColor_0(this: i64) i64 = {
 	return MotionGestureConfiguration__uget_color(this);
 };
-fn MotionGestureConfiguration__m_setColor_1__pO(this: i64, p_color: i64) i64 = {
+fn MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this: i64, p_color: i64) i64 = {
 	let l_color: i64 = p_color;
 	MotionGestureConfiguration__uset_color(this, l_color);
 	return 0;

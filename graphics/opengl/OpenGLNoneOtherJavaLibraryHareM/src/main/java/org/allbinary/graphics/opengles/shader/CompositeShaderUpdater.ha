@@ -53,13 +53,13 @@ fn CompositeShaderUpdater__new_4(p_uniformBlockArray: i64, p_uniformArray: i64, 
 	};
 	return this;
 };
-fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this: i64, p_gl: i64, p_eglConfig: i64, p_programHandle: i64) i64 = {
+fn CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(this: i64, p_gl: i64, p_eglConfig: i64, p_programHandle: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_eglConfig: i64 = p_eglConfig;
 	let l_programHandle: i64 = p_programHandle;
 	return 0;
 };
-fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this: i64, p_gl: i64) i64 = {
+fn CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };

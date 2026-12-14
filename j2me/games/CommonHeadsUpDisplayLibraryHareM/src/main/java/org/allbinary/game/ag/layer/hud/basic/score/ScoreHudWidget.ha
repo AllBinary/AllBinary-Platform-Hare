@@ -42,7 +42,7 @@ fn ScoreHudWidget__new_5(p_maxscore: i64, p_location: i64, p_direction: i64, p_b
 	};
 	return this;
 };
-fn ScoreHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {

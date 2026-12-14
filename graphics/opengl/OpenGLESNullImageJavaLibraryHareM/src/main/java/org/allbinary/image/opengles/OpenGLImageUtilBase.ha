@@ -28,7 +28,7 @@ fn OpenGLImageUtilBase__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLImageUtilBase__m_paint_3__pOOI(this: i64, p_alphaBitmap: i64, p_originalBitmap: i64, p_index: i64) i64 = {
+fn OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this: i64, p_alphaBitmap: i64, p_originalBitmap: i64, p_index: i64) i64 = {
 	let l_alphaBitmap: i64 = p_alphaBitmap;
 	let l_originalBitmap: i64 = p_originalBitmap;
 	let l_index: i64 = p_index;
@@ -38,7 +38,7 @@ fn OpenGLImageUtilBase__m_paint_3__pOOI(this: i64, p_alphaBitmap: i64, p_origina
 	};
 	return 0;
 };
-fn OpenGLImageUtilBase__m_paint_4__pOOIO(this: i64, p_colorBitmap: i64, p_originalBitmap: i64, p_alpha: i64, p_basicColor: i64) i64 = {
+fn OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this: i64, p_colorBitmap: i64, p_originalBitmap: i64, p_alpha: i64, p_basicColor: i64) i64 = {
 	let l_colorBitmap: i64 = p_colorBitmap;
 	let l_originalBitmap: i64 = p_originalBitmap;
 	let l_alpha: i64 = p_alpha;
@@ -57,7 +57,7 @@ fn OpenGLImageUtilBase__m_createImage_1__pS(this: i64, p_name: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this: i64, p_inputStream: i64) i64 = {
+fn OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this: i64, p_inputStream: i64) i64 = {
 	let l_inputStream: i64 = p_inputStream;
 	jthrow(RuntimeException__new_0());
 	if ((jexc != 0)) {

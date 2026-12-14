@@ -39,14 +39,14 @@ fn NullClip__new_0() i64 = {
 	};
 	return this;
 };
-fn NullClip__m_open_4__pOAII(this: i64, p_format: i64, p_data: i64, p_offset: i64, p_bufferSize: i64) i64 = {
+fn NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this: i64, p_format: i64, p_data: i64, p_offset: i64, p_bufferSize: i64) i64 = {
 	let l_format: i64 = p_format;
 	let l_data: i64 = p_data;
 	let l_offset: i64 = p_offset;
 	let l_bufferSize: i64 = p_bufferSize;
 	return 0;
 };
-fn NullClip__m_open_1__pO(this: i64, p_stream: i64) i64 = {
+fn NullClip__m_open_1__pO__xAudioInputStream(this: i64, p_stream: i64) i64 = {
 	let l_stream: i64 = p_stream;
 	return 0;
 };
@@ -113,7 +113,7 @@ fn NullClip__m_getLevel_0(this: i64) i64 = {
 	return jd(0.0);
 };
 fn NullClip__m_getLineInfo_0(this: i64) i64 = {
-	return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
+	return Info__new_2(jr_classOfObject(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT());
 };
 fn NullClip__m_open_0(this: i64) i64 = {
 	return 0;
@@ -127,19 +127,19 @@ fn NullClip__m_isOpen_0(this: i64) i64 = {
 fn NullClip__m_getControls_0(this: i64) i64 = {
 	return jr_newArray(0);
 };
-fn NullClip__m_isControlSupported_1__pO(this: i64, p_control: i64) i64 = {
+fn NullClip__m_isControlSupported_1__pO__xType(this: i64, p_control: i64) i64 = {
 	let l_control: i64 = p_control;
 	return 0;
 };
-fn NullClip__m_getControl_1__pO(this: i64, p_control: i64) i64 = {
+fn NullClip__m_getControl_1__pO__xType(this: i64, p_control: i64) i64 = {
 	let l_control: i64 = p_control;
 	return NullClip__sget_NULL_CONTROL();
 };
-fn NullClip__m_addLineListener_1__pO(this: i64, p_listener: i64) i64 = {
+fn NullClip__m_addLineListener_1__pO__xLineListener(this: i64, p_listener: i64) i64 = {
 	let l_listener: i64 = p_listener;
 	return 0;
 };
-fn NullClip__m_removeLineListener_1__pO(this: i64, p_listener: i64) i64 = {
+fn NullClip__m_removeLineListener_1__pO__xLineListener(this: i64, p_listener: i64) i64 = {
 	let l_listener: i64 = p_listener;
 	return 0;
 };

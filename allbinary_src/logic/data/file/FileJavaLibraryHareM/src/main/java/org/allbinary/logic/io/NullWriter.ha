@@ -43,7 +43,7 @@ fn NullWriter__m_write_1__pI(this: i64, p_c: i64) i64 = {
 	let l_c: i64 = p_c;
 	return 0;
 };
-fn NullWriter__m_write_3__pAII(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) i64 = {
+fn NullWriter__m_write_3__pAII__xcharA_int_int(this: i64, p_cbuf: i64, p_off: i64, p_len: i64) i64 = {
 	let l_cbuf: i64 = p_cbuf;
 	let l_off: i64 = p_off;
 	let l_len: i64 = p_len;

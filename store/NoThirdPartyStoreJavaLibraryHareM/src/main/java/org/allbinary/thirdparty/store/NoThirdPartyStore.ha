@@ -29,7 +29,7 @@ fn NoThirdPartyStore__new_0() i64 = {
 	};
 	return this;
 };
-fn NoThirdPartyStore__m_authorize_1__pO(this: i64, p_clientInformationInterface: i64) i64 = {
+fn NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this: i64, p_clientInformationInterface: i64) i64 = {
 	let l_clientInformationInterface: i64 = p_clientInformationInterface;
 	jm_setAuthorized_1__hZ(this, 1);
 	if ((jexc != 0)) {

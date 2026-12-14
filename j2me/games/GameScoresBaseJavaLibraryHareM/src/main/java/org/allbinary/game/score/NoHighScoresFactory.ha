@@ -53,7 +53,7 @@ fn NoHighScoresFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn NoHighScoresFactory__m_fetchHighScores_2__pOO(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) i64 = {
+fn NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: i64, p_gameInfo: i64, p_highScoresResultsListener: i64) i64 = {
 	let l_gameInfo: i64 = p_gameInfo;
 	let l_highScoresResultsListener: i64 = p_highScoresResultsListener;
 	jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str("Getting No HighScores"), this, jr_str("fetchHighScores"));

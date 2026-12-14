@@ -35,7 +35,7 @@ fn NumberOnOwnGroupSequenceAI__new_4(p_numberOnSameTeam: i64, p_artificialIntell
 	};
 	return this;
 };
-fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_layerInterface: i64 = jm_getOwnerLayerInterface_0(this);
 	if ((jexc != 0)) {

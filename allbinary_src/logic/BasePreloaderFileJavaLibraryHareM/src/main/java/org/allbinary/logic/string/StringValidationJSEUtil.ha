@@ -38,12 +38,12 @@ fn StringValidationJSEUtil__s_isBlank_1__pS(p_string: i64) i64 = {
 	};
 	{
 		let l_i: i64 = 0;
-		let jfirst_N66168: bool = true;
+		let jfirst_N65663: bool = true;
 		for (true) {
-			if ((!jfirst_N66168)) {
+			if ((!jfirst_N65663)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N66168 = false;
+			jfirst_N65663 = false;
 			if ((!jt(jb((l_i < l_len))))) {
 				break;
 			};

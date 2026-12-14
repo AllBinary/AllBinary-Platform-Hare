@@ -36,7 +36,7 @@ fn BasicGraphicsPipeline__new_1(p_points: i64) i64 = {
 	};
 	return this;
 };
-fn BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: i64, p_points: i64) i64 = {
+fn BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this: i64, p_points: i64) i64 = {
 	let l_points: i64 = p_points;
 	BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
 	return 0;
@@ -62,12 +62,12 @@ fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64 
 	let l_secondPoint: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67185: bool = true;
+		let jfirst_N66786: bool = true;
 		for (true) {
-			if ((!jfirst_N67185)) {
+			if ((!jfirst_N66786)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67185 = false;
+			jfirst_N66786 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -76,7 +76,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64 
 				break;
 			};
 			if (jt(jb((jm_getX_0(l_secondPoint) != 1000)))) {
-				jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))));
+				jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -94,7 +94,7 @@ fn BasicGraphicsPipeline__m_translate_2__pII(this: i64, p_x: i64, p_y: i64) i64 
 	BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList);
 	return 0;
 };
-fn BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: i64, p_angle: i64) i64 = {
+fn BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 = {
 	let l_angle: i64 = p_angle;
 	jm_rotate_1__hI(this, jm_getValue_0(l_angle));
 	if ((jexc != 0)) {
@@ -125,12 +125,12 @@ fn BasicGraphicsPipeline__m_rotate_1__pI(this: i64, p_angle: i64) i64 = {
 	let l_cos: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68031: bool = true;
+		let jfirst_N67632: bool = true;
 		for (true) {
-			if ((!jfirst_N68031)) {
+			if ((!jfirst_N67632)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68031 = false;
+			jfirst_N67632 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -201,12 +201,12 @@ fn BasicGraphicsPipeline__m_mirror_1__pI(this: i64, p_width: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69012: bool = true;
+		let jfirst_N68613: bool = true;
 		for (true) {
-			if ((!jfirst_N69012)) {
+			if ((!jfirst_N68613)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69012 = false;
+			jfirst_N68613 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

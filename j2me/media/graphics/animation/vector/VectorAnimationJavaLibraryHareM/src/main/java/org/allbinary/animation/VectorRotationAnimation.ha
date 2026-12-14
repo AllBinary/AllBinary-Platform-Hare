@@ -36,7 +36,7 @@ fn VectorRotationAnimation__new_3(p_currentPoints: i64, p_basicColor: i64, p_ani
 	};
 	return this;
 };
-fn VectorRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: i64) i64 = {
+fn VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: i64, p_direction: i64) i64 = {
 	let l_direction: i64 = p_direction;
 	let l_angle: i64 = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction);
 	if ((jexc != 0)) {
@@ -48,7 +48,7 @@ fn VectorRotationAnimation__m_setFrameByDirection_1__pO(this: i64, p_direction: 
 	};
 	return 0;
 };
-fn VectorRotationAnimation__m_setFrameToAngle_1__pO(this: i64, p_angle: i64) i64 = {
+fn VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: i64, p_angle: i64) i64 = {
 	let l_angle: i64 = p_angle;
 	jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
 	if ((jexc != 0)) {
@@ -76,7 +76,7 @@ fn VectorRotationAnimation__m_adjustFrame_1__pI(this: i64, p_newAngle: i64) i64 
 	};
 	return 0;
 };
-fn VectorRotationAnimation__m_adjustFrameToAngle_1__pO(this: i64, p_newAngle: i64) i64 = {
+fn VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: i64, p_newAngle: i64) i64 = {
 	let l_newAngle: i64 = p_newAngle;
 	jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
 	if ((jexc != 0)) {

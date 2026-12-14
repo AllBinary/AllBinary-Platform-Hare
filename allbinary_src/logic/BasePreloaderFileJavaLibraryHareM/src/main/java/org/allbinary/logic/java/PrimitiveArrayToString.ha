@@ -37,12 +37,12 @@ fn PrimitiveArrayToString__s_toString_1__pA(p_floats: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66068: bool = true;
+		let jfirst_N65787: bool = true;
 		for (true) {
-			if ((!jfirst_N66068)) {
+			if ((!jfirst_N65787)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66068 = false;
+			jfirst_N65787 = false;
 			if ((!jt(jb((l_index < jr_alen(l_floats)))))) {
 				break;
 			};

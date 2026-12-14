@@ -29,7 +29,7 @@ fn SingleLayerLayerProcessor__new_0() i64 = {
 	};
 	return this;
 };
-fn SingleLayerLayerProcessor__m_process_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	let l_layerManager: i64 = jm_getLayerManager_0(this);
 	if ((jexc != 0)) {

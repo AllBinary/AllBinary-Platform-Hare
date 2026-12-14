@@ -89,7 +89,7 @@ fn GameDifficultyOptions__m_save_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameDifficultyOptions__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	let l_gameCommandsFactory: i64 = GameCommandsFactory__s_getInstance_0();
 	if ((jexc != 0)) {
@@ -124,7 +124,7 @@ fn GameDifficultyOptions__m_update_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn GameDifficultyOptions__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) i64 = {
+fn GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this: i64, p_list: i64, p_name: i64, p_option: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_name: i64 = p_name;
 	let l_option: i64 = p_option;
@@ -144,7 +144,7 @@ fn GameDifficultyOptions__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_o
 	};
 	return 0;
 };
-fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_name: i64, p_option: i64) i64 = {
+fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this: i64, p_list: i64, p_name: i64, p_option: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_name: i64 = p_name;
 	let l_option: i64 = p_option;
@@ -161,12 +161,12 @@ fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_nam
 	let l_anyType: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N80178: bool = true;
+		let jfirst_N80101: bool = true;
 		for (true) {
-			if ((!jfirst_N80178)) {
+			if ((!jfirst_N80101)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N80178 = false;
+			jfirst_N80101 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

@@ -116,7 +116,7 @@ fn BufferedWriterUtil__m_overwrite_2__pSS(this: i64, p_path: i64, p_data: i64) i
 	};
 	return 0;
 };
-fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_data: i64) i64 = {
+fn BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this: i64, p_abFile: i64, p_data: i64) i64 = {
 	let l_abFile: i64 = p_abFile;
 	let l_data: i64 = p_data;
 	if (jt(jm_exists_0(l_abFile))) {
@@ -168,7 +168,7 @@ fn BufferedWriterUtil__m_overwrite_2__pOS(this: i64, p_abFile: i64, p_data: i64)
 	};
 	return 0;
 };
-fn BufferedWriterUtil__m_write_2__pOS(this: i64, p_abFile: i64, p_data: i64) i64 = {
+fn BufferedWriterUtil__m_write_2__pOS__xAbFile_String(this: i64, p_abFile: i64, p_data: i64) i64 = {
 	let l_abFile: i64 = p_abFile;
 	let l_data: i64 = p_data;
 	let l_fileOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));

@@ -50,7 +50,7 @@ fn Animation__m_setAlpha_1__pI(this: i64, p_alpha: i64) i64 = {
 fn Animation__m_nextFrame_0(this: i64) i64 = {
 	return 0;
 };
-fn Animation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn Animation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -60,7 +60,7 @@ fn Animation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) 
 	};
 	return 0;
 };
-fn Animation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -73,7 +73,7 @@ fn Animation__m_isThreed_0(this: i64) i64 = {
 fn Animation__m_getBasicColorP_0(this: i64) i64 = {
 	return Animation__uget_basicColor(this);
 };
-fn Animation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn Animation__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	Animation__uset_basicColor(this, l_basicColor);
 	Animation__uset_colorP(this, jm_intValue_0(Animation__uget_basicColor(this)));
@@ -82,14 +82,14 @@ fn Animation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	};
 	return 0;
 };
-fn Animation__m_setBackgroundBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	return 0;
 };
 fn Animation__m_getChangeBasicColor_0(this: i64) i64 = {
 	return Animation__uget_changeBasicColorP(this);
 };
-fn Animation__m_changeBasicColor_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn Animation__m_changeBasicColor_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	Animation__uset_changeBasicColorP(this, l_basicColor);
 	Animation__uset_changeColorP(this, jm_intValue_0(Animation__uget_changeBasicColorP(this)));
@@ -114,7 +114,7 @@ fn Animation__m_setMaxScale_2__pDD(this: i64, p_maxScaleX: i64, p_maxScaleY: i64
 	let l_maxScaleY: i64 = p_maxScaleY;
 	return 0;
 };
-fn Animation__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn Animation__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	return 0;
 };

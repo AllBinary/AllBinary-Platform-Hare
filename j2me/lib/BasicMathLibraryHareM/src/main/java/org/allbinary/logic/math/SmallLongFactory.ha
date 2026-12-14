@@ -61,12 +61,12 @@ fn SmallLongFactory__m_initWithRange_2__pII(this: i64, p_value: i64, p_negativeV
 	let l_negativeValue: i64 = p_negativeValue;
 	{
 		let l_index: i64 = ji((l_value - 1));
-		let jfirst_N66454: bool = true;
+		let jfirst_N66110: bool = true;
 		for (true) {
-			if ((!jfirst_N66454)) {
+			if ((!jfirst_N66110)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N66454 = false;
+			jfirst_N66110 = false;
 			if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
 				break;
 			};
@@ -81,12 +81,12 @@ fn SmallLongFactory__m_initWithRange_2__pII(this: i64, p_value: i64, p_negativeV
 	};
 	{
 		let l_index_d1: i64 = ji((l_negativeValue - 1));
-		let jfirst_N66615: bool = true;
+		let jfirst_N66271: bool = true;
 		for (true) {
-			if ((!jfirst_N66615)) {
+			if ((!jfirst_N66271)) {
 				l_index_d1 = ji((l_index_d1 - 1));
 			};
-			jfirst_N66615 = false;
+			jfirst_N66271 = false;
 			if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
 				break;
 			};
@@ -113,12 +113,12 @@ fn SmallLongFactory__m_init_0(this: i64) i64 = {
 		if (jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this)))))))) {
 			{
 				let l_index: i64 = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1));
-				let jfirst_N67075: bool = true;
+				let jfirst_N66731: bool = true;
 				for (true) {
-					if ((!jfirst_N67075)) {
+					if ((!jfirst_N66731)) {
 						l_index = ji((l_index - 1));
 					};
-					jfirst_N67075 = false;
+					jfirst_N66731 = false;
 					if ((!jt(jb((l_index >= SmallLongFactory__uget_lastMin(this)))))) {
 						break;
 					};
@@ -133,12 +133,12 @@ fn SmallLongFactory__m_init_0(this: i64) i64 = {
 			};
 			{
 				let l_index_d1: i64 = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1));
-				let jfirst_N67239: bool = true;
+				let jfirst_N66895: bool = true;
 				for (true) {
-					if ((!jfirst_N67239)) {
+					if ((!jfirst_N66895)) {
 						l_index_d1 = ji((l_index_d1 - 1));
 					};
-					jfirst_N67239 = false;
+					jfirst_N66895 = false;
 					if ((!jt(jb((l_index_d1 >= SmallLongFactory__uget_lastNegativeMin(this)))))) {
 						break;
 					};

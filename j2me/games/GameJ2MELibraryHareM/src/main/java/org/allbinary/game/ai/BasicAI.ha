@@ -72,7 +72,7 @@ fn BasicAI__new_2(p_ownerLayerInterface: i64, p_gameInput: i64) i64 = {
 	};
 	return this;
 };
-fn BasicAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))));
 	if ((jexc != 0)) {
@@ -83,7 +83,7 @@ fn BasicAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
 fn BasicAI__m_processKeyAI_1__pI(this: i64, p_key: i64) i64 = {
 	let l_key: i64 = p_key;
 	if (jt(jb((l_key != ((-1)))))) {
-		jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
+		jm_add_1__hU__xGameKeyEvent(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key));
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -105,7 +105,7 @@ fn BasicAI__m_getGameInput_0(this: i64) i64 = {
 	return BasicAI__uget_gameInput(this);
 };
 fn BasicAI__m_getName_0(this: i64) i64 = {
-	return jr_classNameOf(this);
+	return jm_getName_0(jr_classOfObject(this));
 };
 fn BasicAI__m_toString_0(this: i64) i64 = {
 	let l_stringBuffer: i64 = StringMaker__new_0();

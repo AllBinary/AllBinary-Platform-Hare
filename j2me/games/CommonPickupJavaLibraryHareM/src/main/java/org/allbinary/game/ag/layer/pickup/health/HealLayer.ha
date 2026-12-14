@@ -29,11 +29,11 @@ fn HealLayer__new_0() i64 = {
 	};
 	return this;
 };
-fn HealLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn HealLayer__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
-fn HealLayer__m_visit_1__pO(this: i64, p_healthInterface: i64) i64 = {
+fn HealLayer__m_visit_1__pO__xHealthInterface(this: i64, p_healthInterface: i64) i64 = {
 	let l_healthInterface: i64 = p_healthInterface;
 	if (jt(jm_isAlive_0(l_healthInterface))) {
 		jm_healMax_0(l_healthInterface);

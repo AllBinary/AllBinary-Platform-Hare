@@ -64,12 +64,12 @@ fn IndexedBasicArrayListCache__m_init_1__pI(this: i64, p_size: i64) i64 = {
 		};
 		{
 			let l_index: i64 = ji((l_size - 1));
-			let jfirst_N67157: bool = true;
+			let jfirst_N66729: bool = true;
 			for (true) {
-				if ((!jfirst_N67157)) {
+				if ((!jfirst_N66729)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N67157 = false;
+				jfirst_N66729 = false;
 				if ((!jt(jb((l_index >= IndexedBasicArrayListCache__uget_size(this)))))) {
 					break;
 				};
@@ -93,7 +93,7 @@ fn IndexedBasicArrayListCache__m_getAt_1__pI(this: i64, p_index: i64) i64 = {
 fn IndexedBasicArrayListCache__m_addDefault_0(this: i64) i64 = {
 	return 0;
 };
-fn IndexedBasicArrayListCache__m_addObject_1__pO(this: i64, p_anyType: i64) i64 = {
+fn IndexedBasicArrayListCache__m_addObject_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType);
 	if ((jexc != 0)) {
@@ -101,7 +101,7 @@ fn IndexedBasicArrayListCache__m_addObject_1__pO(this: i64, p_anyType: i64) i64 
 	};
 	return 0;
 };
-fn IndexedBasicArrayListCache__m_add_1__pO(this: i64, p_cacheableInterface: i64) i64 = {
+fn IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this: i64, p_cacheableInterface: i64) i64 = {
 	let l_cacheableInterface: i64 = p_cacheableInterface;
 	jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
 	if ((jexc != 0)) {
@@ -109,7 +109,7 @@ fn IndexedBasicArrayListCache__m_add_1__pO(this: i64, p_cacheableInterface: i64)
 	};
 	return 0;
 };
-fn IndexedBasicArrayListCache__m_addArray_1__pA(this: i64, p_cacheableInterfaces: i64) i64 = {
+fn IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this: i64, p_cacheableInterfaces: i64) i64 = {
 	let l_cacheableInterfaces: i64 = p_cacheableInterfaces;
 	jthrow(Exception__new_1(jr_str("No Imple")));
 	if ((jexc != 0)) {

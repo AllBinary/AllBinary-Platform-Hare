@@ -68,11 +68,11 @@ fn NullAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) i64 =
 	let l_instanceId: i64 = p_instanceId;
 	return NullAnimationFactory__uget_NULL_ANIMATION(this);
 };
-fn NullAnimationFactory__m_getInstanceAnimation_1__pO(this: i64, p_animationInterface: i64) i64 = {
+fn NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: i64, p_animationInterface: i64) i64 = {
 	let l_animationInterface: i64 = p_animationInterface;
 	return NullAnimationFactory__uget_NULL_ANIMATION(this);
 };
-fn NullAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };
@@ -98,7 +98,7 @@ fn NullAnimationFactory_1__new_1(p_jouter: i64) i64 = {
 	};
 	return this;
 };
-fn NullAnimationFactory_1__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

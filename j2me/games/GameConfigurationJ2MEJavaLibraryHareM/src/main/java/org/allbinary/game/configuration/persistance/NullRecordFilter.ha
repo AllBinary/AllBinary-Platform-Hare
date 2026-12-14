@@ -39,7 +39,7 @@ fn NullRecordFilter__new_0() i64 = {
 	};
 	return this;
 };
-fn NullRecordFilter__m_matches_1__pA(this: i64, p_candidate: i64) i64 = {
+fn NullRecordFilter__m_matches_1__pA__xbyteA(this: i64, p_candidate: i64) i64 = {
 	let l_candidate: i64 = p_candidate;
 	return 1;
 };

@@ -43,7 +43,7 @@ fn ABSystemWrapper__s_getInstance_0() i64 = {
 	ABSystemWrapper__clinit();
 	return ABSystemWrapper__sget_instance();
 };
-fn ABSystemWrapper__m_arraycopy_5__pOIOII(this: i64, p_src: i64, p_srcPos: i64, p_dest: i64, p_destPos: i64, p_length: i64) i64 = {
+fn ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this: i64, p_src: i64, p_srcPos: i64, p_dest: i64, p_destPos: i64, p_length: i64) i64 = {
 	let l_src: i64 = p_src;
 	let l_srcPos: i64 = p_srcPos;
 	let l_dest: i64 = p_dest;

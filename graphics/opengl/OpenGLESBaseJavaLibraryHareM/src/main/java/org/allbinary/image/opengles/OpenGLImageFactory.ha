@@ -39,7 +39,7 @@ fn OpenGLImageFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLImageFactory__m_getInstance_3__pOOO(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) i64 = {
+fn OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this: i64, p_image: i64, p_bitmapFactory: i64, p_textureFactory: i64) i64 = {
 	let l_image: i64 = p_image;
 	let l_bitmapFactory: i64 = p_bitmapFactory;
 	let l_textureFactory: i64 = p_textureFactory;

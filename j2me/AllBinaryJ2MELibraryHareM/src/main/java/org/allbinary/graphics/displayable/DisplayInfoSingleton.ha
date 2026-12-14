@@ -165,12 +165,12 @@ fn DisplayInfoSingleton__init_0(this: i64) i64 = {
 	let l_size: i64 = jr_alen(DisplayInfoSingleton__uget_last(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N78942: bool = true;
+		let jfirst_N73227: bool = true;
 		for (true) {
-			if ((!jfirst_N78942)) {
+			if ((!jfirst_N73227)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N78942 = false;
+			jfirst_N73227 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -477,7 +477,7 @@ fn DisplayInfoSingleton__m_processForced_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn DisplayInfoSingleton__m_update_2__pOS(this: i64, p_displayable: i64, p_reason: i64) i64 = {
+fn DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this: i64, p_displayable: i64, p_reason: i64) i64 = {
 	let l_displayable: i64 = p_displayable;
 	let l_reason: i64 = p_reason;
 	let l_aLastWidth: i64 = jm_getWidth_0(l_displayable);
@@ -644,7 +644,7 @@ fn DisplayInfoSingleton__m_toString_0(this: i64) i64 = {
 	};
 	return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 };
-fn DisplayInfoSingleton__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) i64 = {
+fn DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this: i64, p_stringBuffer: i64) i64 = {
 	let l_stringBuffer: i64 = p_stringBuffer;
 	jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this));
 	if ((jexc != 0)) {
@@ -746,7 +746,7 @@ fn DisplayInfoSingleton__m_toStringAppend_1__pO(this: i64, p_stringBuffer: i64) 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_append_1(l_stringBuffer, jr_strOf((if (jt(jm_isPortrait_0(this))) DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this))));
+	jm_append_1__hO(l_stringBuffer, (if (jt(jm_isPortrait_0(this))) DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -803,7 +803,7 @@ fn DisplayInfoSingleton__m_setCustom_2__pII(this: i64, p_width: i64, p_height: i
 	};
 	return 0;
 };
-fn DisplayInfoSingleton__m_setScalableListener_1__pO(this: i64, p_scalableListener: i64) i64 = {
+fn DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this: i64, p_scalableListener: i64) i64 = {
 	let l_scalableListener: i64 = p_scalableListener;
 	DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener);
 	return 0;

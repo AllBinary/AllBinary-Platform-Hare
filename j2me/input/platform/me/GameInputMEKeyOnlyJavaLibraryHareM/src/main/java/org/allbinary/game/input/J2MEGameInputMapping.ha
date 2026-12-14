@@ -29,7 +29,7 @@ fn J2MEGameInputMapping__new_0() i64 = {
 	};
 	return this;
 };
-fn J2MEGameInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
+fn J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)));
 	if ((jexc != 0)) {
@@ -55,7 +55,7 @@ fn J2MEGameInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) i6
 	};
 	return 0;
 };
-fn J2MEGameInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEGameInputMapping__m_isDelete_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	if (jt(jb((l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0()))))) {
 		return 1;
@@ -63,7 +63,7 @@ fn J2MEGameInputMapping__m_isDelete_1__pO(this: i64, p_input: i64) i64 = {
 		return 0;
 	};
 };
-fn J2MEGameInputMapping__m_isSystemInput_1__pO(this: i64, p_input: i64) i64 = {
+fn J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(this: i64, p_input: i64) i64 = {
 	let l_input: i64 = p_input;
 	return 0;
 };

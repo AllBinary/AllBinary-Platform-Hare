@@ -33,7 +33,7 @@ fn ImmutableBasicArrayList__new_2(p_name: i64, p_size: i64) i64 = {
 	};
 	return this;
 };
-fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) i64 = {
+fn ImmutableBasicArrayList__m_add_1__pO__xAny(this: i64, p_e: i64) i64 = {
 	let l_e: i64 = p_e;
 	ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);
 	if ((jexc != 0)) {
@@ -41,7 +41,7 @@ fn ImmutableBasicArrayList__m_add_1__pO(this: i64, p_e: i64) i64 = {
 	};
 	return 1;
 };
-fn ImmutableBasicArrayList__m_addAt_2__pIO(this: i64, p_index: i64, p_element: i64) i64 = {
+fn ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this: i64, p_index: i64, p_element: i64) i64 = {
 	let l_index: i64 = p_index;
 	let l_element: i64 = p_element;
 	ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this);

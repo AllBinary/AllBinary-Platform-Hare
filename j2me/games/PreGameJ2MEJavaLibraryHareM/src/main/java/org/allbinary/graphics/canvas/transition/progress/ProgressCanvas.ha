@@ -106,7 +106,7 @@ fn ProgressCanvas__new_3(p_title: i64, p_backgroundBasicColor: i64, p_foreground
 	};
 	return this;
 };
-fn ProgressCanvas__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_font: i64 = jm_getFont_0(l_graphics);
 	if ((jexc != 0)) {
@@ -122,16 +122,16 @@ fn ProgressCanvas__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn ProgressCanvas__m_init_1__pO(this: i64, p_gameMidlet: i64) i64 = {
+fn ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this: i64, p_gameMidlet: i64) i64 = {
 	let l_gameMidlet: i64 = p_gameMidlet;
 	ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet);
 	return 0;
 };
-fn ProgressCanvas__m_update_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressCanvas__m_update_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };
-fn ProgressCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
+fn ProgressCanvas__m_initCommands_1__pO__xCommandListener(this: i64, p_cmdListener: i64) i64 = {
 	let l_cmdListener: i64 = p_cmdListener;
 	return 0;
 };
@@ -321,7 +321,7 @@ fn ProgressCanvas__m_setValue_1__pI(this: i64, p_value: i64) i64 = {
 	};
 	return 0;
 };
-fn ProgressCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressCanvas__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics);
 	if ((jexc != 0)) {
@@ -329,7 +329,7 @@ fn ProgressCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	return 0;
 };
-fn ProgressCanvas__m_paint2_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressCanvas__m_paint2_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
@@ -350,7 +350,7 @@ fn ProgressCanvas__m_paint2_1__pO(this: i64, p_graphics: i64) i64 = {
 	ProgressCanvas__uset_hasPainted(this, 1);
 	return 0;
 };
-fn ProgressCanvas__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
+fn ProgressCanvas__m_paintThreed_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

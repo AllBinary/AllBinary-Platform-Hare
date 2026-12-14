@@ -77,12 +77,12 @@ fn AngleFactory__init_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 1;
-		let jfirst_N68529: bool = true;
+		let jfirst_N67656: bool = true;
 		for (true) {
-			if ((!jfirst_N68529)) {
+			if ((!jfirst_N67656)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68529 = false;
+			jfirst_N67656 = false;
 			if ((!jt(jb((l_index < 90))))) {
 				break;
 			};
@@ -105,12 +105,12 @@ fn AngleFactory__init_0(this: i64) i64 = {
 	};
 	{
 		let l_index_d1: i64 = 91;
-		let jfirst_N68764: bool = true;
+		let jfirst_N67891: bool = true;
 		for (true) {
-			if ((!jfirst_N68764)) {
+			if ((!jfirst_N67891)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N68764 = false;
+			jfirst_N67891 = false;
 			if ((!jt(jb((l_index_d1 < 180))))) {
 				break;
 			};
@@ -133,12 +133,12 @@ fn AngleFactory__init_0(this: i64) i64 = {
 	};
 	{
 		let l_index_d2: i64 = 181;
-		let jfirst_N68999: bool = true;
+		let jfirst_N68126: bool = true;
 		for (true) {
-			if ((!jfirst_N68999)) {
+			if ((!jfirst_N68126)) {
 				l_index_d2 = ji((l_index_d2 + 1));
 			};
-			jfirst_N68999 = false;
+			jfirst_N68126 = false;
 			if ((!jt(jb((l_index_d2 < 270))))) {
 				break;
 			};
@@ -161,12 +161,12 @@ fn AngleFactory__init_0(this: i64) i64 = {
 	};
 	{
 		let l_index_d3: i64 = 271;
-		let jfirst_N69234: bool = true;
+		let jfirst_N68361: bool = true;
 		for (true) {
-			if ((!jfirst_N69234)) {
+			if ((!jfirst_N68361)) {
 				l_index_d3 = ji((l_index_d3 + 1));
 			};
-			jfirst_N69234 = false;
+			jfirst_N68361 = false;
 			if ((!jt(jb((l_index_d3 < l_total))))) {
 				break;
 			};
@@ -231,12 +231,12 @@ fn AngleFactory__s_main_1__pA(p_args: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70150: bool = true;
+		let jfirst_N69277: bool = true;
 		for (true) {
-			if ((!jfirst_N70150)) {
+			if ((!jfirst_N69277)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70150 = false;
+			jfirst_N69277 = false;
 			if ((!jt(jb((l_index < 360))))) {
 				break;
 			};

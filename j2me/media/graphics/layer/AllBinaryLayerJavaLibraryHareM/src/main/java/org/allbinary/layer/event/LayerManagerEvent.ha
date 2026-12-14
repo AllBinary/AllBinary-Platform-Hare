@@ -40,7 +40,7 @@ fn LayerManagerEvent__new_2(p_layerManager: i64, p_crud: i64) i64 = {
 fn LayerManagerEvent__m_getLayerInterface_0(this: i64) i64 = {
 	return LayerManagerEvent__uget_layerInterface(this);
 };
-fn LayerManagerEvent__m_setLayerInterface_1__pO(this: i64, p_layerInterface: i64) i64 = {
+fn LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
 	LayerManagerEvent__uset_layerInterface(this, l_layerInterface);
 	return 0;

@@ -32,7 +32,7 @@ fn GameCanvasNonBotPaintable__new_1(p_gameCanvas: i64) i64 = {
 	};
 	return this;
 };
-fn GameCanvasNonBotPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics);
 	if ((jexc != 0)) {

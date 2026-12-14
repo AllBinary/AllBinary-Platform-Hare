@@ -44,7 +44,7 @@ fn PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface: i64, p_width: 
 	let l_paintableInterface: i64 = p_paintableInterface;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
-	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
+	let l_image: i64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(PaintableToImageUtil__sget_instance())), l_width, l_height);
 	if ((jexc != 0)) {
 		return 0;
 	};

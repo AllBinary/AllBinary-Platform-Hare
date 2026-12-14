@@ -52,7 +52,7 @@ fn GameFeatureFormUtil__s_getInstance_0() i64 = {
 	GameFeatureFormUtil__clinit();
 	return GameFeatureFormUtil__sget_instance();
 };
-fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtable: i64, p_name: i64, p_option: i64) i64 = {
+fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this: i64, p_hashtable: i64, p_name: i64, p_option: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_name: i64 = p_name;
 	let l_option: i64 = p_option;
@@ -80,12 +80,12 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtable: i64, p_
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N81198: bool = true;
+		let jfirst_N80009: bool = true;
 		for (true) {
-			if ((!jfirst_N81198)) {
+			if ((!jfirst_N80009)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N81198 = false;
+			jfirst_N80009 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -118,7 +118,7 @@ fn GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: i64, p_hashtable: i64, p_
 	};
 	return l_choiceGroup;
 };
-fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i64, p_hashtable: i64, p_option: i64) i64 = {
+fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this: i64, p_form: i64, p_hashtable: i64, p_option: i64) i64 = {
 	let l_form: i64 = p_form;
 	let l_hashtable: i64 = p_hashtable;
 	let l_option: i64 = p_option;
@@ -139,12 +139,12 @@ fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i64, p_hasht
 	let l_name: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N82015: bool = true;
+		let jfirst_N80826: bool = true;
 		for (true) {
-			if ((!jfirst_N82015)) {
+			if ((!jfirst_N80826)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N82015 = false;
+			jfirst_N80826 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -171,7 +171,7 @@ fn GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: i64, p_form: i64, p_hasht
 	};
 	return 0;
 };
-fn GameFeatureFormUtil__m_setDefault_1__pO(this: i64, p_form: i64) i64 = {
+fn GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this: i64, p_form: i64) i64 = {
 	let l_form: i64 = p_form;
 	let l_size: i64 = jm_size_0(l_form);
 	if ((jexc != 0)) {
@@ -179,12 +179,12 @@ fn GameFeatureFormUtil__m_setDefault_1__pO(this: i64, p_form: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N82505: bool = true;
+		let jfirst_N81316: bool = true;
 		for (true) {
-			if ((!jfirst_N82505)) {
+			if ((!jfirst_N81316)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N82505 = false;
+			jfirst_N81316 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

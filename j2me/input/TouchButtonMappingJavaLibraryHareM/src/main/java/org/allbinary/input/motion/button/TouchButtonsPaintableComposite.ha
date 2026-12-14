@@ -73,7 +73,7 @@ fn TouchButtonsPaintableComposite__new_2(p_inputMappingInterface: i64, p_basicCo
 	};
 	return this;
 };
-fn TouchButtonsPaintableComposite__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
@@ -81,7 +81,7 @@ fn TouchButtonsPaintableComposite__m_onEvent_1__pO(this: i64, p_eventObject: i64
 	};
 	return 0;
 };
-fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this: i64, p_completeMotionGestureInputEvent: i64) i64 = {
+fn TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this: i64, p_completeMotionGestureInputEvent: i64) i64 = {
 	let l_completeMotionGestureInputEvent: i64 = p_completeMotionGestureInputEvent;
 	for (true) {
 		jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_START(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, jr_str("onCompleteMotionGestureInputEvent"));

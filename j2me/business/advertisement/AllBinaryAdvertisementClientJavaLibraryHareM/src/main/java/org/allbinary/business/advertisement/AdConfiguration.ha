@@ -46,7 +46,7 @@ fn AdConfiguration__new_1(p_advertIdArray: i64) i64 = {
 fn AdConfiguration__m_getValidAdSpots_0(this: i64) i64 = {
 	return jr_newArray(0);
 };
-fn AdConfiguration__m_process_1__pO(this: i64, p_gameState: i64) i64 = {
+fn AdConfiguration__m_process_1__pO__xGameState(this: i64, p_gameState: i64) i64 = {
 	let l_gameState: i64 = p_gameState;
 	return 0;
 };

@@ -28,7 +28,7 @@ fn ArtificialIntelligenceFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn ArtificialIntelligenceFactory__m_getInstance_1__pO(this: i64, p_anyType: i64) i64 = {
+fn ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	jthrow(RuntimeException__new_0());
 	if ((jexc != 0)) {

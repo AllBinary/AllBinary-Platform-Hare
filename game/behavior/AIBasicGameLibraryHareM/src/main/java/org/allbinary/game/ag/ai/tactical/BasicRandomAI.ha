@@ -48,7 +48,7 @@ fn BasicRandomAI__new_4(p_ownerLayerInterface: i64, p_gameInput: i64, p_inputPro
 	};
 	return this;
 };
-fn BasicRandomAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
+fn BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	if (jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
 		BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
@@ -76,12 +76,12 @@ fn BasicRandomAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64
 			let l_likelyhoodIntegerKeyArray: i64 = 0;
 			{
 				let l_index: i64 = 0;
-				let jfirst_N78309: bool = true;
+				let jfirst_N83368: bool = true;
 				for (true) {
-					if ((!jfirst_N78309)) {
+					if ((!jfirst_N83368)) {
 						l_index = ji((l_index + 1));
 					};
-					jfirst_N78309 = false;
+					jfirst_N83368 = false;
 					if ((!jt(jb((l_index < l_size))))) {
 						break;
 					};

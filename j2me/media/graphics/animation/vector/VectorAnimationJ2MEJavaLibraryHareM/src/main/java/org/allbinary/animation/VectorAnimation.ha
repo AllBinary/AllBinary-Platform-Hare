@@ -33,12 +33,12 @@ fn VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: i64, p_bas
 	let l_size: i64 = jr_alen(l_currentPoints2);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69151: bool = true;
+		let jfirst_N68303: bool = true;
 		for (true) {
-			if ((!jfirst_N69151)) {
+			if ((!jfirst_N68303)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69151 = false;
+			jfirst_N68303 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -66,7 +66,7 @@ fn VectorAnimation__init_3(this: i64, p_currentPoints: i64, p_basicColor: i64, p
 		return 0;
 	};
 	VectorAnimation__initFields(this);
-	jm_setPoints_1__hA(this, l_currentPoints);
+	jm_setPoints_1__hA__xintAAA(this, l_currentPoints);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -85,7 +85,7 @@ fn VectorAnimation__new_3(p_currentPoints: i64, p_basicColor: i64, p_animationBe
 	};
 	return this;
 };
-fn VectorAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_changed: i64 = 0;
 	if (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))))) {
@@ -103,7 +103,7 @@ fn VectorAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	};
 	return 0;
 };
-fn VectorAnimation__m_changeBasicColor_1__pO(this: i64, p_basicColor: i64) i64 = {
+fn VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_changed: i64 = 0;
 	if (jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))))) {
@@ -158,7 +158,7 @@ fn VectorAnimation__m_getAnimationSize_0(this: i64) i64 = {
 fn VectorAnimation__m_getSize_0(this: i64) i64 = {
 	return jr_alen(VectorAnimation__uget_currentPoints(this));
 };
-fn VectorAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn VectorAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
@@ -179,7 +179,7 @@ fn VectorAnimation__m_previousFrame_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn VectorAnimation__m_paintVectors_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -238,7 +238,7 @@ fn VectorAnimation__m_paintVectors_3__pOII(this: i64, p_graphics: i64, p_x: i64,
 	};
 	return 0;
 };
-fn VectorAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -267,7 +267,7 @@ fn VectorAnimation__m_getPoints_1__pI(this: i64, p_frame: i64) i64 = {
 	let l_frame: i64 = p_frame;
 	return jr_aget(VectorAnimation__uget_currentPoints(this), l_frame);
 };
-fn VectorAnimation__m_setPoints_1__pA(this: i64, p_currentPoints: i64) i64 = {
+fn VectorAnimation__m_setPoints_1__pA__xintAAA(this: i64, p_currentPoints: i64) i64 = {
 	let l_currentPoints: i64 = p_currentPoints;
 	VectorAnimation__uset_currentPoints(this, l_currentPoints);
 	VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)));

@@ -48,7 +48,7 @@ fn CamelCaseUtil__s_getInstance_0() i64 = {
 	CamelCaseUtil__clinit();
 	return CamelCaseUtil__sget_instance();
 };
-fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuilder: i64) i64 = {
+fn CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(this: i64, p_string: i64, p_stringBuilder: i64) i64 = {
 	let l_string: i64 = p_string;
 	let l_stringBuilder: i64 = p_stringBuilder;
 	let l_stringValidationUtil: i64 = StringValidationUtil__s_getInstance_0();
@@ -78,12 +78,12 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuil
 	let l_word: i64 = 0;
 	{
 		let l_i: i64 = 0;
-		let jfirst_N69269: bool = true;
+		let jfirst_N67233: bool = true;
 		for (true) {
-			if ((!jfirst_N69269)) {
+			if ((!jfirst_N67233)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N69269 = false;
+			jfirst_N67233 = false;
 			if ((!jt(jb((l_i < l_size))))) {
 				break;
 			};
@@ -91,7 +91,7 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuil
 			if ((jexc != 0)) {
 				break;
 			};
-			l_word = (if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word))) l_word else jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
+			l_word = (if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word))) l_word else jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hU(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1)))));
 			if ((jexc != 0)) {
 				break;
 			};

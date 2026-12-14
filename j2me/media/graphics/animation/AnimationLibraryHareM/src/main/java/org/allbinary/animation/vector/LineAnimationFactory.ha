@@ -36,7 +36,7 @@ fn LineAnimationFactory__m_getInstance_1__pI(this: i64, p_instanceId: i64) i64 =
 	let l_instanceId: i64 = p_instanceId;
 	return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
 };
-fn LineAnimationFactory__m_setInitialScale_1__pO(this: i64, p_scaleProperties: i64) i64 = {
+fn LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: i64, p_scaleProperties: i64) i64 = {
 	let l_scaleProperties: i64 = p_scaleProperties;
 	return 0;
 };

@@ -74,7 +74,7 @@ fn CompoundIndexedAnimation__m_previousFrame_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn CompoundIndexedAnimation__m_setSequence_1__pA(this: i64, p_sequence: i64) i64 = {
+fn CompoundIndexedAnimation__m_setSequence_1__pA__xintA(this: i64, p_sequence: i64) i64 = {
 	let l_sequence: i64 = p_sequence;
 	return 0;
 };
@@ -88,7 +88,7 @@ fn CompoundIndexedAnimation__m_nextFrame_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn CompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
+fn CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -98,7 +98,7 @@ fn CompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: 
 	};
 	return 0;
 };
-fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: i64, p_graphics: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
@@ -161,18 +161,18 @@ fn CompoundIndexedAnimation__m_setAnimation_1__pI(this: i64, p_index: i64) i64 =
 fn CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: i64) i64 = {
 	return CompoundIndexedAnimation__uget_animationInterfaceArray(this);
 };
-fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: i64, p_animationInterfaceArray: i64) i64 = {
+fn CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this: i64, p_animationInterfaceArray: i64) i64 = {
 	let l_animationInterfaceArray: i64 = p_animationInterfaceArray;
 	CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
 	return 0;
 };
-fn CompoundIndexedAnimation__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn CompoundIndexedAnimation__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	{
 		let l_index: i64 = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
-		let jfirst_N70214: bool = true;
+		let jfirst_N69623: bool = true;
 		for (true) {
-			jfirst_N70214 = false;
+			jfirst_N69623 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};

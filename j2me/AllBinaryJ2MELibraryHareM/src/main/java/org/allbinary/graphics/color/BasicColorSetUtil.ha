@@ -44,7 +44,7 @@ fn BasicColorSetUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn BasicColorSetUtil__m_setBasicColorP_2__pOO(this: i64, p_graphics: i64, p_basicColor: i64) i64 = {
+fn BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this: i64, p_graphics: i64, p_basicColor: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_basicColor: i64 = p_basicColor;
 	jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor));
@@ -53,7 +53,7 @@ fn BasicColorSetUtil__m_setBasicColorP_2__pOO(this: i64, p_graphics: i64, p_basi
 	};
 	return 0;
 };
-fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this: i64, p_graphics: i64, p_basicColor: i64, p_value: i64) i64 = {
+fn BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this: i64, p_graphics: i64, p_basicColor: i64, p_value: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_basicColor: i64 = p_basicColor;
 	let l_value: i64 = p_value;

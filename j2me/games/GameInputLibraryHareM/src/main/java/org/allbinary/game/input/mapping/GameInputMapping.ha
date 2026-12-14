@@ -48,7 +48,7 @@ fn GameInputMapping__new_2(p_name: i64, p_gameKey: i64) i64 = {
 	};
 	return this;
 };
-fn GameInputMapping__m_setGameKey_1__pO(this: i64, p_gameKey: i64) i64 = {
+fn GameInputMapping__m_setGameKey_1__pO__xGameKey(this: i64, p_gameKey: i64) i64 = {
 	let l_gameKey: i64 = p_gameKey;
 	GameInputMapping__uset_gameKey(this, l_gameKey);
 	return 0;

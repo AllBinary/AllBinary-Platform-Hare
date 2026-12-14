@@ -43,7 +43,7 @@ fn AboutCommandProcessor__s_getInstance_0() i64 = {
 	AboutCommandProcessor__clinit();
 	return AboutCommandProcessor__sget_instance();
 };
-fn AboutCommandProcessor__m_process_3__pOOO(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) i64 = {
+fn AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: i64, p_midletCommandListener: i64, p_command: i64, p_canvas: i64) i64 = {
 	let l_midletCommandListener: i64 = p_midletCommandListener;
 	let l_command: i64 = p_command;
 	let l_canvas: i64 = p_canvas;

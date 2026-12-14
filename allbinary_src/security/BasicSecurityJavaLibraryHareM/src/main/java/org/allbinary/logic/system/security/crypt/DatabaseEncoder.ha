@@ -40,12 +40,12 @@ fn DatabaseEncoder__s_encode_1__pA(p_value: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N69125: bool = true;
+			let jfirst_N67118: bool = true;
 			for (true) {
-				if ((!jfirst_N69125)) {
+				if ((!jfirst_N67118)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N69125 = false;
+				jfirst_N67118 = false;
 				if ((!jt(jb((l_index < jr_alen(l_array)))))) {
 					break;
 				};
@@ -64,7 +64,11 @@ fn DatabaseEncoder__s_encode_1__pA(p_value: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return jm_toString_0(l_stringBuffer);
+		let jreturn_N67362: i64 = jm_toString_0(l_stringBuffer);
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N67362;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
@@ -107,12 +111,12 @@ fn DatabaseEncoder__s_decode_1__pS(p_value: i64) i64 = {
 		let l_byteOfData: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N69908: bool = true;
+			let jfirst_N67901: bool = true;
 			for (true) {
-				if ((!jfirst_N69908)) {
+				if ((!jfirst_N67901)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N69908 = false;
+				jfirst_N67901 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -129,7 +133,11 @@ fn DatabaseEncoder__s_decode_1__pS(p_value: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return l_decode;
+		let jreturn_N68088: i64 = l_decode;
+		if ((jexc != 0)) {
+			break;
+		};
+		return jreturn_N68088;
 	};
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;

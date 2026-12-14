@@ -43,7 +43,7 @@ fn OpenGLGLUUtils__s_getInstance_0() i64 = {
 	OpenGLGLUUtils__clinit();
 	return OpenGLGLUUtils__sget_instance();
 };
-fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this: i64, p_bmp: i64, p_flip: i64) i64 = {
+fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this: i64, p_bmp: i64, p_flip: i64) i64 = {
 	let l_bmp: i64 = p_bmp;
 	let l_flip: i64 = p_flip;
 	jthrow(RuntimeException__new_0());

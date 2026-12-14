@@ -65,7 +65,7 @@ fn TouchButtonRecognizer__new_0() i64 = {
 	};
 	return this;
 };
-fn TouchButtonRecognizer__m_processRelease_2__pOI(this: i64, p_touchButtonInput: i64, p_deviceId: i64) i64 = {
+fn TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int(this: i64, p_touchButtonInput: i64, p_deviceId: i64) i64 = {
 	let l_touchButtonInput: i64 = p_touchButtonInput;
 	let l_deviceId: i64 = p_deviceId;
 	jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId);
@@ -115,12 +115,12 @@ fn TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(this: i64, p_x: i64,
 		let l_touchButton: i64 = 0;
 		{
 			let l_index: i64 = ji((jm_size_0(l_list) - 1));
-			let jfirst_N70825: bool = true;
+			let jfirst_N69660: bool = true;
 			for (true) {
-				if ((!jfirst_N70825)) {
+				if ((!jfirst_N69660)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N70825 = false;
+				jfirst_N69660 = false;
 				if ((!jt(jb((l_index >= 0))))) {
 					break;
 				};
@@ -170,12 +170,12 @@ fn TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(this: i64, p_x: i64, p
 	let l_gameKeyEvent: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(l_list) - 1));
-		let jfirst_N71623: bool = true;
+		let jfirst_N70458: bool = true;
 		for (true) {
-			if ((!jfirst_N71623)) {
+			if ((!jfirst_N70458)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N71623 = false;
+			jfirst_N70458 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

@@ -36,16 +36,16 @@ fn HighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS: i64) i64 = {
 	};
 	return this;
 };
-fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: i64, p_command: i64) i64 = {
+fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	{
 		let l_index: i64 = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1));
-		let jfirst_N69178: bool = true;
+		let jfirst_N67521: bool = true;
 		for (true) {
-			if ((!jfirst_N69178)) {
+			if ((!jfirst_N67521)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69178 = false;
+			jfirst_N67521 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -59,16 +59,16 @@ fn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: i64, p_command
 	};
 	return 0;
 };
-fn HighScoreCommandsBaseFactory__m_getIndex_1__pO(this: i64, p_command: i64) i64 = {
+fn HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
 	{
 		let l_index: i64 = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1));
-		let jfirst_N69381: bool = true;
+		let jfirst_N67724: bool = true;
 		for (true) {
-			if ((!jfirst_N69381)) {
+			if ((!jfirst_N67724)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69381 = false;
+			jfirst_N67724 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

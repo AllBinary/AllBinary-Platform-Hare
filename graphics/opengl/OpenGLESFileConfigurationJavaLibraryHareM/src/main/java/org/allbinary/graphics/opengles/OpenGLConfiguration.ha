@@ -307,14 +307,14 @@ fn OpenGLConfiguration__m_write_0(this: i64) i64 = {
 		};
 	};
 	{
-		let jsave_N75197: i64 = jexc;
+		let jsave_N72125: i64 = jexc;
 		jexc = 0;
 		jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
 		if ((jexc != 0)) {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N75197;
+			jexc = jsave_N72125;
 		};
 	};
 	if ((jexc != 0)) {
@@ -402,7 +402,7 @@ fn OpenGLConfiguration__m_init_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLConfiguration__m_update_2__pOZ(this: i64, p_gameFeature: i64, p_colorLocked: i64) i64 = {
+fn OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this: i64, p_gameFeature: i64, p_colorLocked: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
 	let l_colorLocked: i64 = p_colorLocked;
 	let l_features: i64 = Features__s_getInstance_0();
@@ -509,7 +509,7 @@ fn OpenGLConfiguration__m_setOpenGL_1__pZ(this: i64, p_opengl: i64) i64 = {
 fn OpenGLConfiguration__m_isOpenGL_0(this: i64) i64 = {
 	return OpenGLConfiguration__uget_opengl(this);
 };
-fn OpenGLConfiguration__m_setImageColor_1__pO(this: i64, p_imageColor: i64) i64 = {
+fn OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this: i64, p_imageColor: i64) i64 = {
 	let l_imageColor: i64 = p_imageColor;
 	OpenGLConfiguration__uset_imageColor(this, l_imageColor);
 	return 0;
@@ -517,7 +517,7 @@ fn OpenGLConfiguration__m_setImageColor_1__pO(this: i64, p_imageColor: i64) i64 
 fn OpenGLConfiguration__m_getImageColor_0(this: i64) i64 = {
 	return OpenGLConfiguration__uget_imageColor(this);
 };
-fn OpenGLConfiguration__m_setColor_1__pO(this: i64, p_color: i64) i64 = {
+fn OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this: i64, p_color: i64) i64 = {
 	let l_color: i64 = p_color;
 	OpenGLConfiguration__uset_color(this, l_color);
 	return 0;
@@ -525,7 +525,7 @@ fn OpenGLConfiguration__m_setColor_1__pO(this: i64, p_color: i64) i64 = {
 fn OpenGLConfiguration__m_getColor_0(this: i64) i64 = {
 	return OpenGLConfiguration__uget_color(this);
 };
-fn OpenGLConfiguration__m_setVersionSelector_1__pO(this: i64, p_versionSelector: i64) i64 = {
+fn OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this: i64, p_versionSelector: i64) i64 = {
 	let l_versionSelector: i64 = p_versionSelector;
 	OpenGLConfiguration__uset_versionSelector(this, l_versionSelector);
 	return 0;
@@ -533,7 +533,7 @@ fn OpenGLConfiguration__m_setVersionSelector_1__pO(this: i64, p_versionSelector:
 fn OpenGLConfiguration__m_getVersionSelector_0(this: i64) i64 = {
 	return OpenGLConfiguration__uget_versionSelector(this);
 };
-fn OpenGLConfiguration__m_setType_1__pO(this: i64, p_type: i64) i64 = {
+fn OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this: i64, p_type: i64) i64 = {
 	let l_type: i64 = p_type;
 	OpenGLConfiguration__uset_type(this, l_type);
 	return 0;

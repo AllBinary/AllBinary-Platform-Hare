@@ -80,7 +80,7 @@ fn LicenseInitInfo__m_addServer_1__pS(this: i64, p_value: i64) i64 = {
 fn LicenseInitInfo__m_getServerList_0(this: i64) i64 = {
 	return LicenseInitInfo__uget_serverList(this);
 };
-fn LicenseInitInfo__m_setServerList_1__pO(this: i64, p_servers: i64) i64 = {
+fn LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this: i64, p_servers: i64) i64 = {
 	let l_servers: i64 = p_servers;
 	if (jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())))) {
 		LicenseInitInfo__uset_serverList(this, l_servers);

@@ -45,7 +45,7 @@ fn BasicLayerPlacement__m_getHeight_0(this: i64) i64 = {
 fn BasicLayerPlacement__m_getLayerType_0(this: i64) i64 = {
 	return BasicLayerPlacement__uget_layerType(this);
 };
-fn BasicLayerPlacement__m_setLayerType_1__pO(this: i64, p_layerType: i64) i64 = {
+fn BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this: i64, p_layerType: i64) i64 = {
 	let l_layerType: i64 = p_layerType;
 	BasicLayerPlacement__uset_layerType(this, l_layerType);
 	return 0;

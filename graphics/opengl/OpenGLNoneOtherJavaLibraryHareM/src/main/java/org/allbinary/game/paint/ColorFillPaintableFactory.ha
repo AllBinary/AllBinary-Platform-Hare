@@ -43,7 +43,7 @@ fn ColorFillPaintableFactory__s_getInstance_0() i64 = {
 	ColorFillPaintableFactory__clinit();
 	return ColorFillPaintableFactory__sget_instance();
 };
-fn ColorFillPaintableFactory__m_getInstance_2__pOZ(this: i64, p_basicColor: i64, p_forThreedCanvas: i64) i64 = {
+fn ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this: i64, p_basicColor: i64, p_forThreedCanvas: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
 	let l_forThreedCanvas: i64 = p_forThreedCanvas;
 	let l_operatingSystem: i64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());

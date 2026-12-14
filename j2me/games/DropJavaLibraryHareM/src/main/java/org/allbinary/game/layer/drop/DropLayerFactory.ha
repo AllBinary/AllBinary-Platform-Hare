@@ -66,7 +66,7 @@ fn DropLayerFactory__m_getSize_0(this: i64) i64 = {
 fn DropLayerFactory__m_getRandomInstance_0(this: i64) i64 = {
 	return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
 };
-fn DropLayerFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
+fn DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface(this: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
 	let l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
 	jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
 	if ((jexc != 0)) {

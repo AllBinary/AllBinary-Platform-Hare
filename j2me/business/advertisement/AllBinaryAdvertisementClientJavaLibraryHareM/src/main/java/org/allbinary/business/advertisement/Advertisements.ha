@@ -41,7 +41,7 @@ fn Advertisements__new_0() i64 = {
 	};
 	return this;
 };
-fn Advertisements__m_addPage_1__pO(this: i64, p_advertisementProcessorInterface: i64) i64 = {
+fn Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this: i64, p_advertisementProcessorInterface: i64) i64 = {
 	let l_advertisementProcessorInterface: i64 = p_advertisementProcessorInterface;
 	if (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)))) {
 		jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
@@ -98,9 +98,9 @@ fn Advertisements__m_processRandomPage_0(this: i64) i64 = {
 fn Advertisements__m_stopAllPage_0(this: i64) i64 = {
 	{
 		let l_index: i64 = jm_size_0(Advertisements__uget_pageList(this));
-		let jfirst_N67521: bool = true;
+		let jfirst_N67133: bool = true;
 		for (true) {
-			jfirst_N67521 = false;
+			jfirst_N67133 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -119,7 +119,7 @@ fn Advertisements__m_stopAllPage_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn Advertisements__m_addBanner_1__pO(this: i64, p_advertisementProcessorInterface: i64) i64 = {
+fn Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this: i64, p_advertisementProcessorInterface: i64) i64 = {
 	let l_advertisementProcessorInterface: i64 = p_advertisementProcessorInterface;
 	if (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)))) {
 		jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
@@ -132,9 +132,9 @@ fn Advertisements__m_addBanner_1__pO(this: i64, p_advertisementProcessorInterfac
 fn Advertisements__m_startAll_0(this: i64) i64 = {
 	{
 		let l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-		let jfirst_N67835: bool = true;
+		let jfirst_N67447: bool = true;
 		for (true) {
-			jfirst_N67835 = false;
+			jfirst_N67447 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -156,9 +156,9 @@ fn Advertisements__m_startAll_0(this: i64) i64 = {
 fn Advertisements__m_stopAllBanner_0(this: i64) i64 = {
 	{
 		let l_index: i64 = jm_size_0(Advertisements__uget_bannerList(this));
-		let jfirst_N68024: bool = true;
+		let jfirst_N67636: bool = true;
 		for (true) {
-			jfirst_N68024 = false;
+			jfirst_N67636 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};

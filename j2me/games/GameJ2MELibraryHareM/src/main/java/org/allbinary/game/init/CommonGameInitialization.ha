@@ -36,7 +36,7 @@ fn CommonGameInitialization__new_2(p_resourceInitializationArray: i64, p_portion
 	};
 	return this;
 };
-fn CommonGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) i64 = {
+fn CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: i64, p_abeClientInformation: i64, p_commandListener: i64, p_level: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_commandListener: i64 = p_commandListener;
 	let l_level: i64 = p_level;

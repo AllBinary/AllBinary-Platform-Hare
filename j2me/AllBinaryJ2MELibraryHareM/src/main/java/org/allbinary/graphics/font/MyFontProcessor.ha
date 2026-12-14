@@ -54,7 +54,7 @@ fn MyFontProcessor__s_getInstance_0() i64 = {
 	MyFontProcessor__clinit();
 	return MyFontProcessor__sget_instance();
 };
-fn MyFontProcessor__m_process_1__pO(this: i64, p_graphics: i64) i64 = {
+fn MyFontProcessor__m_process_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	return 0;
 };

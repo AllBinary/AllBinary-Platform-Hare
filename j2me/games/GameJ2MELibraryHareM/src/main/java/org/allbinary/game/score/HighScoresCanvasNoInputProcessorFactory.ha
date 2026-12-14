@@ -28,7 +28,7 @@ fn HighScoresCanvasNoInputProcessorFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO(this: i64, p_highScoresCanvas: i64) i64 = {
+fn HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this: i64, p_highScoresCanvas: i64) i64 = {
 	let l_highScoresCanvas: i64 = p_highScoresCanvas;
 	return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas);
 };

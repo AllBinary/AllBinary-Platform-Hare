@@ -45,7 +45,7 @@ fn OpenGLESDeviceImageTranslate__new_0() i64 = {
 	};
 	return this;
 };
-fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) i64 = {
+fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: i64, p_gl: i64, p_openGLESImage: i64, p_x: i64, p_y: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_openGLESImage: i64 = p_openGLESImage;
 	let l_x: i64 = p_x;
@@ -56,7 +56,7 @@ fn OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this: i64, p_gl: i64, p_op
 	};
 	return 0;
 };
-fn OpenGLESDeviceImageTranslate__m_translate2_2__pOO(this: i64, p_gl: i64, p_openGLESImage: i64) i64 = {
+fn OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: i64, p_gl: i64, p_openGLESImage: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_openGLESImage: i64 = p_openGLESImage;
 	jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this));

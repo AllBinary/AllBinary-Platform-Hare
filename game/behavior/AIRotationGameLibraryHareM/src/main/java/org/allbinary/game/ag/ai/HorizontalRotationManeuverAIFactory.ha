@@ -28,7 +28,7 @@ fn HorizontalRotationManeuverAIFactory__new_0() i64 = {
 	};
 	return this;
 };
-fn HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 = {
+fn HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64, p_gameInput: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
 	let l_ownerLayerInterface: i64 = p_ownerLayerInterface;
 	let l_gameInput: i64 = p_gameInput;

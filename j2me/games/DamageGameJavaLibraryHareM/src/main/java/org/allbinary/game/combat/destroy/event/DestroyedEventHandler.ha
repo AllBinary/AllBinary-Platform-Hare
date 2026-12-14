@@ -49,7 +49,7 @@ fn DestroyedEventHandler__new_0() i64 = {
 	};
 	return this;
 };
-fn DestroyedEventHandler__m_addListener_1__pO(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 = {
+fn DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 = {
 	let l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
 	if (jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) {
 		jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer);
@@ -70,7 +70,7 @@ fn DestroyedEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 	};
 	return 0;
 };
-fn DestroyedEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
+fn DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
@@ -82,13 +82,13 @@ fn DestroyedEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInter
 	};
 	return 0;
 };
-fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
+fn DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	{
 		let l_index: i64 = jm_size_0(DestroyedEventHandler__uget_list(this));
-		let jfirst_N74345: bool = true;
+		let jfirst_N75975: bool = true;
 		for (true) {
-			jfirst_N74345 = false;
+			jfirst_N75975 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -125,7 +125,7 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 =
 	};
 	return 0;
 };
-fn DestroyedEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
+fn DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: i64, p_eventObject: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_destroyedEventListenerInterface: i64 = l_eventListenerInterface;

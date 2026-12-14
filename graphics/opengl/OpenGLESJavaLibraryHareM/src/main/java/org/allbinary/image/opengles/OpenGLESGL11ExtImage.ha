@@ -45,7 +45,7 @@ fn OpenGLESGL11ExtImage__new_3(p_image: i64, p_bitmapFactory: i64, p_textureFact
 	};
 	return this;
 };
-fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChangeEvent: i64) i64 = {
+fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: i64, p_displayChangeEvent: i64) i64 = {
 	let l_displayChangeEvent: i64 = p_displayChangeEvent;
 	for (true) {
 		jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"));
@@ -71,7 +71,7 @@ fn OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: i64, p_displayChange
 	};
 	return 0;
 };
-fn OpenGLESGL11ExtImage__m_set_1__pO(this: i64, p_gl: i64) i64 = {
+fn OpenGLESGL11ExtImage__m_set_1__pO__xGL(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
 	if ((jexc != 0)) {
@@ -98,7 +98,7 @@ fn OpenGLESGL11ExtImage__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 	};
 	return 0;
 };
-fn OpenGLESGL11ExtImage__m_draw_4__pOIII(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
+fn OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this: i64, p_gl: i64, p_x: i64, p_y: i64, p_z: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;

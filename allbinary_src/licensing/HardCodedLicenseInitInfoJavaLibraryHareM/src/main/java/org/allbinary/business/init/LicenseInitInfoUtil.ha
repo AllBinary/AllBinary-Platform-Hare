@@ -65,7 +65,7 @@ fn LicenseInitInfoUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn LicenseInitInfoUtil__m_write_1__pO(this: i64, p_initData: i64) i64 = {
+fn LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this: i64, p_initData: i64) i64 = {
 	let l_initData: i64 = p_initData;
 	return 0;
 };

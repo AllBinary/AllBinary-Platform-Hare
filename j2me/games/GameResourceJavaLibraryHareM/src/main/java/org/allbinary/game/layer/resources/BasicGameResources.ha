@@ -53,7 +53,7 @@ fn BasicGameResources__new_0() i64 = {
 	};
 	return this;
 };
-fn BasicGameResources__m_init_2__pSA(this: i64, p_ROOT: i64, p_SIZE: i64) i64 = {
+fn BasicGameResources__m_init_2__pSA__xString_StringA(this: i64, p_ROOT: i64, p_SIZE: i64) i64 = {
 	let l_ROOT: i64 = p_ROOT;
 	let l_SIZE: i64 = p_SIZE;
 	for (true) {

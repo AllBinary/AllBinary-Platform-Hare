@@ -99,23 +99,23 @@ fn TouchButtonsMappingPaintable__m_createPaintableTable_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((l_totalColumns - 1));
-		let jfirst_N70404: bool = true;
+		let jfirst_N69144: bool = true;
 		for (true) {
-			if ((!jfirst_N70404)) {
+			if ((!jfirst_N69144)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N70404 = false;
+			jfirst_N69144 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
 			{
 				let l_rowIndex: i64 = ji((l_totalRows - 1));
-				let jfirst_N70412: bool = true;
+				let jfirst_N69152: bool = true;
 				for (true) {
-					if ((!jfirst_N70412)) {
+					if ((!jfirst_N69152)) {
 						l_rowIndex = ji((l_rowIndex - 1));
 					};
-					jfirst_N70412 = false;
+					jfirst_N69152 = false;
 					if ((!jt(jb((l_rowIndex >= 0))))) {
 						break;
 					};
@@ -135,7 +135,7 @@ fn TouchButtonsMappingPaintable__m_createPaintableTable_0(this: i64) i64 = {
 	};
 	return l_paintableTable;
 };
-fn TouchButtonsMappingPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
+fn TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_totalColumns: i64 = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
 	if ((jexc != 0)) {
@@ -147,23 +147,23 @@ fn TouchButtonsMappingPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 =
 	};
 	{
 		let l_index: i64 = ji((l_totalColumns - 1));
-		let jfirst_N70909: bool = true;
+		let jfirst_N69649: bool = true;
 		for (true) {
-			if ((!jfirst_N70909)) {
+			if ((!jfirst_N69649)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N70909 = false;
+			jfirst_N69649 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
 			{
 				let l_rowIndex: i64 = ji((l_totalRows - 1));
-				let jfirst_N70917: bool = true;
+				let jfirst_N69657: bool = true;
 				for (true) {
-					if ((!jfirst_N70917)) {
+					if ((!jfirst_N69657)) {
 						l_rowIndex = ji((l_rowIndex - 1));
 					};
-					jfirst_N70917 = false;
+					jfirst_N69657 = false;
 					if ((!jt(jb((l_rowIndex >= 0))))) {
 						break;
 					};

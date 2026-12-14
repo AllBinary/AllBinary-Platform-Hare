@@ -48,7 +48,7 @@ fn ScreenListenerHandler__s_getInstance_0() i64 = {
 	ScreenListenerHandler__clinit();
 	return ScreenListenerHandler__sget_instance();
 };
-fn ScreenListenerHandler__m_setListener_1__pO(this: i64, p_screenListenerInterface: i64) i64 = {
+fn ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this: i64, p_screenListenerInterface: i64) i64 = {
 	let l_screenListenerInterface: i64 = p_screenListenerInterface;
 	ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
 	return 0;

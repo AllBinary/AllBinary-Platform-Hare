@@ -130,7 +130,7 @@ fn ClientInformation__m_toHashtable_0(this: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+	jm_put_2__hSU__xString_String(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -160,7 +160,7 @@ fn ClientInformation__m_isSameId_1__pS(this: i64, p_alicenseId: i64) i64 = {
 		return 0;
 	};
 };
-fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i64) i64 = {
+fn ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_size: i64 = ji((jm_size_0(l_list) - 1));
 	if ((jexc != 0)) {
@@ -175,12 +175,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i
 	};
 	{
 		let l_index: i64 = l_size;
-		let jfirst_N89949: bool = true;
+		let jfirst_N88327: bool = true;
 		for (true) {
-			if ((!jfirst_N89949)) {
+			if ((!jfirst_N88327)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N89949 = false;
+			jfirst_N88327 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -190,12 +190,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i
 			};
 			{
 				let l_index2: i64 = l_currentSize;
-				let jfirst_N90031: bool = true;
+				let jfirst_N88409: bool = true;
 				for (true) {
-					if ((!jfirst_N90031)) {
+					if ((!jfirst_N88409)) {
 						l_index2 = ji((l_index2 - 1));
 					};
-					jfirst_N90031 = false;
+					jfirst_N88409 = false;
 					if ((!jt(jb((l_index2 >= 0))))) {
 						break;
 					};
@@ -226,7 +226,7 @@ fn ClientInformation__m_setHardSale_1__pZ(this: i64, p_hardSale: i64) i64 = {
 fn ClientInformation__m_isHardSale_0(this: i64) i64 = {
 	return ClientInformation__uget_hardSale(this);
 };
-fn ClientInformation__m_setOperatingSystemInterface_1__pO(this: i64, p_operatingSystemInterface: i64) i64 = {
+fn ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this: i64, p_operatingSystemInterface: i64) i64 = {
 	let l_operatingSystemInterface: i64 = p_operatingSystemInterface;
 	ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface);
 	return 0;
@@ -236,7 +236,7 @@ fn ClientInformation__m_setLicenseId_1__pS(this: i64, p_licenseId: i64) i64 = {
 	ClientInformation__uset_licenseId(this, l_licenseId);
 	return 0;
 };
-fn ClientInformation__m_setLicenseServers_1__pO(this: i64, p_licenseServers: i64) i64 = {
+fn ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this: i64, p_licenseServers: i64) i64 = {
 	let l_licenseServers: i64 = p_licenseServers;
 	ClientInformation__uset_licenseServers(this, l_licenseServers);
 	return 0;

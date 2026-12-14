@@ -44,7 +44,7 @@ fn VectorAnimationUtil__new_0() i64 = {
 	};
 	return this;
 };
-fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this: i64, p_vector: i64, p_pointsPerFrame: i64) i64 = {
+fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this: i64, p_vector: i64, p_pointsPerFrame: i64) i64 = {
 	let l_vector: i64 = p_vector;
 	let l_pointsPerFrame: i64 = p_pointsPerFrame;
 	let l_size: i64 = jm_size_0(l_vector);
@@ -59,12 +59,12 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_
 	let l_framePoints: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66680: bool = true;
+		let jfirst_N66393: bool = true;
 		for (true) {
-			if ((!jfirst_N66680)) {
+			if ((!jfirst_N66393)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66680 = false;
+			jfirst_N66393 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -78,12 +78,12 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_
 			};
 			{
 				let l_pointIndex: i64 = 0;
-				let jfirst_N66784: bool = true;
+				let jfirst_N66497: bool = true;
 				for (true) {
-					if ((!jfirst_N66784)) {
+					if ((!jfirst_N66497)) {
 						l_pointIndex = ji((l_pointIndex + 1));
 					};
-					jfirst_N66784 = false;
+					jfirst_N66497 = false;
 					if ((!jt(jb((l_pointIndex < jr_alen(l_framePoints)))))) {
 						break;
 					};
@@ -107,7 +107,7 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_
 	};
 	return l_points;
 };
-fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p_vector: i64) i64 = {
+fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this: i64, p_vector: i64) i64 = {
 	let l_vector: i64 = p_vector;
 	let l_size: i64 = jm_size_0(l_vector);
 	if ((jexc != 0)) {
@@ -121,12 +121,12 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p
 	let l_framePoints: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67376: bool = true;
+		let jfirst_N67089: bool = true;
 		for (true) {
-			if ((!jfirst_N67376)) {
+			if ((!jfirst_N67089)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67376 = false;
+			jfirst_N67089 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -144,12 +144,12 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p
 			};
 			{
 				let l_pointIndex: i64 = 0;
-				let jfirst_N67548: bool = true;
+				let jfirst_N67261: bool = true;
 				for (true) {
-					if ((!jfirst_N67548)) {
+					if ((!jfirst_N67261)) {
 						l_pointIndex = ji((l_pointIndex + 1));
 					};
-					jfirst_N67548 = false;
+					jfirst_N67261 = false;
 					if ((!jt(jb((l_pointIndex < jr_alen(l_framePoints)))))) {
 						break;
 					};
@@ -173,7 +173,7 @@ fn VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: i64, p
 	};
 	return l_points;
 };
-fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: i64, p_list: i64) i64 = {
+fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_points: i64 = jr_newArray2(jm_size_0(l_list), 2);
 	if ((jexc != 0)) {
@@ -185,12 +185,12 @@ fn VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: i64, p
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N68045: bool = true;
+		let jfirst_N67758: bool = true;
 		for (true) {
-			if ((!jfirst_N68045)) {
+			if ((!jfirst_N67758)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N68045 = false;
+			jfirst_N67758 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

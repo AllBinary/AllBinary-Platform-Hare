@@ -76,12 +76,12 @@ fn ResourceLoadingLevelFactory__m_getLevelString_1__pI(this: i64, p_level: i64) 
 	let l_level: i64 = p_level;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N66737: bool = true;
+		let jfirst_N66345: bool = true;
 		for (true) {
-			if ((!jfirst_N66737)) {
+			if ((!jfirst_N66345)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N66737 = false;
+			jfirst_N66345 = false;
 			if ((!jt(jb((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this))))))) {
 				break;
 			};
