@@ -81,12 +81,12 @@ fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allb
 	let l_next: i64 = ji((0 - l_halfWidth));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N74354: bool = true;
+		let jfirst_N74369: bool = true;
 		for (true) {
-			if ((!jfirst_N74354)) {
+			if ((!jfirst_N74369)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N74354 = false;
+			jfirst_N74369 = false;
 			if ((!jt(jb((l_index < StraightMultiProjectileWeaponPart__uget_total(this)))))) {
 				break;
 			};
@@ -100,7 +100,7 @@ fn StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: i64, p_allb
 				break;
 			};
 			l_beamY = ji((0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this)))))));
-			l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+			l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
 			if ((jexc != 0)) {
 				break;
 			};

@@ -60,7 +60,7 @@ fn HighScores__m_getTotal_0(this: i64) i64 = {
 };
 fn HighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i64 = {
 	let l_newHighScore: i64 = p_newHighScore;
-	jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+	jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
 	if ((jexc != 0)) {
 		return 0;
 	};

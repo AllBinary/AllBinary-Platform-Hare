@@ -108,7 +108,7 @@ fn GameGraphicsResourceUtil__m_getString_0(this: i64) i64 = {
 	} else if (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)))) {
 		l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
 	};
-	return jm_getStringForFeature_1__hO(this, l_graphicsFeature);
+	return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
 };
 fn GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: i64, p_graphicsFeature: i64) i64 = {
 	let l_graphicsFeature: i64 = p_graphicsFeature;

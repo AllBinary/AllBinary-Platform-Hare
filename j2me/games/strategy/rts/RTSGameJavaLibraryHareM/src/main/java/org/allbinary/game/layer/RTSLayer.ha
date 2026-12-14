@@ -223,7 +223,7 @@ fn RTSLayer__new_16(p_remoteInfo: i64, p_groupInterface: i64, p_rootName: i64, p
 };
 fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) i64 = {
 	let l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
-	MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+	MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -240,11 +240,11 @@ fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLaye
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer);
+	jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+	jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -252,7 +252,7 @@ fn RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLaye
 };
 fn RTSLayer__m_updateWaypointBehavior_1__pO(this: i64, p_geographicMapInterface: i64) i64 = {
 	let l_geographicMapInterface: i64 = p_geographicMapInterface;
-	jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
+	jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -260,7 +260,7 @@ fn RTSLayer__m_updateWaypointBehavior_1__pO(this: i64, p_geographicMapInterface:
 };
 fn RTSLayer__m_construct_1__pO(this: i64, p_rtsPlayerLayerInterface: i64) i64 = {
 	let l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
-	jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this);
+	jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -320,7 +320,7 @@ fn RTSLayer__m_processTick_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = 
 	let l_allBinaryLayerManager: i64 = p_allBinaryLayerManager;
 	for (true) {
 		if (jt(jm_isCompleted_0(this))) {
-			jm_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+			jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -362,7 +362,7 @@ fn RTSLayer__m_onMovementFound_1__pO(this: i64, p_trackingEvent: i64) i64 = {
 };
 fn RTSLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	MultiPlayerGameLayer__m_paintFirst_1__hO(this, l_graphics);
+	MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -378,7 +378,7 @@ fn RTSLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paintXY_3__hOII(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
+	jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, l_viewX, l_viewY);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -476,7 +476,7 @@ fn RTSLayer__m_setAnimationInterface_1__pO(this: i64, p_animationInterface: i64)
 };
 fn RTSLayer__m_setTarget_1__pO(this: i64, p_targetGameLayer: i64) i64 = {
 	let l_targetGameLayer: i64 = p_targetGameLayer;
-	let l_anotherTargetDistance: i64 = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
+	let l_anotherTargetDistance: i64 = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -484,7 +484,7 @@ fn RTSLayer__m_setTarget_1__pO(this: i64, p_targetGameLayer: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
+	jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -90,7 +90,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: i64, p_gl: i64, p_filename
 				if ((jexc != 0)) {
 					break;
 				};
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -104,7 +104,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: i64, p_gl: i64, p_filename
 				if ((jexc != 0)) {
 					break;
 				};
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1));
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d1));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -118,7 +118,7 @@ fn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: i64, p_gl: i64, p_filename
 				if ((jexc != 0)) {
 					break;
 				};
-				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2));
+				TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image_d2));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -180,12 +180,12 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N81788: bool = true;
+		let jfirst_N81920: bool = true;
 		for (true) {
-			if ((!jfirst_N81788)) {
+			if ((!jfirst_N81920)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N81788 = false;
+			jfirst_N81920 = false;
 			if ((!jt(jb((l_index < jr_alen(l_pixels)))))) {
 				break;
 			};
@@ -200,12 +200,12 @@ fn TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: i64) i64 = {
 	};
 	{
 		let l_row: i64 = 0;
-		let jfirst_N81903: bool = true;
+		let jfirst_N82035: bool = true;
 		for (true) {
-			if ((!jfirst_N81903)) {
+			if ((!jfirst_N82035)) {
 				l_row = ji((l_row + 1));
 			};
-			jfirst_N81903 = false;
+			jfirst_N82035 = false;
 			if ((!jt(jb((l_row < l_height))))) {
 				break;
 			};
@@ -263,12 +263,12 @@ fn TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: i64, p_filename: i64, p_cellS
 	let l_y: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N82923: bool = true;
+		let jfirst_N83055: bool = true;
 		for (true) {
-			if ((!jfirst_N82923)) {
+			if ((!jfirst_N83055)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N82923 = false;
+			jfirst_N83055 = false;
 			if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
 				break;
 			};
@@ -336,12 +336,12 @@ fn TrueTypeFontUtil__m_getFontWidths_2__pSI(this: i64, p_filename: i64, p_fontSi
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N84071: bool = true;
+		let jfirst_N84203: bool = true;
 		for (true) {
-			if ((!jfirst_N84071)) {
+			if ((!jfirst_N84203)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N84071 = false;
+			jfirst_N84203 = false;
 			if ((!jt(jb((l_index < TrueTypeFontUtil__uget_size(this)))))) {
 				break;
 			};

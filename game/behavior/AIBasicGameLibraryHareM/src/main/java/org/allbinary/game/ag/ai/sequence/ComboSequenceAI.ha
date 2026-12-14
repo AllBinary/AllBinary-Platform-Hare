@@ -41,12 +41,12 @@ fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i
 	let l_size: i64 = jr_alen(l_artificialIntelligenceInterfaceArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70244: bool = true;
+		let jfirst_N70259: bool = true;
 		for (true) {
-			if ((!jfirst_N70244)) {
+			if ((!jfirst_N70259)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70244 = false;
+			jfirst_N70259 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -54,7 +54,7 @@ fn ComboSequenceAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i
 			if ((jexc != 0)) {
 				break;
 			};
-			SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+			SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
 			if ((jexc != 0)) {
 				break;
 			};

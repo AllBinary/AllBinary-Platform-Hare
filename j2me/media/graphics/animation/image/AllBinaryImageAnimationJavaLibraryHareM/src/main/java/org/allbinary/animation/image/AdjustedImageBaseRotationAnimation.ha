@@ -51,7 +51,7 @@ fn AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII(this: i64, p_graphics: 
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	ImageBaseRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this))));
+	ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this))));
 	if ((jexc != 0)) {
 		return 0;
 	};

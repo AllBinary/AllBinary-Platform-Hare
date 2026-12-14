@@ -70,7 +70,7 @@ fn WaypointPathRunnableBase__m_setPriority_0(this: i64) i64 = {
 	let l_pathFindingLayer: i64 = WaypointPathRunnableBase__uget_pathFindingLayer(this);
 	let l_targetLayer: i64 = WaypointPathRunnableBase__uget_targetPathFindingLayer(this);
 	if (jt(jb((l_targetLayer != 0)))) {
-		let l_distance: i64 = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
+		let l_distance: i64 = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
 		if ((jexc != 0)) {
 			return 0;
 		};

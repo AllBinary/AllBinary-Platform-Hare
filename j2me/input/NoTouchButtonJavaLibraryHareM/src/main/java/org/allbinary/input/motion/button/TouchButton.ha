@@ -64,7 +64,7 @@ fn TouchButton__new_6(p_touchButtonInput: i64, p_animationInterface: i64, p_rawR
 };
 fn TouchButton__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
+	jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

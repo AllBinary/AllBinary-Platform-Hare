@@ -75,7 +75,7 @@ fn ImageCopyUtil__new_0() i64 = {
 };
 fn ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
-	return jm_createImage_1__hO(this, l_originalImage);
+	return jm_createImage_1__hO__xImage(this, l_originalImage);
 };
 fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 = {
 	let l_originalImage: i64 = p_originalImage;
@@ -91,7 +91,7 @@ fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 = {
 		return 0;
 	};
 	if (jt(jm_isMutable_0(l_image))) {
-		jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
+		jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this));
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -148,7 +148,7 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
+		jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this));
 		if ((jexc != 0)) {
 			return 0;
 		};

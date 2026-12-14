@@ -81,7 +81,7 @@ fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+	jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -89,7 +89,7 @@ fn CompositeGroup__m_add_1__pO(this: i64, p_groupInterface: i64) i64 = {
 };
 fn CompositeGroup__m_isInGroup_1__pO(this: i64, p_groupInterface: i64) i64 = {
 	let l_groupInterface: i64 = p_groupInterface;
-	if (jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface))) {
+	if (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface))) {
 		return 1;
 	} else {
 		return 0;

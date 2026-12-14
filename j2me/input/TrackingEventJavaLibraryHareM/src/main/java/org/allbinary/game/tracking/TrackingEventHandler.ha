@@ -48,7 +48,7 @@ fn TrackingEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_event
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_trackingEventListenerInterface: i64 = l_eventListenerInterface;
-	jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject);
+	jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

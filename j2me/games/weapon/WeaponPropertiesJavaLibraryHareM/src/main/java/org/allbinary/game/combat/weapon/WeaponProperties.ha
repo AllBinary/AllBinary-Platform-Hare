@@ -119,7 +119,7 @@ fn WeaponProperties__init_5(this: i64, p_reloadTime: i64, p_targetingTime: i64, 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed));
+	jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed));
 	if ((jexc != 0)) {
 		return 0;
 	};

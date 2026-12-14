@@ -40,7 +40,7 @@ fn GameAdState__m_onVirtualKeyboardEvent_1__pO(this: i64, p_virtualKeyboardEvent
 };
 fn GameAdState__m_onEvent_1__pO(this: i64, p_eventObject: i64) i64 = {
 	let l_eventObject: i64 = p_eventObject;
-	GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
+	GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

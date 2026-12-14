@@ -33,7 +33,7 @@ fn GameInputMapping__init_2(this: i64, p_name: i64, p_gameKey: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setGameKey_1__hO(this, l_gameKey);
+	jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -65,12 +65,12 @@ fn OpenGLImageCache__m_update_1__pO(this: i64, p_gl: i64) i64 = {
 	{
 		{
 			let l_index: i64 = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1));
-			let jfirst_N77471: bool = true;
+			let jfirst_N77576: bool = true;
 			for (true) {
-				if ((!jfirst_N77471)) {
+				if ((!jfirst_N77576)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N77471 = false;
+				jfirst_N77576 = false;
 				if ((!jt(jb((l_index >= 0))))) {
 					break;
 				};
@@ -79,7 +79,7 @@ fn OpenGLImageCache__m_update_1__pO(this: i64, p_gl: i64) i64 = {
 					break;
 				};
 				if (jt(jb((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE())))) {
-					jm_set_1__hO(l_openGLESImage, l_gl);
+					jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
 					if ((jexc != 0)) {
 						break;
 					};
@@ -109,13 +109,13 @@ fn OpenGLImageCache__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_image: i64 = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
+	let l_image: i64 = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	{
 		if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-			jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+			jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -126,17 +126,17 @@ fn OpenGLImageCache__m_createImage_3__pSII(this: i64, p_caller: i64, p_width: i6
 fn OpenGLImageCache__m_createImageFromInputStream_2__pOO(this: i64, p_key: i64, p_inputStream: i64) i64 = {
 	let l_key: i64 = p_key;
 	let l_inputStream: i64 = p_inputStream;
-	let l_cachedImage: i64 = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key);
+	let l_cachedImage: i64 = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_image: i64 = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
+	let l_image: i64 = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	{
 		if (jt(jb((l_image != NullImage__sget_NULL_IMAGE())))) {
-			jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+			jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -151,18 +151,18 @@ fn OpenGLImageCache__m_init_1__pO(this: i64, p_image: i64) i64 = {
 	let l_image: i64 = p_image;
 	for (true) {
 		{
-			if (jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image))) {
+			if (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image))) {
 				jthrow(RuntimeException__new_0());
 				if ((jexc != 0)) {
 					break;
 				};
 			};
-			jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+			jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
 			if ((jexc != 0)) {
 				break;
 			};
 		};
-		jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image);
+		jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image);
 		if ((jexc != 0)) {
 			break;
 		};

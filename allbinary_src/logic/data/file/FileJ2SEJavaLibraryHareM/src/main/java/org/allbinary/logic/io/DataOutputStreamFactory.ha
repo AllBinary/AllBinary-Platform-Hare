@@ -45,7 +45,7 @@ fn DataOutputStreamFactory__s_getInstance_0() i64 = {
 };
 fn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this: i64, p_file: i64) i64 = {
 	let l_file: i64 = p_file;
-	let l_idFileOutputStream: i64 = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+	let l_idFileOutputStream: i64 = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
 	if ((jexc != 0)) {
 		return 0;
 	};

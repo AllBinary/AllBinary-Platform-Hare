@@ -46,6 +46,6 @@ fn RTSGameLayerPositionFinder__new_0() i64 = {
 };
 fn RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: i64, p_geographicMapCellPosition: i64) i64 = {
 	let l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-	return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+	return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
 };
 

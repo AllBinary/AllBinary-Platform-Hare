@@ -80,7 +80,7 @@ fn GLUtil__m_makeFloatBuffer3_3__pDDD(this: i64, p_p_a: i64, p_p_b: i64, p_p_c: 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_position_2__hOI(this, l_buffer, 0);
+	jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -119,7 +119,7 @@ fn GLUtil__m_makeFloatBuffer4_4__pDDDD(this: i64, p_p_a: i64, p_p_b: i64, p_p_c:
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_position_2__hOI(this, l_buffer, 0);
+	jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -155,7 +155,7 @@ fn GLUtil__m_makeFloatBuffer_1__pO(this: i64, p_byteBuffer: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_position_2__hOI(this, l_buffer, 0);
+	jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};

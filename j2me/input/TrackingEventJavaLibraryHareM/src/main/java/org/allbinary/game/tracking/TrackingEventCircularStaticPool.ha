@@ -49,7 +49,7 @@ fn TrackingEventCircularStaticPool__s_getInstance_0() i64 = {
 	return TrackingEventCircularStaticPool__sget_instance();
 };
 fn TrackingEventCircularStaticPool__m_init_0(this: i64) i64 = {
-	jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+	jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -61,7 +61,7 @@ fn TrackingEventCircularStaticPool__m_getNextInstance_1__pO(this: i64, p_layerIn
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+	jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

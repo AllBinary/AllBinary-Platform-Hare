@@ -77,12 +77,12 @@ fn Sounds__m_init_0(this: i64) i64 = {
 	};
 	{
 		let l_i: i64 = 0;
-		let jfirst_N82500: bool = true;
+		let jfirst_N82586: bool = true;
 		for (true) {
-			if ((!jfirst_N82500)) {
+			if ((!jfirst_N82586)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N82500 = false;
+			jfirst_N82586 = false;
 			if ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray)))))) {
 				break;
 			};
@@ -163,12 +163,12 @@ fn Sounds__m_stopAll_0(this: i64) i64 = {
 	let l_player: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N83457: bool = true;
+		let jfirst_N83543: bool = true;
 		for (true) {
-			if ((!jfirst_N83457)) {
+			if ((!jfirst_N83543)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N83457 = false;
+			jfirst_N83543 = false;
 			if ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray)))))) {
 				break;
 			};
@@ -211,12 +211,12 @@ fn Sounds__m_closeAll_0(this: i64) i64 = {
 	let l_player: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N83962: bool = true;
+		let jfirst_N84048: bool = true;
 		for (true) {
-			if ((!jfirst_N83962)) {
+			if ((!jfirst_N84048)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N83962 = false;
+			jfirst_N84048 = false;
 			if ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray)))))) {
 				break;
 			};

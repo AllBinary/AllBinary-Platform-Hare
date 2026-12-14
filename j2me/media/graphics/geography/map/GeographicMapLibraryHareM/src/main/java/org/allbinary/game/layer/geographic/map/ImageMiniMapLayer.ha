@@ -61,7 +61,7 @@ fn ImageMiniMapLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paintDots_1__hO(this, l_graphics);
+	jm_paintDots_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

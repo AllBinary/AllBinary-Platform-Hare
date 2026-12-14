@@ -65,7 +65,7 @@ fn MotionGestureConfiguration__new_0() i64 = {
 fn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: i64, p_list: i64, p_commandAction: i64) i64 = {
 	let l_list: i64 = p_list;
 	let l_commandAction: i64 = p_commandAction;
-	jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+	jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
 	if ((jexc != 0)) {
 		return 0;
 	};

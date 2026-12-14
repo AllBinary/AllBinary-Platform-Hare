@@ -96,7 +96,7 @@ fn ImageArraySpecialAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x
 		return 0;
 	};
 	l_y = 5;
-	ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+	ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};

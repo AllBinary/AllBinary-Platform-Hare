@@ -76,12 +76,12 @@ fn BasicRandomAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64
 			let l_likelyhoodIntegerKeyArray: i64 = 0;
 			{
 				let l_index: i64 = 0;
-				let jfirst_N78216: bool = true;
+				let jfirst_N78309: bool = true;
 				for (true) {
-					if ((!jfirst_N78216)) {
+					if ((!jfirst_N78309)) {
 						l_index = ji((l_index + 1));
 					};
-					jfirst_N78216 = false;
+					jfirst_N78309 = false;
 					if ((!jt(jb((l_index < l_size))))) {
 						break;
 					};

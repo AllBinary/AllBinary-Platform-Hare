@@ -38,23 +38,23 @@ fn AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: i64, p_l
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N67621: bool = true;
+		let jfirst_N67648: bool = true;
 		for (true) {
-			if ((!jfirst_N67621)) {
+			if ((!jfirst_N67648)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N67621 = false;
+			jfirst_N67648 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N67629: bool = true;
+				let jfirst_N67656: bool = true;
 				for (true) {
-					if ((!jfirst_N67629)) {
+					if ((!jfirst_N67656)) {
 						l_index2 = ji((l_index2 + 7));
 					};
-					jfirst_N67629 = false;
+					jfirst_N67656 = false;
 					if ((!jt(jb((l_index2 < l_size2))))) {
 						break;
 					};

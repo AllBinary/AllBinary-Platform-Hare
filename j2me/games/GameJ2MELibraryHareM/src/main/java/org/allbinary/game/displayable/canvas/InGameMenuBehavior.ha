@@ -46,7 +46,7 @@ fn InGameMenuBehavior__s_getInstance_0() i64 = {
 fn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: i64, p_allBinaryGameCanvas: i64, p_displayChangeEvent: i64) i64 = {
 	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
 	let l_displayChangeEvent: i64 = p_displayChangeEvent;
-	jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+	jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -54,7 +54,7 @@ fn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: i64, p_allBinaryGameC
 };
 fn InGameMenuBehavior__m_initSpecialPaint_1__pO(this: i64, p_allBinaryGameCanvas: i64) i64 = {
 	let l_allBinaryGameCanvas: i64 = p_allBinaryGameCanvas;
-	jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+	jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
 	if ((jexc != 0)) {
 		return 0;
 	};

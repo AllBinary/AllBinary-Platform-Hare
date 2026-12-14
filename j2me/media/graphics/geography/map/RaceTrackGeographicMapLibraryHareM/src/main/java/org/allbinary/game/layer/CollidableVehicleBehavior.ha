@@ -42,23 +42,23 @@ fn CollidableVehicleBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_c
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_collisionType: i64 = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+	let l_collisionType: i64 = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	if (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))))) {
 		let l_collidableDestroyableDamageableLayer: i64 = (l_ownerLayer);
-		jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+		jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
 		if ((jexc != 0)) {
 			return 0;
 		};
 	} else if (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))))) {
-		CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+		CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
 		if ((jexc != 0)) {
 			return 0;
 		};
 	} else {
-		jm_collideVehicle_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+		jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -120,11 +120,11 @@ fn CollidableVehicleBehavior__m_collideVehicle_2__pOO(this: i64, p_ownerLayer: i
 	} else {
 		jexc;
 	};
-	jm_collideFriction_1__hO(this, l_ownerVehicleLayerInterface);
+	jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_ownerVehicleLayerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_collideFriction_1__hO(this, l_vehiclePropertiesCompositeInterface);
+	jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_vehiclePropertiesCompositeInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

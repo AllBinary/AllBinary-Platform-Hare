@@ -48,23 +48,23 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64, p_hashta
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71220: bool = true;
+		let jfirst_N71278: bool = true;
 		for (true) {
-			if ((!jfirst_N71220)) {
+			if ((!jfirst_N71278)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71220 = false;
+			jfirst_N71278 = false;
 			if ((!jt(jb((l_index < jr_alen(l_integerArray)))))) {
 				break;
 			};
-			let l_integerCanBeNull: i64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+			let l_integerCanBeNull: i64 = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
 			if ((jexc != 0)) {
 				break;
 			};
 			if (jt(jb((l_integerCanBeNull == 0)))) {
 				break;
 			};
-			jm_add_1__hO(l_list, l_integerCanBeNull);
+			jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -123,12 +123,12 @@ fn NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: i64, p_hashta
 	};
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N71984: bool = true;
+		let jfirst_N72042: bool = true;
 		for (true) {
-			if ((!jfirst_N71984)) {
+			if ((!jfirst_N72042)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N71984 = false;
+			jfirst_N72042 = false;
 			if ((!jt(jb((l_index_d1 < jr_alen(l_numberOnSameTeam)))))) {
 				break;
 			};

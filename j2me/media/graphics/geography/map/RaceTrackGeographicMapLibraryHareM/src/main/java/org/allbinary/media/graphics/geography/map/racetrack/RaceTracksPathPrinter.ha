@@ -81,7 +81,7 @@ fn RaceTracksPathPrinter__m_printPaths_1__pO(this: i64, p_list: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+			jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index));
 			if ((jexc != 0)) {
 				break;
 			};

@@ -87,7 +87,7 @@ fn TsUtil__m_equalIgnoreCase_2__pSS(this: i64, p_a: i64, p_b: i64) i64 = {
 fn TsUtil__m_equalsNotstring_2__pOO(this: i64, p_anyType: i64, p_object2: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_object2: i64 = p_object2;
-	return jm_equals_1__hO(l_anyType, l_object2);
+	return jm_equals_1__hO__xAny(l_anyType, l_object2);
 };
 fn TsUtil__m_toNumberFromChar_1__pC(this: i64, p_value: i64) i64 = {
 	let l_value: i64 = p_value;

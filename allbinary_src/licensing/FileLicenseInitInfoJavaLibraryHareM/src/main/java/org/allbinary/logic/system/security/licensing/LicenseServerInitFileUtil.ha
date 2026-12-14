@@ -142,14 +142,14 @@ fn LicenseServerInitFileUtil__m_write_0(this: i64) i64 = {
 		};
 	};
 	{
-		let jsave_N71670: i64 = jexc;
+		let jsave_N72461: i64 = jexc;
 		jexc = 0;
-		jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+		jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
 		if ((jexc != 0)) {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N71670;
+			jexc = jsave_N72461;
 		};
 	};
 	if ((jexc != 0)) {

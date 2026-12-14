@@ -68,7 +68,7 @@ fn RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(this: i64) i64 = {
 };
 fn RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
 	let l_layerInterfaceFactoryInterface: i64 = p_layerInterfaceFactoryInterface;
-	jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+	jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

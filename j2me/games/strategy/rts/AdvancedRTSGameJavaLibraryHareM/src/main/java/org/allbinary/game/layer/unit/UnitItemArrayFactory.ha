@@ -65,7 +65,7 @@ fn UnitItemArrayFactory__m_createFlagItem_2__pOO(this: i64, p_flagResources: i64
 			return 0;
 		};
 	};
-	return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
+	return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface);
 };
 fn UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: i64, p_flagResources: i64, p_name: i64, p_layerInterfaceFactoryInterface: i64) i64 = {
 	let l_flagResources: i64 = p_flagResources;
@@ -95,12 +95,12 @@ fn UnitItemArrayFactory__m_indexOf_1__pO(this: i64, p_basicGameResources: i64) i
 	let l_basicGameResources: i64 = p_basicGameResources;
 	{
 		let l_index: i64 = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1));
-		let jfirst_N78789: bool = true;
+		let jfirst_N79033: bool = true;
 		for (true) {
-			if ((!jfirst_N78789)) {
+			if ((!jfirst_N79033)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N78789 = false;
+			jfirst_N79033 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

@@ -45,7 +45,7 @@ fn TechRTSFormInput__new_1(p_groupInterface: i64) i64 = {
 };
 fn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) i64 = {
 	let l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
-	RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+	RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -66,7 +66,7 @@ fn TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: i64, p_associatedRtsL
 	let l_layerManager: i64 = p_layerManager;
 	let l_item: i64 = p_item;
 	let l_itemIndex: i64 = p_itemIndex;
-	RTSFormInput__m_process_1__hO(this, l_layerManager);
+	RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
 	if ((jexc != 0)) {
 		return 0;
 	};

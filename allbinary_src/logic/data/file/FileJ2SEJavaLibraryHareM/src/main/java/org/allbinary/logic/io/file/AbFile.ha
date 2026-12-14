@@ -145,18 +145,18 @@ fn AbFile__m_list_0(this: i64) i64 = {
 };
 fn AbFile__m_listWithFilter_1__pO(this: i64, p_filter: i64) i64 = {
 	let l_filter: i64 = p_filter;
-	return jm_list_1__hO(AbFile__uget_file(this), l_filter);
+	return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
 };
 fn AbFile__m_listFiles_0(this: i64) i64 = {
 	return jm_listFiles_0(AbFile__uget_file(this));
 };
 fn AbFile__m_listFilesFileNameFilter_1__pO(this: i64, p_filter: i64) i64 = {
 	let l_filter: i64 = p_filter;
-	return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+	return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
 };
 fn AbFile__m_listFilesFileFilter_1__pO(this: i64, p_filter: i64) i64 = {
 	let l_filter: i64 = p_filter;
-	return jm_listFiles_1__hO(AbFile__uget_file(this), l_filter);
+	return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
 };
 fn AbFile__m_mkdir_0(this: i64) i64 = {
 	return jm_mkdir_0(AbFile__uget_file(this));
@@ -216,7 +216,7 @@ fn AbFile__m_getUsableSpace_0(this: i64) i64 = {
 };
 fn AbFile__m_compareTo_1__pO(this: i64, p_pathname: i64) i64 = {
 	let l_pathname: i64 = p_pathname;
-	return jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname);
+	return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
 };
 fn AbFile__m_equals_1__pO(this: i64, p_obj: i64) i64 = {
 	let l_obj: i64 = p_obj;

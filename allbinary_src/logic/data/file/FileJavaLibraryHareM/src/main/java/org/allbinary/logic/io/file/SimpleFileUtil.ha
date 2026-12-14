@@ -108,7 +108,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream:
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+		jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -117,7 +117,7 @@ fn SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: i64, p_inputStream:
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
 		jexc = 0;
-		jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+		jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -175,12 +175,12 @@ fn SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: i64, p_stringArr
 	let l_size: i64 = jr_alen(l_stringArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71858: bool = true;
+		let jfirst_N73413: bool = true;
 		for (true) {
-			if ((!jfirst_N71858)) {
+			if ((!jfirst_N73413)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71858 = false;
+			jfirst_N73413 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

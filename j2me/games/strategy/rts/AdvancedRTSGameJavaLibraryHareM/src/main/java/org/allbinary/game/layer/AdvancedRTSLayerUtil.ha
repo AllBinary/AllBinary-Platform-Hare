@@ -45,7 +45,7 @@ fn AdvancedRTSLayerUtil__s_getInstance_0() i64 = {
 };
 fn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this: i64, p_baseRaceTrackGeographicMap: i64) i64 = {
 	let l_baseRaceTrackGeographicMap: i64 = p_baseRaceTrackGeographicMap;
-	let l_hashtable: i64 = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
+	let l_hashtable: i64 = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -43,7 +43,7 @@ fn PreGameLockablePaintable__m_paint_4__pOIII(this: i64, p_graphics: i64, p_curr
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
 	if (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this)))))))) {
-		jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)));
+		jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)));
 		if ((jexc != 0)) {
 			return 0;
 		};

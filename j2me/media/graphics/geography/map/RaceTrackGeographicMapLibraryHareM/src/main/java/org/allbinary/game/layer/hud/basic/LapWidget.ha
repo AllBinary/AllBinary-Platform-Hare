@@ -81,7 +81,7 @@ fn LapWidget__m_update_1__pO(this: i64, p_lapInfo: i64) i64 = {
 };
 fn LapWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
+	BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

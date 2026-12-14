@@ -100,14 +100,14 @@ fn ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: i64, p_originalSwtImage: i
 	let l_newSwtImage: i64 = p_newSwtImage;
 	let l_gc: i64 = p_gc;
 	let l_totalAngle: i64 = p_totalAngle;
-	return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+	return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
 };
 fn ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: i64, p_bufferedImage: i64, p_newSwtImage: i64, p_gc: i64, p_totalAngle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
 	let l_newSwtImage: i64 = p_newSwtImage;
 	let l_gc: i64 = p_gc;
 	let l_totalAngle: i64 = p_totalAngle;
-	return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+	return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
 };
 fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: i64, p_numberOfFrames: i64, p_totalAngle: i64) i64 = {
 	let l_bufferedImage: i64 = p_bufferedImage;
@@ -121,17 +121,17 @@ fn ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: i64, p_bufferedImage: 
 	let l_size: i64 = jr_alen(l_bufferedImageArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N76485: bool = true;
+		let jfirst_N76648: bool = true;
 		for (true) {
-			if ((!jfirst_N76485)) {
+			if ((!jfirst_N76648)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N76485 = false;
+			jfirst_N76648 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
 			l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index));
-			jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+			jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -183,12 +183,12 @@ fn ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: i64, p_bufferedImageArr
 	let l_nextBufferedImage: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N77475: bool = true;
+		let jfirst_N77638: bool = true;
 		for (true) {
-			if ((!jfirst_N77475)) {
+			if ((!jfirst_N77638)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N77475 = false;
+			jfirst_N77638 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

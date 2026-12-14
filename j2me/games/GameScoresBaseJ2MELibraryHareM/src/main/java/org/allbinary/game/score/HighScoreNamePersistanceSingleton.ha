@@ -101,7 +101,7 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this: i64, p_abeClientI
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+			jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -118,7 +118,7 @@ fn HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this: i64, p_abeClientI
 };
 fn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
-	return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
+	return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
 };
 fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this: i64, p_abeClientInformation: i64, p_gameInfo: i64, p_deleteId: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
@@ -130,7 +130,7 @@ fn HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this: i64, p_abeClientInf
 		if ((jexc != 0)) {
 			break;
 		};
-		l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+		l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -180,7 +180,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(this: i64, p_abeClientInform
 	for (true) {
 		if (jt(jb((HighScoreNamePersistanceSingleton__uget_name(this) == jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) {
 			let l_LOADING_ID: i64 = jr_str("Loading id: ");
-			l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+			l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -204,7 +204,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(this: i64, p_abeClientInform
 				if ((jexc != 0)) {
 					break;
 				};
-				l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
+				l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
 				if ((jexc != 0)) {
 					break;
 				};
@@ -239,7 +239,7 @@ fn HighScoreNamePersistanceSingleton__m_load_2__pOO(this: i64, p_abeClientInform
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
 		jexc = 0;
-		jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
+		jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -294,7 +294,7 @@ fn HighScoreNamePersistanceSingleton__m_save_3__pOOS(this: i64, p_abeClientInfor
 		if ((jexc != 0)) {
 			break;
 		};
-		l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+		l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
 		if ((jexc != 0)) {
 			break;
 		};

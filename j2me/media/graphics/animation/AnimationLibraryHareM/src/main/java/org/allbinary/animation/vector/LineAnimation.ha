@@ -32,7 +32,7 @@ fn LineAnimation__init_1(this: i64, p_basicColor: i64) i64 = {
 		return 0;
 	};
 	LineAnimation__initFields(this);
-	jm_setBasicColorP_1__hO(this, l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -119,7 +119,7 @@ fn LineAnimation__m_getBasicColorP_0(this: i64) i64 = {
 };
 fn LineAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
-	Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+	Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};

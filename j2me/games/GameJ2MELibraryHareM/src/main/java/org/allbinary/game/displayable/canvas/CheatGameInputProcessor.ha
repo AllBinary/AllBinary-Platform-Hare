@@ -67,12 +67,12 @@ fn CheatGameInputProcessor__m_update_0(this: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N83136: bool = true;
+			let jfirst_N83214: bool = true;
 			for (true) {
-				if ((!jfirst_N83136)) {
+				if ((!jfirst_N83214)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N83136 = false;
+				jfirst_N83214 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -80,7 +80,7 @@ fn CheatGameInputProcessor__m_update_0(this: i64) i64 = {
 				if ((jexc != 0)) {
 					break;
 				};
-				let l_key: i64 = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+				let l_key: i64 = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
 				if ((jexc != 0)) {
 					break;
 				};

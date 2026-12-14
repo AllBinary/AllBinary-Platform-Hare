@@ -66,7 +66,7 @@ fn BasicGameDemoPaintable__m_setState_1__pI(this: i64, p_state: i64) i64 = {
 };
 fn BasicGameDemoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics);
+	jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

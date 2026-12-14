@@ -63,7 +63,7 @@ fn AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: i64, p_image: i
 		} else {
 			let l_scaledWidth: i64 = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))));
 			let l_scaledHeight: i64 = jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))));
-			l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+			l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
 			if ((jexc != 0)) {
 				return 0;
 			};

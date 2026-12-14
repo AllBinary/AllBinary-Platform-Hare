@@ -125,11 +125,11 @@ fn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII(this: i64, p_graphics: i64
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+	ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};

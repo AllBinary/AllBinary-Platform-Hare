@@ -58,7 +58,7 @@ fn LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this: i64, p_geographicM
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+	return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
 };
 fn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: i64, p_geographicMapInterface: i64, p_topLeftGeographicMapCellPosition: i64, p_layerInterface: i64, p_reusableList: i64) i64 = {
 	let l_geographicMapInterface: i64 = p_geographicMapInterface;
@@ -83,6 +83,6 @@ fn LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: i64, p_geographicMapI
 	if (jt(jb((l_rows == 0)))) {
 		l_rows = 1;
 	};
-	return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+	return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
 };
 

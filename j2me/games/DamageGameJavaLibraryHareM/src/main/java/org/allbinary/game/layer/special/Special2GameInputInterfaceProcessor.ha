@@ -33,7 +33,7 @@ fn Special2GameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableL
 fn Special2GameInputInterfaceProcessor__m_processEvent_2__pOO(this: i64, p_allbinaryLayerManager: i64, p_gameKeyEvent: i64) i64 = {
 	let l_allbinaryLayerManager: i64 = p_allbinaryLayerManager;
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
-	jm_special2_2__hOO(Special2GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+	jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special2GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
 	if ((jexc != 0)) {
 		return 0;
 	};

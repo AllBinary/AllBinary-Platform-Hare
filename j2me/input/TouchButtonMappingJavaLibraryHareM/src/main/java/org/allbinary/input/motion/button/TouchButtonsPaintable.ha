@@ -57,9 +57,9 @@ fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_touchButton: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(l_list);
-		let jfirst_N68955: bool = true;
+		let jfirst_N68982: bool = true;
 		for (true) {
-			jfirst_N68955 = false;
+			jfirst_N68982 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -67,7 +67,7 @@ fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_paint_1__hO(l_touchButton, l_graphics);
+			jm_paint_1__hO__xGraphics(l_touchButton, l_graphics);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -78,9 +78,9 @@ fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index_d1: i64 = jm_size_0(l_list);
-		let jfirst_N69114: bool = true;
+		let jfirst_N69141: bool = true;
 		for (true) {
-			jfirst_N69114 = false;
+			jfirst_N69141 = false;
 			if ((!jt(jb((jr_predec(&l_index_d1) >= 0))))) {
 				break;
 			};
@@ -88,7 +88,7 @@ fn TouchButtonsPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_paintHint_1__hO(l_touchButton, l_graphics);
+			jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics);
 			if ((jexc != 0)) {
 				break;
 			};

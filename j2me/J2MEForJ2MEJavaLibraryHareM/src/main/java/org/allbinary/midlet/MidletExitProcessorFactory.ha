@@ -45,7 +45,7 @@ fn MidletExitProcessorFactory__s_getInstance_0() i64 = {
 };
 fn MidletExitProcessorFactory__m_getExitInstance_1__pO(this: i64, p_midlet: i64) i64 = {
 	let l_midlet: i64 = p_midlet;
-	if (jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0()))))) {
+	if (jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0()))))) {
 		return Processor__s_getInstance_0();
 	} else {
 		return MidletExitProcessor__new_1(l_midlet);

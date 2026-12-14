@@ -213,7 +213,7 @@ fn BasicTouchInputFactory__m_updateAllFromList_2__pOO(this: i64, p_list: i64, p_
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
+			jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping);
 			if ((jexc != 0)) {
 				break;
 			};

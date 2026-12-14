@@ -24,7 +24,7 @@ fn RectangleAnimation__init_3(this: i64, p_width: i64, p_height: i64, p_basicCol
 	RectangleAnimation__initFields(this);
 	RectangleAnimation__uset_width(this, l_width);
 	RectangleAnimation__uset_height(this, l_height);
-	jm_setBasicColorP_1__hO(this, l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -71,7 +71,7 @@ fn RectangleAnimation__m_getBasicColorP_0(this: i64) i64 = {
 };
 fn RectangleAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
-	Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+	Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};

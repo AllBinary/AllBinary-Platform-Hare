@@ -54,8 +54,8 @@ fn BasicPlatormGeographicMapCellTypeFactory__init_2(this: i64, p_tileTypeToTileI
 	let l_idsWithTypeList: i64 = 0;
 	let l_key: i64 = 0;
 	let l_basicPlatormGeographicMapCellType: i64 = 0;
-	for (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
-		l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+	for (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
+		l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
 		if ((jexc != 0)) {
 			break;
 		};

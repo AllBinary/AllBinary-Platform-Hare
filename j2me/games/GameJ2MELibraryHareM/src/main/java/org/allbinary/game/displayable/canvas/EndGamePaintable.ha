@@ -34,7 +34,7 @@ fn EndGamePaintable__new_1(p_gameCanvas: i64) i64 = {
 };
 fn EndGamePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paintGameOver_1__hO(EndGamePaintable__uget_gameCanvas(this), l_graphics);
+	jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

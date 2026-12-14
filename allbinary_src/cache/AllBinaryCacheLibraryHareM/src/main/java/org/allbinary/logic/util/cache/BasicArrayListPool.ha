@@ -46,7 +46,7 @@ fn BasicArrayListPool__m_remove_1__pO(this: i64, p_key: i64) i64 = {
 	if (jt(jb((l_size > 0)))) {
 		return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1)));
 	} else {
-		return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+		return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key);
 	};
 };
 fn BasicArrayListPool__m_addAll_1__pO(this: i64, p_usedList: i64) i64 = {
@@ -63,7 +63,7 @@ fn BasicArrayListPool__m_addAll_1__pO(this: i64, p_usedList: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_add_1__hO(this, l_anyType);
+			jm_add_1__hO__xCacheableInterface(this, l_anyType);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -97,7 +97,7 @@ fn BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this: i64, p_usedList: i64)
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_add_1__hO(this, l_list);
+				jm_add_1__hO__xBasicArrayListCacheable(this, l_list);
 				if ((jexc != 0)) {
 					break;
 				};

@@ -50,7 +50,7 @@ fn FileFactory__m_getInstance_1__pS(this: i64, p_filePath: i64) i64 = {
 fn FileFactory__m_getInstance_2__pOS(this: i64, p_file: i64, p_childFilePath: i64) i64 = {
 	let l_file: i64 = p_file;
 	let l_childFilePath: i64 = p_childFilePath;
-	return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+	return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
 };
 fn FileFactory__m_isFile_1__pS(this: i64, p_path: i64) i64 = {
 	let l_path: i64 = p_path;

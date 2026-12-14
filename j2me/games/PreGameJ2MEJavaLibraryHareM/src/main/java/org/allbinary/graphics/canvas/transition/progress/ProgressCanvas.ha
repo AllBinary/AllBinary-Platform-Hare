@@ -323,7 +323,7 @@ fn ProgressCanvas__m_setValue_1__pI(this: i64, p_value: i64) i64 = {
 };
 fn ProgressCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -331,7 +331,7 @@ fn ProgressCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 };
 fn ProgressCanvas__m_paint2_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -343,7 +343,7 @@ fn ProgressCanvas__m_paint2_1__pO(this: i64, p_graphics: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
+	jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};

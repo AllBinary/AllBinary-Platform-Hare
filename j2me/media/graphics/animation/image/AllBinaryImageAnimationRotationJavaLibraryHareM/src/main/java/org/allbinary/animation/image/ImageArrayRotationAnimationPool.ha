@@ -47,7 +47,7 @@ fn ImageArrayRotationAnimationPool__s_getInstance_0() i64 = {
 };
 fn ImageArrayRotationAnimationPool__m_remove_1__pO(this: i64, p_key: i64) i64 = {
 	let l_key: i64 = p_key;
-	let l_cacheableInterface: i64 = BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
+	let l_cacheableInterface: i64 = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -105,12 +105,12 @@ fn TestingInputSingleton__m_processInputList_2__pOO(this: i64, p_allbinaryLayerM
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N79115: bool = true;
+		let jfirst_N79235: bool = true;
 		for (true) {
-			if ((!jfirst_N79115)) {
+			if ((!jfirst_N79235)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N79115 = false;
+			jfirst_N79235 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -147,7 +147,7 @@ fn TestingInputSingleton__m_processInput_1__pO(this: i64, p_allbinaryLayerManage
 };
 fn TestingInputSingleton__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

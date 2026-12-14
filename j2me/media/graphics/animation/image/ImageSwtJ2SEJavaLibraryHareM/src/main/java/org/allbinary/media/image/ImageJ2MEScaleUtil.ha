@@ -54,9 +54,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i
 	};
 	{
 		let l_index: i64 = jr_alen(l_images);
-		let jfirst_N71406: bool = true;
+		let jfirst_N71433: bool = true;
 		for (true) {
-			jfirst_N71406 = false;
+			jfirst_N71433 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -75,7 +75,7 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII(this: i64, p_image: i64, p_width: i64, p_
 	let l_image: i64 = p_image;
 	let l_width: i64 = p_width;
 	let l_height: i64 = p_height;
-	let l_scaledImage: i64 = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
+	let l_scaledImage: i64 = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
 	if ((jexc != 0)) {
 		return 0;
 	};

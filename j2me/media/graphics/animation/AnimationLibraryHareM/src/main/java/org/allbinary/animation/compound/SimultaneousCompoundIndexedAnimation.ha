@@ -141,7 +141,7 @@ fn SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
+			jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -169,7 +169,7 @@ fn SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: i64, p_
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
+			jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
 			if ((jexc != 0)) {
 				break;
 			};

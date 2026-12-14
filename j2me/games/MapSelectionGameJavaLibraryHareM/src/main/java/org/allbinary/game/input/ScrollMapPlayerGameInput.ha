@@ -267,12 +267,12 @@ fn ScrollMapPlayerGameInput__m_processInput_1__pO(this: i64, p_layerManager: i64
 		let l_key: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N81940: bool = true;
+			let jfirst_N82018: bool = true;
 			for (true) {
-				if ((!jfirst_N81940)) {
+				if ((!jfirst_N82018)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N81940 = false;
+				jfirst_N82018 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};

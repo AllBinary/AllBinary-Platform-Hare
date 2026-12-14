@@ -50,12 +50,12 @@ fn SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) 
 	let l_basicColor: i64 = p_basicColor;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N73762: bool = true;
+		let jfirst_N73789: bool = true;
 		for (true) {
-			if ((!jfirst_N73762)) {
+			if ((!jfirst_N73789)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N73762 = false;
+			jfirst_N73789 = false;
 			if ((!jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))))) {
 				break;
 			};
@@ -93,7 +93,7 @@ fn SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_graphics: i64, p_f
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+	jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -107,7 +107,7 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+	jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -115,7 +115,7 @@ fn SpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i6
 };
 fn SpriteIndexedAnimation__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+	jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

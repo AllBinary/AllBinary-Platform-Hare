@@ -48,7 +48,7 @@ fn BoundsChangeEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_e
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_boundsChangeEventListener: i64 = l_eventListenerInterface;
-	jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject);
+	jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

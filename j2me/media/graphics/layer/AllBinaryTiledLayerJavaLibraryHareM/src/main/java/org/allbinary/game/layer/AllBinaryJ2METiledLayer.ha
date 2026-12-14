@@ -46,7 +46,7 @@ fn AllBinaryJ2METiledLayer__new_4(p_dataId: i64, p_tiledLayer: i64, p_mapTwoDArr
 };
 fn AllBinaryJ2METiledLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
+	jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -159,7 +159,7 @@ fn AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: i64, p_graphics: i64) i64 =
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setFont_1__hO(l_graphics, l_font);
+	jm_setFont_1__hO__xFont(l_graphics, l_font);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -99,7 +99,7 @@ fn PersistentInputMapping__m_setDefault_1__pO(this: i64, p_abeClientInformation:
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_save_1__hO(this, l_abeClientInformation);
+	jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -107,11 +107,11 @@ fn PersistentInputMapping__m_setDefault_1__pO(this: i64, p_abeClientInformation:
 };
 fn PersistentInputMapping__m_update_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
-	jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+	jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_save_1__hO(this, l_abeClientInformation);
+	jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -142,7 +142,7 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 		return 0;
 	};
 	for (true) {
-		jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+		jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -155,15 +155,15 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+		jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_setDefault_1__hO(this, l_abeClientInformation);
+		jm_setDefault_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
+		jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -186,12 +186,12 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 	let l_gameActionInput: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72051: bool = true;
+		let jfirst_N72094: bool = true;
 		for (true) {
-			if ((!jfirst_N72051)) {
+			if ((!jfirst_N72094)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72051 = false;
+			jfirst_N72094 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -203,17 +203,17 @@ fn PersistentInputMapping__m_init_1__pO(this: i64, p_abeClientInformation: i64) 
 			if ((jexc != 0)) {
 				break;
 			};
-			for (jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
-				l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
+			for (jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration))) {
+				l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration);
 				if ((jexc != 0)) {
 					break;
 				};
-				l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput);
+				l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput);
 				if ((jexc != 0)) {
 					break;
 				};
 				l_totalMappedTo = ji((l_totalMappedTo + 1));
-				jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
+				jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput);
 				if ((jexc != 0)) {
 					break;
 				};

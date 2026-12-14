@@ -56,7 +56,7 @@ fn CountedLayerInterfaceFactoryPart__init_2(this: i64, p_total: i64, p_countedPi
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+	jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -90,7 +90,7 @@ fn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: i64, p_grap
 fn CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: i64, p_total: i64, p_countedPickedUpLayerInterfaceFactory: i64) i64 = {
 	let l_total: i64 = p_total;
 	let l_countedPickedUpLayerInterfaceFactory: i64 = p_countedPickedUpLayerInterfaceFactory;
-	jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+	jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -107,7 +107,7 @@ fn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: i64, p_hashtab
 		if ((jexc != 0)) {
 			return 0;
 		};
-		return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+		return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
 	} else {
 		jthrow(Exception__new_1(jr_str("No more left. Could use a listener to automatically remove")));
 		if ((jexc != 0)) {
@@ -131,7 +131,7 @@ fn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: i64, p_total: i64) i
 };
 fn CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

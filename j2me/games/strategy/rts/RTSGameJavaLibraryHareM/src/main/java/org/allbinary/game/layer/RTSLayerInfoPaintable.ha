@@ -43,7 +43,7 @@ fn RTSLayerInfoPaintable__m_update_0(this: i64) i64 = {
 };
 fn RTSLayerInfoPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

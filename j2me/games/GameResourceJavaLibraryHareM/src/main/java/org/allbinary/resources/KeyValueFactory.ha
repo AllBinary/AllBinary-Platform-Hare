@@ -50,9 +50,9 @@ fn KeyValueFactory__s_getInstance_0() i64 = {
 };
 fn KeyValueFactory__m_get_1__pS(this: i64, p_key: i64) i64 = {
 	let l_key: i64 = p_key;
-	if (jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key)))) {
+	if (jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key)))) {
 		return l_key;
 	};
-	return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+	return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key);
 };
 

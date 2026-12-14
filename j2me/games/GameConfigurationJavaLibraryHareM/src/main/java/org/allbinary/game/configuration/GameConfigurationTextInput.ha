@@ -92,7 +92,7 @@ fn GameConfigurationTextInput__s_update_1__pO(p_textField: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_gameConfigurationTextInput: i64 = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+	let l_gameConfigurationTextInput: i64 = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType);
 	if ((jexc != 0)) {
 		return 0;
 	};

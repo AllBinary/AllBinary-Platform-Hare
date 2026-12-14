@@ -48,7 +48,7 @@ fn MyFontProcessor__s_defaultStringWidth_2__pOI(p_font: i64, p_size: i64) i64 = 
 	MyFontProcessor__clinit();
 	let l_font: i64 = p_font;
 	let l_size: i64 = p_size;
-	return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size));
+	return ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size));
 };
 fn MyFontProcessor__s_getInstance_0() i64 = {
 	MyFontProcessor__clinit();

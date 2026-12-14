@@ -34,15 +34,15 @@ fn Aggression__init_3(this: i64, p_ram: i64, p_projectile: i64, p_drops: i64) i6
 		return 0;
 	};
 	Aggression__initFields(this);
-	jm_setRam_1__hO(this, l_ram);
+	jm_setRam_1__hO__xInteger(this, l_ram);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setProjectile_1__hO(this, l_projectile);
+	jm_setProjectile_1__hO__xInteger(this, l_projectile);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setDrops_1__hO(this, l_drops);
+	jm_setDrops_1__hO__xInteger(this, l_drops);
 	if ((jexc != 0)) {
 		return 0;
 	};

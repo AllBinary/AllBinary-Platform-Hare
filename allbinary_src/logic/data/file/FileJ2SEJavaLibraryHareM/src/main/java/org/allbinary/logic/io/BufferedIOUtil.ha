@@ -36,11 +36,11 @@ fn BufferedIOUtil__s_copy_2__pOO(p_backupFile: i64, p_backupFileBak: i64) i64 = 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
+	let l_tmpOut: i64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
+	let l_tmpIn: i64 = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)));
 	if ((jexc != 0)) {
 		return 0;
 	};

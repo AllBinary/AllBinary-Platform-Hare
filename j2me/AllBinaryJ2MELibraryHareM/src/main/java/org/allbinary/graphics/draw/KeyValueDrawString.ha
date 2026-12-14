@@ -58,7 +58,7 @@ fn KeyValueDrawString__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64
 fn KeyValueDrawString__m_paint_2__pOI(this: i64, p_graphics: i64, p_y: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
 	let l_y: i64 = p_y;
-	jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

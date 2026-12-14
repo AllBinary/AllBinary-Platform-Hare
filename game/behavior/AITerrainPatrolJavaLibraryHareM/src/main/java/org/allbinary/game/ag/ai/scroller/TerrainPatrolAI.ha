@@ -34,7 +34,7 @@ fn TerrainPatrolAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i
 		return 0;
 	};
 	TerrainPatrolAI__initFields(this);
-	jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
+	jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -75,12 +75,12 @@ fn TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71593: bool = true;
+		let jfirst_N71651: bool = true;
 		for (true) {
-			if ((!jfirst_N71593)) {
+			if ((!jfirst_N71651)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71593 = false;
+			jfirst_N71651 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

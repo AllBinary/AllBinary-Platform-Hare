@@ -87,7 +87,7 @@ fn CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i
 };
 fn CountedLayersHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -105,12 +105,12 @@ fn CountedLayersHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_charArray: i64 = 0;
 	{
 		let l_index: i64 = CountedLayersHudPaintable__uget_startIndex(this);
-		let jfirst_N73070: bool = true;
+		let jfirst_N73085: bool = true;
 		for (true) {
-			if ((!jfirst_N73070)) {
+			if ((!jfirst_N73085)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N73070 = false;
+			jfirst_N73085 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -132,7 +132,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_paint_1__hO(l_layerInterface, l_graphics);
+				jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics);
 				if ((jexc != 0)) {
 					break;
 				};
@@ -140,7 +140,7 @@ fn CountedLayersHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics);
+				jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics);
 				if ((jexc != 0)) {
 					break;
 				};

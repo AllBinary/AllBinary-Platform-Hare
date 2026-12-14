@@ -48,7 +48,7 @@ fn LocalPlayerBuildingEventHandler__m_process_2__pOO(this: i64, p_eventObject: i
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_buildingEventListenerInterface: i64 = (l_eventListenerInterface);
-	jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject);
+	jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

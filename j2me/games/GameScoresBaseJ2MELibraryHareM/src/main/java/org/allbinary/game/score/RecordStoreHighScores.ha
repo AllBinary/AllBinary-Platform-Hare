@@ -86,7 +86,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: i64, 
 	let l_heading: i64 = p_heading;
 	let l_columnTwoHeading: i64 = p_columnTwoHeading;
 	let l_recordComparatorInterface: i64 = p_recordComparatorInterface;
-	let l_highScoresCanBeNull: i64 = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
+	let l_highScoresCanBeNull: i64 = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -95,7 +95,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: i64, 
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
+		jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -105,7 +105,7 @@ fn RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: i64, 
 };
 fn RecordStoreHighScores__m_getRecordId_1__pO(this: i64, p_abeClientInformation: i64) i64 = {
 	let l_abeClientInformation: i64 = p_abeClientInformation;
-	return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
+	return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
 };
 fn RecordStoreHighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i64 = {
 	let l_newHighScore: i64 = p_newHighScore;
@@ -166,7 +166,7 @@ fn RecordStoreHighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i
 		};
 	};
 	{
-		let jsave_N74206: i64 = jexc;
+		let jsave_N74249: i64 = jexc;
 		jexc = 0;
 		for (true) {
 			if (jt(jb((l_recordStore != 0)))) {
@@ -193,7 +193,7 @@ fn RecordStoreHighScores__m_addHighScore_1__pO(this: i64, p_newHighScore: i64) i
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N74206;
+			jexc = jsave_N74249;
 		};
 	};
 	if ((jexc != 0)) {
@@ -225,7 +225,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+			l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -286,7 +286,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) i64 = {
 		};
 	};
 	{
-		let jsave_N75288: i64 = jexc;
+		let jsave_N75331: i64 = jexc;
 		jexc = 0;
 		for (true) {
 			if (jt(jb((l_recordStore != 0)))) {
@@ -313,7 +313,7 @@ fn RecordStoreHighScores__m_removeLowestHighScore_0(this: i64) i64 = {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N75288;
+			jexc = jsave_N75331;
 		};
 	};
 	if ((jexc != 0)) {
@@ -328,7 +328,7 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_setList_1__hO(this, BasicArrayListD__new_0());
+		jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
 		if ((jexc != 0)) {
 			break;
 		};
@@ -344,7 +344,7 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+			l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -381,12 +381,12 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 					let l_lastIndex: i64 = l_size;
 					{
 						let l_index: i64 = 0;
-						let jfirst_N77882: bool = true;
+						let jfirst_N77925: bool = true;
 						for (true) {
-							if ((!jfirst_N77882)) {
+							if ((!jfirst_N77925)) {
 								l_index = ji((l_index + 1));
 							};
-							jfirst_N77882 = false;
+							jfirst_N77925 = false;
 							if ((!jt(jb((l_index < l_size))))) {
 								break;
 							};
@@ -403,7 +403,7 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 					if ((jexc != 0)) {
 						break;
 					};
-					jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore);
+					jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore);
 					if ((jexc != 0)) {
 						break;
 					};
@@ -461,7 +461,7 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 		};
 	};
 	{
-		let jsave_N76851: i64 = jexc;
+		let jsave_N76894: i64 = jexc;
 		jexc = 0;
 		for (true) {
 			if (jt(jb((l_recordStore != 0)))) {
@@ -488,7 +488,7 @@ fn RecordStoreHighScores__m_load_0(this: i64) i64 = {
 			return 0;
 		};
 		if ((jexc == 0)) {
-			jexc = jsave_N76851;
+			jexc = jsave_N76894;
 		};
 	};
 	if ((jexc != 0)) {
@@ -527,12 +527,12 @@ fn RecordStoreHighScores__m_isBestScore_1__pO(this: i64, p_newHighScore: i64) i6
 			};
 			{
 				let l_index: i64 = 0;
-				let jfirst_N79105: bool = true;
+				let jfirst_N79148: bool = true;
 				for (true) {
-					if ((!jfirst_N79105)) {
+					if ((!jfirst_N79148)) {
 						l_index = ji((l_index + 1));
 					};
-					jfirst_N79105 = false;
+					jfirst_N79148 = false;
 					if ((!jt(jb((l_index < l_size))))) {
 						break;
 					};
@@ -595,12 +595,12 @@ fn RecordStoreHighScores__m_toString_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N79856: bool = true;
+		let jfirst_N79899: bool = true;
 		for (true) {
-			if ((!jfirst_N79856)) {
+			if ((!jfirst_N79899)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N79856 = false;
+			jfirst_N79899 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

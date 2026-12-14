@@ -54,9 +54,9 @@ fn ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: i64, p_images: i64, p_width: i
 	};
 	{
 		let l_index: i64 = jr_alen(l_images);
-		let jfirst_N70315: bool = true;
+		let jfirst_N70342: bool = true;
 		for (true) {
-			jfirst_N70315 = false;
+			jfirst_N70342 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -102,18 +102,18 @@ fn ImageJ2MEScaleUtil__m_scale_3__pOII(this: i64, p_image: i64, p_width: i64, p_
 	let l_dy: i64 = 0;
 	{
 		let l_index: i64 = l_height;
-		let jfirst_N71158: bool = true;
+		let jfirst_N71185: bool = true;
 		for (true) {
-			jfirst_N71158 = false;
+			jfirst_N71185 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
 			l_dy = jishr((ji((l_index * l_heightRatioFactor))), 3);
 			{
 				let l_index2: i64 = l_width;
-				let jfirst_N71217: bool = true;
+				let jfirst_N71244: bool = true;
 				for (true) {
-					jfirst_N71217 = false;
+					jfirst_N71244 = false;
 					if ((!jt(jb((jr_predec(&l_index2) >= 0))))) {
 						break;
 					};

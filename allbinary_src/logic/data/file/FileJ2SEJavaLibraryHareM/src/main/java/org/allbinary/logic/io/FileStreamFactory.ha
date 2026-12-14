@@ -57,11 +57,11 @@ fn FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this: i64, p_path: i64
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+	return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
 };
 fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: i64, p_path: i64, p_fileName: i64) i64 = {
 	let l_path: i64 = p_path;
@@ -70,7 +70,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: i64, p_path: i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -84,7 +84,7 @@ fn FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: i64, p_path: i6
 			return 0;
 		};
 	};
-	return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+	return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
 };
 fn FileStreamFactory__m_delete_2__pSS(this: i64, p_path: i64, p_fileName: i64) i64 = {
 	let l_path: i64 = p_path;
@@ -93,7 +93,7 @@ fn FileStreamFactory__m_delete_2__pSS(this: i64, p_path: i64, p_fileName: i64) i
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+	let l_file: i64 = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
 	if ((jexc != 0)) {
 		return 0;
 	};

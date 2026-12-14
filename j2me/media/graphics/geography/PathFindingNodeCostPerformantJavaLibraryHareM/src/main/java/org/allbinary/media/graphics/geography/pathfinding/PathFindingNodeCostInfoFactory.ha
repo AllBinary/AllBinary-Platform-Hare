@@ -42,11 +42,11 @@ fn PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this: i64, p_geographi
 	let l_geographicMapInterface: i64 = p_geographicMapInterface;
 	let l_comingFromGeographicMapCellPosition: i64 = p_comingFromGeographicMapCellPosition;
 	let l_geographicMapCellPosition: i64 = p_geographicMapCellPosition;
-	let l_geographicMapCellType: i64 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
+	let l_geographicMapCellType: i64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_geographicMapCellType2: i64 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition);
+	let l_geographicMapCellType2: i64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition);
 	if ((jexc != 0)) {
 		return 0;
 	};

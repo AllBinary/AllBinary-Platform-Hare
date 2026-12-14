@@ -97,7 +97,7 @@ fn StreamUtil__m_getByteArray_3__pOOA(this: i64, p_inputStream: i64, p_outputStr
 	{
 		let jsave_N69233: i64 = jexc;
 		jexc = 0;
-		jm_close_1__hO(this, l_outputStream);
+		jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
 		if ((jexc != 0)) {
 			return 0;
 		};

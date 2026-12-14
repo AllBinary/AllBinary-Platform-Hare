@@ -37,6 +37,6 @@ fn ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII(this: i64, p_index: i64
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;
 	let l_dy: i64 = p_dy;
-	return jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+	return jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
 };
 

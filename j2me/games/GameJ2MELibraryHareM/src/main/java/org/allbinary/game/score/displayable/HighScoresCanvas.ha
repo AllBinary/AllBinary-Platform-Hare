@@ -102,7 +102,7 @@ fn HighScoresCanvas__init_6(this: i64, p_commandListener: i64, p_allBinaryGameLa
 			return 0;
 		};
 	};
-	jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this));
+	jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -127,7 +127,7 @@ fn HighScoresCanvas__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setCommandListener_1__hO(this, l_cmdListener);
+	jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -157,21 +157,21 @@ fn HighScoresCanvas__m_close_0(this: i64) i64 = {
 };
 fn HighScoresCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(HighScoresCanvas__uget_paintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	if (jt(jb((HighScoresCanvas__uget_waitPaintable(this) != HighScoresCanvas__uget_paintable(this))))) {
-		jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics);
+		jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics);
 		if ((jexc != 0)) {
 			return 0;
 		};
 	};
-	GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+	GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -245,7 +245,7 @@ fn HighScoresCanvas__m_setHighScoresArray_1__pA(this: i64, p_highScoresArray: i6
 };
 fn HighScoresCanvas__m_updateCommand_1__pO(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
-	jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
+	jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -253,8 +253,8 @@ fn HighScoresCanvas__m_updateCommand_1__pO(this: i64, p_command: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	if (jt(jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command))) {
-		let l_index: i64 = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command);
+	if (jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command))) {
+		let l_index: i64 = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command);
 		if ((jexc != 0)) {
 			return 0;
 		};

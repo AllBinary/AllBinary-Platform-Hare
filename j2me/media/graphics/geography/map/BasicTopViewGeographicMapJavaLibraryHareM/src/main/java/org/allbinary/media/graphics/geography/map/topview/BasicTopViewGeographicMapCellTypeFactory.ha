@@ -61,7 +61,7 @@ fn BasicTopViewGeographicMapCellTypeFactory__init_2(this: i64, p_tileTypeToTileI
 	let l_STAIRS_UP_CELL_TYPE: i64 = l_BLOCK_CELL_TYPE;
 	let l_STAIRS_DOWN_CELL_TYPE: i64 = l_BLOCK_CELL_TYPE;
 	let l_OTHER_CELL_TYPE: i64 = l_BLOCK_CELL_TYPE;
-	let l_keyArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
+	let l_keyArray: i64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -71,12 +71,12 @@ fn BasicTopViewGeographicMapCellTypeFactory__init_2(this: i64, p_tileTypeToTileI
 	let l_basicPlatormGeographicMapCellType: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69310: bool = true;
+		let jfirst_N69353: bool = true;
 		for (true) {
-			if ((!jfirst_N69310)) {
+			if ((!jfirst_N69353)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69310 = false;
+			jfirst_N69353 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -183,7 +183,7 @@ fn BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this: i64) i64 = {
 };
 fn BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this: i64, p_cellType: i64) i64 = {
 	let l_cellType: i64 = p_cellType;
-	if (jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType))) {
+	if (jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType))) {
 		return 1;
 	};
 	return 0;

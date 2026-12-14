@@ -71,7 +71,7 @@ fn LogUtil__m_putL_1__pO(this: i64, p_log: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+	jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -86,7 +86,7 @@ fn LogUtil__m_putF_3__pSOS(this: i64, p_specialMessage: i64, p_anyType: i64, p_f
 		return 0;
 	};
 	if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
-		l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
+		l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -133,7 +133,7 @@ fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_f
 		return 0;
 	};
 	if (jt(jb((jr_classNameOf(l_anyType) != 0)))) {
-		let l_hashCodeValue: i64 = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType);
+		let l_hashCodeValue: i64 = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -146,7 +146,7 @@ fn LogUtil__m_put_4__pSOSO(this: i64, p_specialMessage: i64, p_anyType: i64, p_f
 			return 0;
 		};
 	};
-	let l_message: i64 = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+	let l_message: i64 = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -48,11 +48,11 @@ fn GameInput__new_2(p_gameKeyEventList: i64, p_removalGameKeyEventList: i64) i64
 };
 fn GameInput__m_add_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
-	if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
+	if (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)))))) {
 		return 0;
 	};
 	if (jt(jb((l_gameKeyEvent != 0)))) {
-		jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
+		jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -66,7 +66,7 @@ fn GameInput__m_add_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 };
 fn GameInput__m_addForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
-	jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+	jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -74,7 +74,7 @@ fn GameInput__m_addForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 };
 fn GameInput__m_isForRemoval_1__pO(this: i64, p_gameKeyEvent: i64) i64 = {
 	let l_gameKeyEvent: i64 = p_gameKeyEvent;
-	return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+	return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
 };
 fn GameInput__m_clear_0(this: i64) i64 = {
 	jm_clear_0(GameInput__uget_gameKeyEventList(this));

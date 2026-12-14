@@ -138,7 +138,7 @@ fn ClientInformation__m_toHashtable_0(this: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_hardwareInterface: i64 = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+	let l_hardwareInterface: i64 = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -175,12 +175,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i
 	};
 	{
 		let l_index: i64 = l_size;
-		let jfirst_N89900: bool = true;
+		let jfirst_N89949: bool = true;
 		for (true) {
-			if ((!jfirst_N89900)) {
+			if ((!jfirst_N89949)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N89900 = false;
+			jfirst_N89949 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -190,12 +190,12 @@ fn ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: i64, p_list: i
 			};
 			{
 				let l_index2: i64 = l_currentSize;
-				let jfirst_N89982: bool = true;
+				let jfirst_N90031: bool = true;
 				for (true) {
-					if ((!jfirst_N89982)) {
+					if ((!jfirst_N90031)) {
 						l_index2 = ji((l_index2 - 1));
 					};
-					jfirst_N89982 = false;
+					jfirst_N90031 = false;
 					if ((!jt(jb((l_index2 >= 0))))) {
 						break;
 					};

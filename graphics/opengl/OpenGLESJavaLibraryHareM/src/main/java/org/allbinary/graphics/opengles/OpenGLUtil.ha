@@ -121,11 +121,11 @@ fn OpenGLUtil__m_onSurfaceCreated_2__pOO(this: i64, p_gl: i64, p_loadTextures: i
 	let l_gl: i64 = p_gl;
 	let l_loadTextures: i64 = p_loadTextures;
 	for (true) {
-		jm_load_1__hO(l_loadTextures, l_gl);
+		jm_load_1__hO__xGL10(l_loadTextures, l_gl);
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl);
+		jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -162,11 +162,11 @@ fn OpenGLUtil__m_onSurfaceChanged_2__pOO(this: i64, p_gl: i64, p_graphics: i64) 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_update_1__hO(l_progressCanvas, l_graphics);
+	jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
+	jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -174,7 +174,7 @@ fn OpenGLUtil__m_onSurfaceChanged_2__pOO(this: i64, p_gl: i64, p_graphics: i64) 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_set_1__hO(this, l_gl);
+	jm_set_1__hO__xGL10(this, l_gl);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -182,13 +182,13 @@ fn OpenGLUtil__m_onSurfaceChanged_2__pOO(this: i64, p_gl: i64, p_graphics: i64) 
 };
 fn OpenGLUtil__m_addImage_1__pO(this: i64, p_image: i64) i64 = {
 	let l_image: i64 = p_image;
-	let l_encapsulateImage: i64 = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
+	let l_encapsulateImage: i64 = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	if (jt(jb((l_encapsulateImage != l_image)))) {
 		{
-			jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage);
+			jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -209,8 +209,8 @@ fn OpenGLUtil__m_clear_0(this: i64) i64 = {
 fn OpenGLUtil__m_addRunnable_1__pO(this: i64, p_runnable: i64) i64 = {
 	let l_runnable: i64 = p_runnable;
 	{
-		if (jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable)))) {
-			jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
+		if (jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable)))) {
+			jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -231,12 +231,12 @@ fn OpenGLUtil__m_processRunnables_0(this: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N88818: bool = true;
+			let jfirst_N88931: bool = true;
 			for (true) {
-				if ((!jfirst_N88818)) {
+				if ((!jfirst_N88931)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N88818 = false;
+				jfirst_N88931 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -269,12 +269,12 @@ fn OpenGLUtil__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 	let l_image: i64 = 0;
 	{
 		let l_index2: i64 = 0;
-		let jfirst_N89117: bool = true;
+		let jfirst_N89230: bool = true;
 		for (true) {
-			if ((!jfirst_N89117)) {
+			if ((!jfirst_N89230)) {
 				l_index2 = ji((l_index2 + 1));
 			};
-			jfirst_N89117 = false;
+			jfirst_N89230 = false;
 			if ((!jt(jb((l_index2 < l_size))))) {
 				break;
 			};
@@ -282,7 +282,7 @@ fn OpenGLUtil__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_set_1__hO(l_image, l_gl);
+			jm_set_1__hO__xGL10(l_image, l_gl);
 			if ((jexc != 0)) {
 				break;
 			};

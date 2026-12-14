@@ -55,7 +55,7 @@ fn GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this: i64, p_gr
 	if ((jexc != 0)) {
 		return 0;
 	};
-	GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2));
+	GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -77,7 +77,7 @@ fn GamePerformanceInitUpdatePaintable__m_update_0(this: i64) i64 = {
 };
 fn GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

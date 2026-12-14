@@ -516,7 +516,7 @@ fn BasicArrayList__m_isEmpty_0(this: i64) i64 = {
 };
 fn BasicArrayList__m_contains_1__pO(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
-	return jb((jm_indexOf_1__hO(this, l_anyType) >= 0));
+	return jb((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0));
 };
 fn BasicArrayList__m_toArray_0(this: i64) i64 = {
 	return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this));
@@ -563,7 +563,7 @@ fn BasicArrayList__m_clone_0(this: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_add_1__hO(l_list, l_anyType);
+			jm_add_1__hO__xAny(l_list, l_anyType);
 			if ((jexc != 0)) {
 				break;
 			};

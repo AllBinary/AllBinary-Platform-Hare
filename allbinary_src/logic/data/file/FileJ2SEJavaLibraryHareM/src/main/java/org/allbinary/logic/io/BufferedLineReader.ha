@@ -20,7 +20,7 @@ fn BufferedLineReader__init_1(this: i64, p_file: i64) i64 = {
 		return 0;
 	};
 	BufferedLineReader__initFields(this);
-	BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
+	BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))));
 	if ((jexc != 0)) {
 		return 0;
 	};

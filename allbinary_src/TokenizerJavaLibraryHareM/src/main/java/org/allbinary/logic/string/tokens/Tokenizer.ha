@@ -143,12 +143,12 @@ fn Tokenizer__m_getTokens_1__pO(this: i64, p_stringVector: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N69647: bool = true;
+		let jfirst_N70873: bool = true;
 		for (true) {
-			if ((!jfirst_N69647)) {
+			if ((!jfirst_N70873)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N69647 = false;
+			jfirst_N70873 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

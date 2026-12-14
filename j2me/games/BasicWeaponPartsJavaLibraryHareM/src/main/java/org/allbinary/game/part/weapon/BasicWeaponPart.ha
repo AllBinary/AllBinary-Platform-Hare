@@ -60,11 +60,11 @@ fn BasicWeaponPart__init_5(this: i64, p_animationInterface: i64, p_sourceLayerIn
 		return 0;
 	};
 	BasicWeaponPart__initFields(this);
-	jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+	jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setAnimationInterface_1__hO(this, l_animationInterface);
+	jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -84,11 +84,11 @@ fn BasicWeaponPart__m_init_4__pOOOO(this: i64, p_sourceLayerInterface: i64, p_we
 	let l_weaponProperties: i64 = p_weaponProperties;
 	let l_scoreableInterface: i64 = p_scoreableInterface;
 	let l_relativeRelationship: i64 = p_relativeRelationship;
-	jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface);
+	jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setWeaponProperties_1__hO(this, l_weaponProperties);
+	jm_setWeaponProperties_1__hO__xWeaponProperties(this, l_weaponProperties);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -148,7 +148,7 @@ fn BasicWeaponPart__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
+	jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY);
 	if ((jexc != 0)) {
 		return 0;
 	};

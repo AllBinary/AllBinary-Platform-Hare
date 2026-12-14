@@ -134,7 +134,7 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS(this: i64, p_svgAsJson: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_svg: i64 = (if (jt(jb((l_svgValue == 0)))) l_root else jm_asObject_2__hOS(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this)));
+		let l_svg: i64 = (if (jt(jb((l_svgValue == 0)))) l_root else jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this)));
 		if ((jexc != 0)) {
 			break;
 		};
@@ -149,12 +149,12 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS(this: i64, p_svgAsJson: i64) i64 = {
 		let l_size: i64 = jr_alen(l_objectArray);
 		{
 			let l_index: i64 = 0;
-			let jfirst_N70533: bool = true;
+			let jfirst_N71140: bool = true;
 			for (true) {
-				if ((!jfirst_N70533)) {
+				if ((!jfirst_N71140)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N70533 = false;
+				jfirst_N71140 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -187,7 +187,7 @@ fn SVGAsJSONSimpleLoader__m_load_1__pS(this: i64, p_svgAsJson: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		return jm_toPoints_1__hO(this, l_pointVector);
+		return jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector);
 	};
 	if (((jexc != 0) && (jr_catch(jcid_JSONException)))) {
 		let l_e: i64 = jexc;
@@ -214,12 +214,12 @@ fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: i64, p_pointVector: i64, p_v
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N71428: bool = true;
+			let jfirst_N72035: bool = true;
 			for (true) {
-				if ((!jfirst_N71428)) {
+				if ((!jfirst_N72035)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N71428 = false;
+				jfirst_N72035 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -233,7 +233,7 @@ fn SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: i64, p_pointVector: i64, p_v
 			return 0;
 		};
 	} else {
-		jm_addShape_3__hOOO(this, l_pointVector, l_value, l_shapeType);
+		jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this, l_pointVector, l_value, l_shapeType);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -244,22 +244,22 @@ fn SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this: i64, p_pointVector: i64, p_va
 	let l_pointVector: i64 = p_pointVector;
 	let l_value: i64 = p_value;
 	let l_shapeType: i64 = p_shapeType;
-	let l_shape: i64 = jm_asObject_2__hOS(this, l_value, jm_getName_0(l_shapeType));
+	let l_shape: i64 = jm_asObject_2__hOS__xAny_String(this, l_value, jm_getName_0(l_shapeType));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	if (jt(jb((l_shapeType == jgetf_LINE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this)))))) {
-		jm_addLine_2__hOO(this, l_pointVector, l_shape);
+		jm_addLine_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
 		if ((jexc != 0)) {
 			return 0;
 		};
 	} else if (jt(jb((l_shapeType == jgetf_CIRCLE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this)))))) {
-		jm_addCircle_2__hOO(this, l_pointVector, l_shape);
+		jm_addCircle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
 		if ((jexc != 0)) {
 			return 0;
 		};
 	} else {
-		jm_addRectangle_2__hOO(this, l_pointVector, l_shape);
+		jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this, l_pointVector, l_shape);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -269,15 +269,15 @@ fn SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this: i64, p_pointVector: i64, p_va
 fn SVGAsJSONSimpleLoader__m_addLine_2__pOO(this: i64, p_pointVector: i64, p_line: i64) i64 = {
 	let l_pointVector: i64 = p_pointVector;
 	let l_line: i64 = p_line;
-	jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)));
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)));
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addSeparator_1__hO(this, l_pointVector);
+	jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -286,26 +286,26 @@ fn SVGAsJSONSimpleLoader__m_addLine_2__pOO(this: i64, p_pointVector: i64, p_line
 fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: i64, p_pointVector: i64, p_circle: i64) i64 = {
 	let l_pointVector: i64 = p_pointVector;
 	let l_circle: i64 = p_circle;
-	let l_cx: i64 = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this));
+	let l_cx: i64 = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_cy: i64 = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this));
+	let l_cy: i64 = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_radius: i64 = jm_readInt_2__hOS(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this));
+	let l_radius: i64 = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72520: bool = true;
+		let jfirst_N73127: bool = true;
 		for (true) {
-			if ((!jfirst_N72520)) {
+			if ((!jfirst_N73127)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72520 = false;
+			jfirst_N73127 = false;
 			if ((!jt(jb((l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this)))))) {
 				break;
 			};
@@ -318,7 +318,7 @@ fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: i64, p_pointVector: i64, p_ci
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+			jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -327,7 +327,7 @@ fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: i64, p_pointVector: i64, p_ci
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addSeparator_1__hO(this, l_pointVector);
+	jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -336,43 +336,43 @@ fn SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: i64, p_pointVector: i64, p_ci
 fn SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this: i64, p_pointVector: i64, p_rectangle: i64) i64 = {
 	let l_pointVector: i64 = p_pointVector;
 	let l_rectangle: i64 = p_rectangle;
-	let l_x: i64 = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0);
+	let l_x: i64 = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_y: i64 = jm_readInt_3__hOSI(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0);
+	let l_y: i64 = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this), 0);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_width: i64 = jm_readInt_2__hOS(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
+	let l_width: i64 = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_height: i64 = jm_readInt_2__hOS(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
+	let l_height: i64 = jm_readInt_2__hOS__xJSONObject_String(this, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), l_y);
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)));
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, l_x, ji((l_y + l_height)));
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, ji((l_y + l_height)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addPoint_3__hOII(this, l_pointVector, l_x, l_y);
+	jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_addSeparator_1__hO(this, l_pointVector);
+	jm_addSeparator_1__hO__xBasicArrayList(this, l_pointVector);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -382,7 +382,7 @@ fn SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this: i64, p_pointVector: i64, p_x:
 	let l_pointVector: i64 = p_pointVector;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	jm_add_1__hA(l_pointVector, jr_arrayOf([l_x, l_y]));
+	jm_add_1__hA__xintA(l_pointVector, jr_arrayOf([l_x, l_y]));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -390,7 +390,7 @@ fn SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this: i64, p_pointVector: i64, p_x:
 };
 fn SVGAsJSONSimpleLoader__m_addSeparator_1__pO(this: i64, p_pointVector: i64) i64 = {
 	let l_pointVector: i64 = p_pointVector;
-	jm_add_1__hA(l_pointVector, jr_arrayOf([jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)]));
+	jm_add_1__hA__xintA(l_pointVector, jr_arrayOf([jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)]));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -409,7 +409,7 @@ fn SVGAsJSONSimpleLoader__m_readInt_2__pOS(this: i64, p_anyType: i64, p_key: i64
 			return 0;
 		};
 	};
-	return jm_toInt_2__hOS(this, l_value, l_key);
+	return jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
 };
 fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: i64, p_anyType: i64, p_key: i64, p_defaultValue: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
@@ -421,7 +421,7 @@ fn SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: i64, p_anyType: i64, p_key: i6
 			if ((jexc != 0)) {
 				break;
 			};
-			return jm_toInt_2__hOS(this, l_value, l_key);
+			return jm_toInt_2__hOS__xAny_String(this, l_value, l_key);
 		};
 		break;
 	};
@@ -445,7 +445,7 @@ fn SVGAsJSONSimpleLoader__m_toInt_2__pOS(this: i64, p_value: i64, p_key: i64) i6
 		return ji(Math__s_round_1(jm_doubleValue_0((l_value))));
 	};
 	if (jt(jb(jisa(jclass(l_value), jcid_String)))) {
-		return ji(Math__s_round_1(Double__s_parseDouble_1__hO(l_value)));
+		return ji(Math__s_round_1(Double__s_parseDouble_1__hO__xString(l_value)));
 	};
 	jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this), l_key)));
 	if ((jexc != 0)) {
@@ -476,12 +476,12 @@ fn SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: i64, p_pointVector: i64) i64 = 
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75150: bool = true;
+		let jfirst_N75757: bool = true;
 		for (true) {
-			if ((!jfirst_N75150)) {
+			if ((!jfirst_N75757)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75150 = false;
+			jfirst_N75757 = false;
 			if ((!jt(jb((l_index < jm_size_0(l_pointVector)))))) {
 				break;
 			};
@@ -515,12 +515,12 @@ fn SVGAsJSONSimpleLoader__s_main_1__pA(p_args: i64) i64 = {
 	let l_size: i64 = jr_alen(l_points);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75709: bool = true;
+		let jfirst_N76316: bool = true;
 		for (true) {
-			if ((!jfirst_N75709)) {
+			if ((!jfirst_N76316)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75709 = false;
+			jfirst_N76316 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -530,12 +530,12 @@ fn SVGAsJSONSimpleLoader__s_main_1__pA(p_args: i64) i64 = {
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N75775: bool = true;
+				let jfirst_N76382: bool = true;
 				for (true) {
-					if ((!jfirst_N75775)) {
+					if ((!jfirst_N76382)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N75775 = false;
+					jfirst_N76382 = false;
 					if ((!jt(jb((l_index2 < l_size2))))) {
 						break;
 					};

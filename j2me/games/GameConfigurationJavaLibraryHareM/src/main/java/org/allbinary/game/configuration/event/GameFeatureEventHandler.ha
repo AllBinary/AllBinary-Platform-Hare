@@ -48,7 +48,7 @@ fn GameFeatureEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_ev
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_gameFeatureListenerInterface: i64 = (l_eventListenerInterface);
-	jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject);
+	jm_onGameFeatureChange_1__hO__xGameFeatureEvent(l_gameFeatureListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

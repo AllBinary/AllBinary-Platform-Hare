@@ -37,6 +37,6 @@ fn ScrollSelectionFormVericalDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_ite
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;
 	let l_dy: i64 = p_dy;
-	return jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+	return jm_getSelectedIndexForPointVerticalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
 };
 

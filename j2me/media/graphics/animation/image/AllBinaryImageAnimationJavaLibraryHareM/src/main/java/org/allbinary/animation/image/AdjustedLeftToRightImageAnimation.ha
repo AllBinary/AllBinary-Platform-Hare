@@ -50,7 +50,7 @@ fn AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this))));
+	LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this))));
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -136,7 +136,7 @@ fn OperatingSystemFactory__m_getOperatingSystemInstance_0(this: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log);
+			jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log);
 			if ((jexc != 0)) {
 				break;
 			};

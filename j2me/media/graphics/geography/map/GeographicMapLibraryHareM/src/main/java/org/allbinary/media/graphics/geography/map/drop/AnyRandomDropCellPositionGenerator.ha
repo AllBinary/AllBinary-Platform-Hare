@@ -80,8 +80,8 @@ fn AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_allBinaryGam
 			if ((jexc != 0)) {
 				break;
 			};
-			if (jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition))) {
-				jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+			if (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition))) {
+				jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
 				if ((jexc != 0)) {
 					break;
 				};

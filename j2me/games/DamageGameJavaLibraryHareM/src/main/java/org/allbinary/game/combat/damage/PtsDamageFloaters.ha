@@ -66,12 +66,12 @@ fn PtsDamageFloaters__init_1(this: i64, p_layerInterface: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1));
-		let jfirst_N70656: bool = true;
+		let jfirst_N70671: bool = true;
 		for (true) {
-			if ((!jfirst_N70656)) {
+			if ((!jfirst_N70671)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N70656 = false;
+			jfirst_N70671 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -135,12 +135,12 @@ fn PtsDamageFloaters__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1));
-		let jfirst_N71316: bool = true;
+		let jfirst_N71331: bool = true;
 		for (true) {
-			if ((!jfirst_N71316)) {
+			if ((!jfirst_N71331)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N71316 = false;
+			jfirst_N71331 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

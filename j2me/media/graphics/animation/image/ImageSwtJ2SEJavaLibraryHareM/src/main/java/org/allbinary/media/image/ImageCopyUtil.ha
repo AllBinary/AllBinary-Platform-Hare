@@ -99,7 +99,7 @@ fn ImageCopyUtil__m_createImageForRotation_1__pO(this: i64, p_originalImage: i64
 		};
 		return l_image;
 	} else {
-		return jm_createImage_1__hO(this, l_originalImage);
+		return jm_createImage_1__hO__xImage(this, l_originalImage);
 	};
 };
 fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 = {
@@ -114,11 +114,11 @@ fn ImageCopyUtil__m_createImage_1__pO(this: i64, p_originalImage: i64) i64 = {
 	let l_originalImage2: i64 = l_originalImage;
 	if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
 		if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
-			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -159,14 +159,14 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ(this: i64, p_originalImage: i64, p_wi
 	};
 	if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
 		if (jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage))) {
-			return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable);
+			return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable);
 		};
 		if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
-			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -184,7 +184,7 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ(this: i64, p_originalImage: i64, p_wi
 			if ((jexc != 0)) {
 				return 0;
 			};
-			l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+			l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -206,7 +206,7 @@ fn ImageCopyUtil__m_createImageWH_4__pOIIZ(this: i64, p_originalImage: i64, p_wi
 				if ((jexc != 0)) {
 					return 0;
 				};
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1));
+				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData_d1));
 				if ((jexc != 0)) {
 					return 0;
 				};
@@ -253,7 +253,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wid
 			return 0;
 		};
 		if (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())))) {
-			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+			let l_openGLESImage: i64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -276,7 +276,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wid
 				jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))));
 				jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))));
 			};
-			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -334,7 +334,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wid
 					jsetf_scaleY(l_openGLESImageProperties_d1, jd(1.0));
 				};
 			};
-			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage_d1);
+			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage_d1);
 			if ((jexc != 0)) {
 				return 0;
 			};
@@ -351,7 +351,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wid
 				if ((jexc != 0)) {
 					return 0;
 				};
-				l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+				l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
 				if ((jexc != 0)) {
 					return 0;
 				};
@@ -372,7 +372,7 @@ fn ImageCopyUtil__m_createImage2_4__pOIIZ(this: i64, p_originalImage: i64, p_wid
 				if ((jexc != 0)) {
 					return 0;
 				};
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1));
+				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData_d1));
 				if ((jexc != 0)) {
 					return 0;
 				};
@@ -417,7 +417,7 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 			l_newHeight = l_newWidth;
 		};
 	};
-	let l_image: i64 = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1);
+	let l_image: i64 = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -453,12 +453,12 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 		};
 		{
 			let l_i: i64 = 0;
-			let jfirst_N91548: bool = true;
+			let jfirst_N91888: bool = true;
 			for (true) {
-				if ((!jfirst_N91548)) {
+				if ((!jfirst_N91888)) {
 					l_i = ji((l_i + 1));
 				};
-				jfirst_N91548 = false;
+				jfirst_N91888 = false;
 				if ((!jt(jb((l_i < l_height))))) {
 					break;
 				};
@@ -473,23 +473,23 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 		};
 		{
 			let l_index: i64 = l_halfWidthDelta;
-			let jfirst_N91698: bool = true;
+			let jfirst_N92038: bool = true;
 			for (true) {
-				if ((!jfirst_N91698)) {
+				if ((!jfirst_N92038)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N91698 = false;
+				jfirst_N92038 = false;
 				if ((!jt(jb((l_index < l_width))))) {
 					break;
 				};
 				{
 					let l_index2: i64 = l_halfHeightDelta;
-					let jfirst_N91706: bool = true;
+					let jfirst_N92046: bool = true;
 					for (true) {
-						if ((!jfirst_N91706)) {
+						if ((!jfirst_N92046)) {
 							l_index2 = ji((l_index2 + 1));
 						};
-						jfirst_N91706 = false;
+						jfirst_N92046 = false;
 						if ((!jt(jb((l_index2 < l_height))))) {
 							break;
 						};
@@ -544,12 +544,12 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 		};
 		{
 			let l_i_d1: i64 = 0;
-			let jfirst_N90394: bool = true;
+			let jfirst_N90734: bool = true;
 			for (true) {
-				if ((!jfirst_N90394)) {
+				if ((!jfirst_N90734)) {
 					l_i_d1 = ji((l_i_d1 + 1));
 				};
-				jfirst_N90394 = false;
+				jfirst_N90734 = false;
 				if ((!jt(jb((l_i_d1 < l_height_d1))))) {
 					break;
 				};
@@ -564,23 +564,23 @@ fn ImageCopyUtil__m_createImageScale_3__pODZ(this: i64, p_originalImage: i64, p_
 		};
 		{
 			let l_index_d1: i64 = l_halfWidthDelta_d1;
-			let jfirst_N90544: bool = true;
+			let jfirst_N90884: bool = true;
 			for (true) {
-				if ((!jfirst_N90544)) {
+				if ((!jfirst_N90884)) {
 					l_index_d1 = ji((l_index_d1 + 1));
 				};
-				jfirst_N90544 = false;
+				jfirst_N90884 = false;
 				if ((!jt(jb((l_index_d1 < l_width_d1))))) {
 					break;
 				};
 				{
 					let l_index2_d1: i64 = l_halfHeightDelta_d1;
-					let jfirst_N90552: bool = true;
+					let jfirst_N90892: bool = true;
 					for (true) {
-						if ((!jfirst_N90552)) {
+						if ((!jfirst_N90892)) {
 							l_index2_d1 = ji((l_index2_d1 + 1));
 						};
-						jfirst_N90552 = false;
+						jfirst_N90892 = false;
 						if ((!jt(jb((l_index2_d1 < l_height_d1))))) {
 							break;
 						};

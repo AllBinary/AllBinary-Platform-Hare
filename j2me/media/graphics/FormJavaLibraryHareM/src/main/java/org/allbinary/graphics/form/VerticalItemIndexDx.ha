@@ -37,6 +37,6 @@ fn VerticalItemIndexDx__m_getDx_4__pIOII(this: i64, p_index: i64, p_item: i64, p
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;
 	let l_dy: i64 = p_dy;
-	return jm_getXVerticalForm_4__hIOII(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
+	return jm_getXVerticalForm_4__hIOII__xint_ABCustomItem_int_int(VerticalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
 };
 

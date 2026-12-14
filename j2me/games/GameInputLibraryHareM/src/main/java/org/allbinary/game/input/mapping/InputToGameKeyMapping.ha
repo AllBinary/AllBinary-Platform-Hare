@@ -78,12 +78,12 @@ fn InputToGameKeyMapping__new_0() i64 = {
 fn InputToGameKeyMapping__m_clear_0(this: i64) i64 = {
 	{
 		let l_index: i64 = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1));
-		let jfirst_N75509: bool = true;
+		let jfirst_N75587: bool = true;
 		for (true) {
-			if ((!jfirst_N75509)) {
+			if ((!jfirst_N75587)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N75509 = false;
+			jfirst_N75587 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -113,12 +113,12 @@ fn InputToGameKeyMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping:
 	let l_inputToGameKeyMapping: i64 = p_inputToGameKeyMapping;
 	{
 		let l_index: i64 = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1));
-		let jfirst_N75745: bool = true;
+		let jfirst_N75823: bool = true;
 		for (true) {
-			if ((!jfirst_N75745)) {
+			if ((!jfirst_N75823)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N75745 = false;
+			jfirst_N75823 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -127,7 +127,7 @@ fn InputToGameKeyMapping__m_addMapping_1__pO(this: i64, p_inputToGameKeyMapping:
 				break;
 			};
 			if (jt(jb((l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))))) {
-				jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+				jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
 				if ((jexc != 0)) {
 					break;
 				};
@@ -144,12 +144,12 @@ fn InputToGameKeyMapping__m_addAll_2__pOO(this: i64, p_input: i64, p_list: i64) 
 	let l_list: i64 = p_list;
 	{
 		let l_index: i64 = ji((jm_size_0(l_list) - 1));
-		let jfirst_N76064: bool = true;
+		let jfirst_N76142: bool = true;
 		for (true) {
-			if ((!jfirst_N76064)) {
+			if ((!jfirst_N76142)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N76064 = false;
+			jfirst_N76142 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -157,7 +157,7 @@ fn InputToGameKeyMapping__m_addAll_2__pOO(this: i64, p_input: i64, p_list: i64) 
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_add_2__hOO(this, l_input, l_mappedToInput);
+			jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -171,11 +171,11 @@ fn InputToGameKeyMapping__m_addAll_2__pOO(this: i64, p_input: i64, p_list: i64) 
 fn InputToGameKeyMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
 	let l_input: i64 = p_input;
 	let l_mappedToInput: i64 = p_mappedToInput;
-	InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+	InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_set_2__hOO(this, l_input, l_mappedToInput);
+	jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -184,11 +184,11 @@ fn InputToGameKeyMapping__m_add_2__pOO(this: i64, p_input: i64, p_mappedToInput:
 fn InputToGameKeyMapping__m_remove_2__pOO(this: i64, p_input: i64, p_mappedToInput: i64) i64 = {
 	let l_input: i64 = p_input;
 	let l_mappedToInput: i64 = p_mappedToInput;
-	jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
+	jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+	InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -228,12 +228,12 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI(this: i64, p_id: i64) i64 =
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N77178: bool = true;
+		let jfirst_N77256: bool = true;
 		for (true) {
-			if ((!jfirst_N77178)) {
+			if ((!jfirst_N77256)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N77178 = false;
+			jfirst_N77256 = false;
 			if ((!jt(jb((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this))))))) {
 				break;
 			};
@@ -243,7 +243,7 @@ fn InputToGameKeyMapping__m_getReverseInstance_1__pI(this: i64, p_id: i64) i64 =
 					break;
 				};
 				if (jt(jb((l_input != 0)))) {
-					jm_add_1__hO(l_list, l_input);
+					jm_add_1__hO__xInput(l_list, l_input);
 					if ((jexc != 0)) {
 						break;
 					};
@@ -289,9 +289,9 @@ fn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(this: i64, p_canv
 	let l_smallestKey: i64 = 0;
 	{
 		let l_index: i64 = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-		let jfirst_N78087: bool = true;
+		let jfirst_N78165: bool = true;
 		for (true) {
-			jfirst_N78087 = false;
+			jfirst_N78165 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -316,7 +316,7 @@ fn InputToGameKeyMapping__m_init_1__pO(this: i64, p_canvas: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_smallestKey: i64 = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+		let l_smallestKey: i64 = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -331,9 +331,9 @@ fn InputToGameKeyMapping__m_init_1__pO(this: i64, p_canvas: i64) i64 = {
 			};
 			{
 				let l_index: i64 = jr_alen(l_negativePlatformToGameKeyMapping);
-				let jfirst_N78612: bool = true;
+				let jfirst_N78690: bool = true;
 				for (true) {
-					jfirst_N78612 = false;
+					jfirst_N78690 = false;
 					if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 						break;
 					};
@@ -350,9 +350,9 @@ fn InputToGameKeyMapping__m_init_1__pO(this: i64, p_canvas: i64) i64 = {
 		};
 		{
 			let l_index_d1: i64 = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-			let jfirst_N78762: bool = true;
+			let jfirst_N78840: bool = true;
 			for (true) {
-				jfirst_N78762 = false;
+				jfirst_N78840 = false;
 				if ((!jt(jb((jr_predec(&l_index_d1) >= 0))))) {
 					break;
 				};

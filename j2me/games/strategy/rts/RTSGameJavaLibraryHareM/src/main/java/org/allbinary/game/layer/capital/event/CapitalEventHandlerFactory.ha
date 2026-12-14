@@ -20,12 +20,12 @@ fn CapitalEventHandlerFactory__clinit() i64 = {
 	CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10);
 	{
 		let l_index: i64 = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-		let jfirst_N67645: bool = true;
+		let jfirst_N68855: bool = true;
 		for (true) {
-			if ((!jfirst_N67645)) {
+			if ((!jfirst_N68855)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67645 = false;
+			jfirst_N68855 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -72,12 +72,12 @@ fn CapitalEventHandlerFactory__s_removeAll_0() i64 = {
 	CapitalEventHandlerFactory__clinit();
 	{
 		let l_index: i64 = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1));
-		let jfirst_N67944: bool = true;
+		let jfirst_N69154: bool = true;
 		for (true) {
-			if ((!jfirst_N67944)) {
+			if ((!jfirst_N69154)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67944 = false;
+			jfirst_N69154 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

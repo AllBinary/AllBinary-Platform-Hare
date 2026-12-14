@@ -52,7 +52,7 @@ fn OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this: i64, p_bmp: i64, p_flip: i64) i
 	};
 	return 0;
 };
-fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: i64, p_gl: i64, p_glVersion: i64, p_target: i64, p_level: i64, p_generateMipMap: i64, p_openGLESImage: i64, p_border: i64, p_flip: i64) i64 = {
+fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this: i64, p_gl: i64, p_glVersion: i64, p_target: i64, p_level: i64, p_generateMipMap: i64, p_openGLESImage: i64, p_border: i64, p_flip: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_glVersion: i64 = p_glVersion;
 	let l_target: i64 = p_target;
@@ -67,7 +67,7 @@ fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: i64, p_gl: i64, p_glVersion: 
 	};
 	return 0;
 };
-fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this: i64, p_gl: i64, p_glVersion: i64, p_target: i64, p_level: i64, p_generateMipMap: i64, p_bitmap: i64, p_border: i64, p_flip: i64) i64 = {
+fn OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this: i64, p_gl: i64, p_glVersion: i64, p_target: i64, p_level: i64, p_generateMipMap: i64, p_bitmap: i64, p_border: i64, p_flip: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_glVersion: i64 = p_glVersion;
 	let l_target: i64 = p_target;

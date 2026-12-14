@@ -102,12 +102,12 @@ fn GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this: i64, p_geogra
 	let l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72557: bool = true;
+		let jfirst_N72572: bool = true;
 		for (true) {
-			if ((!jfirst_N72557)) {
+			if ((!jfirst_N72572)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72557 = false;
+			jfirst_N72572 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -132,12 +132,12 @@ fn GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this: i64, p_geographicM
 	let l_basicTopViewGeographicMapCellTypeFactory: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N72922: bool = true;
+		let jfirst_N72937: bool = true;
 		for (true) {
-			if ((!jfirst_N72922)) {
+			if ((!jfirst_N72937)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N72922 = false;
+			jfirst_N72937 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

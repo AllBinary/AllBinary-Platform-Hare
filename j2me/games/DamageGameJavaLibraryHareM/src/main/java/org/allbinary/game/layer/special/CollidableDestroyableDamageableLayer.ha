@@ -117,7 +117,7 @@ fn CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this: i64, p_
 };
 fn CollidableDestroyableDamageableLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	CollidableCompositeLayer__m_paint_1__hO(this, l_graphics);
+	CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -296,7 +296,7 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: i64, p_str
 	if ((jexc != 0)) {
 		return 0;
 	};
-	CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+	CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -311,12 +311,12 @@ fn CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: i64, p_str
 	let l_size: i64 = jr_alen(l_groupInterfaceArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N81261: bool = true;
+		let jfirst_N82082: bool = true;
 		for (true) {
-			if ((!jfirst_N81261)) {
+			if ((!jfirst_N82082)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N81261 = false;
+			jfirst_N82082 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -402,7 +402,7 @@ fn CollidableDestroyableDamageableLayer__m_toString_0(this: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_toStringAppend_1__hO(this, l_stringBuffer);
+	jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 	if ((jexc != 0)) {
 		return 0;
 	};

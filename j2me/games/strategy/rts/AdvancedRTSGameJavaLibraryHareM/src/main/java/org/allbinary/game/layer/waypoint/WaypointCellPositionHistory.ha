@@ -55,11 +55,11 @@ fn WaypointCellPositionHistory__s_getInstance_0() i64 = {
 fn WaypointCellPositionHistory__m_add_2__pOO(this: i64, p_cellPosition: i64, p_layerInterface: i64) i64 = {
 	let l_cellPosition: i64 = p_cellPosition;
 	let l_layerInterface: i64 = p_layerInterface;
-	jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+	jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+	jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -70,16 +70,16 @@ fn WaypointCellPositionHistory__m_addList_2__pOO(this: i64, p_list: i64, p_layer
 	let l_layerInterface: i64 = p_layerInterface;
 	{
 		let l_index: i64 = ji((jm_size_0(l_list) - 1));
-		let jfirst_N68961: bool = true;
+		let jfirst_N68976: bool = true;
 		for (true) {
-			if ((!jfirst_N68961)) {
+			if ((!jfirst_N68976)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N68961 = false;
+			jfirst_N68976 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
-			jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+			jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
 			if ((jexc != 0)) {
 				break;
 			};
@@ -92,7 +92,7 @@ fn WaypointCellPositionHistory__m_addList_2__pOO(this: i64, p_list: i64, p_layer
 };
 fn WaypointCellPositionHistory__m_remove_1__pO(this: i64, p_cellPosition: i64) i64 = {
 	let l_cellPosition: i64 = p_cellPosition;
-	let l_index: i64 = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+	let l_index: i64 = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -112,7 +112,7 @@ fn WaypointCellPositionHistory__m_removeLayer_1__pO(this: i64, p_layerInterface:
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_index: i64 = 0;
 	for (jt(jb((l_index != ((-1)))))) {
-		l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
+		l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -145,22 +145,22 @@ fn WaypointCellPositionHistory__m_clear_0(this: i64) i64 = {
 };
 fn WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: i64, p_cellPosition: i64) i64 = {
 	let l_cellPosition: i64 = p_cellPosition;
-	return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+	return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
 };
 fn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: i64, p_list: i64) i64 = {
 	let l_list: i64 = p_list;
 	{
 		let l_index: i64 = ji((jm_size_0(l_list) - 1));
-		let jfirst_N69772: bool = true;
+		let jfirst_N69787: bool = true;
 		for (true) {
-			if ((!jfirst_N69772)) {
+			if ((!jfirst_N69787)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N69772 = false;
+			jfirst_N69787 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
-			if (jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)))) {
+			if (jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)))) {
 				return 1;
 			};
 		};
@@ -172,7 +172,7 @@ fn WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: i64, p_lis
 };
 fn WaypointCellPositionHistory__m_getLayerInterface_1__pO(this: i64, p_cellPosition: i64) i64 = {
 	let l_cellPosition: i64 = p_cellPosition;
-	let l_index: i64 = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
+	let l_index: i64 = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition);
 	if ((jexc != 0)) {
 		return 0;
 	};

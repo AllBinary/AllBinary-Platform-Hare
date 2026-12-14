@@ -49,12 +49,12 @@ fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 =
 		let l_unitLayer: i64 = 0;
 		{
 			let l_index: i64 = ji((jm_size_0(l_list) - 1));
-			let jfirst_N78922: bool = true;
+			let jfirst_N78937: bool = true;
 			for (true) {
-				if ((!jfirst_N78922)) {
+				if ((!jfirst_N78937)) {
 					l_index = ji((l_index - 1));
 				};
-				jfirst_N78922 = false;
+				jfirst_N78937 = false;
 				if ((!jt(jb((l_index >= 0))))) {
 					break;
 				};
@@ -64,11 +64,11 @@ fn SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: i64, p_anyType: i64) i64 =
 				};
 				if (jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0())))) {
 					l_unitLayer = l_currentRTSLayer;
-					jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer);
+					jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer);
 					if ((jexc != 0)) {
 						break;
 					};
-					jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
+					jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer);
 					if ((jexc != 0)) {
 						break;
 					};

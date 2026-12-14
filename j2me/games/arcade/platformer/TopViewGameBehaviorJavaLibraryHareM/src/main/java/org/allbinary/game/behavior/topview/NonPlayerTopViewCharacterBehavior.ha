@@ -79,7 +79,7 @@ fn NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this: i64, p_la
 			if ((jexc != 0)) {
 				return 0;
 			};
-			jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent);
+			jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent);
 			if ((jexc != 0)) {
 				return 0;
 			};

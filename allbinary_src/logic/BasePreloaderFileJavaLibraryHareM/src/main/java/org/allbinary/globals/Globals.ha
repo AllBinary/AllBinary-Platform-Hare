@@ -64,11 +64,11 @@ fn Globals__m_init_2__pOS(this: i64, p_classLoader: i64, p_pathString: i64) i64 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+	URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader);
+	WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader);
 	if ((jexc != 0)) {
 		return 0;
 	};

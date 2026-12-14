@@ -73,11 +73,11 @@ fn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: i6
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
 	let l_z: i64 = p_z;
-	let l_sourceLayerInterface: i64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
+	let l_sourceLayerInterface: i64 = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_angle: i64 = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
+	let l_angle: i64 = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
 	if ((jexc != 0)) {
 		return 0;
 	};

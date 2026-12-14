@@ -67,7 +67,7 @@ fn ThreadObjectUtil__m_waitObject_1__pO(this: i64, p_anyType: i64) i64 = {
 fn ThreadObjectUtil__m_waitObjectFor_2__pOL(this: i64, p_anyType: i64, p_delay: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
 	let l_delay: i64 = p_delay;
-	jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+	jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
 	if ((jexc != 0)) {
 		return 0;
 	};

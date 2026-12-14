@@ -33,13 +33,13 @@ fn SwtOpenGLESImageBridge__s_addImage_2__pOO(p_util: i64, p_image: i64) i64 = {
 	SwtOpenGLESImageBridge__clinit();
 	let l_util: i64 = p_util;
 	let l_image: i64 = p_image;
-	return jm_addImage_1__hO(l_util, l_image);
+	return jm_addImage_1__hO__xImage(l_util, l_image);
 };
 fn SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(p_util: i64, p_image: i64) i64 = {
 	SwtOpenGLESImageBridge__clinit();
 	let l_util: i64 = p_util;
 	let l_image: i64 = p_image;
-	return jm_isCustomScaling_1__hO(l_util, l_image);
+	return jm_isCustomScaling_1__hO__xImage(l_util, l_image);
 };
 fn SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO(p_image: i64) i64 = {
 	SwtOpenGLESImageBridge__clinit();

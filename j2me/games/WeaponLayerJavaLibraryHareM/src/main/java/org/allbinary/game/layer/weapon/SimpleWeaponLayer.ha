@@ -30,7 +30,7 @@ fn SimpleWeaponLayer__init_8(this: i64, p_name: i64, p_remoteInfo: i64, p_multiP
 		return 0;
 	};
 	SimpleWeaponLayer__initFields(this);
-	jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1));
+	jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1));
 	if ((jexc != 0)) {
 		return 0;
 	};

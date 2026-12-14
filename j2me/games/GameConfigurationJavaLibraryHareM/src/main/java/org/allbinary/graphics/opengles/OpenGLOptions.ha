@@ -42,7 +42,7 @@ fn OpenGLOptions__m_init_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_add_2__hSO(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList);
+		jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getMultipleInstance_0(), jr_str("OpenGL (Complete Restart)"), l_openGLMultipleList);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -58,7 +58,7 @@ fn OpenGLOptions__m_init_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList);
+		jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Version Selector"), l_openGLVersionSelectorMultipleList);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -74,7 +74,7 @@ fn OpenGLOptions__m_init_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_add_2__hSO(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList);
+		jm_add_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__s_getExclusiveInstance_0(), jr_str("OpenGL Image Color RGBA"), l_openGLImageColorMultipleList);
 		if ((jexc != 0)) {
 			return 0;
 		};

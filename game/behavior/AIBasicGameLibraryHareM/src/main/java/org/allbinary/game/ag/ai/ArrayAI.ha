@@ -39,16 +39,16 @@ fn ArrayAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 = {
 	let l_size: i64 = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70194: bool = true;
+		let jfirst_N70209: bool = true;
 		for (true) {
-			if ((!jfirst_N70194)) {
+			if ((!jfirst_N70209)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70194 = false;
+			jfirst_N70209 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager);
+			jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager);
 			if ((jexc != 0)) {
 				break;
 			};

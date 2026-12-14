@@ -56,23 +56,23 @@ fn PropsTileMapPlacementVisitor__m_visit_2__pOA(this: i64, p_lastMap: i64, p_map
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N70340: bool = true;
+		let jfirst_N70367: bool = true;
 		for (true) {
-			if ((!jfirst_N70340)) {
+			if ((!jfirst_N70367)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70340 = false;
+			jfirst_N70367 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
 			{
 				let l_index2: i64 = 0;
-				let jfirst_N70348: bool = true;
+				let jfirst_N70375: bool = true;
 				for (true) {
-					if ((!jfirst_N70348)) {
+					if ((!jfirst_N70375)) {
 						l_index2 = ji((l_index2 + 1));
 					};
-					jfirst_N70348 = false;
+					jfirst_N70375 = false;
 					if ((!jt(jb((l_index2 < l_size2))))) {
 						break;
 					};
@@ -184,12 +184,12 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: i64, p_mapArray: i64, p
 	let l_index3: i64 = ji((l_index - 1));
 	{
 		let l_index4: i64 = ji((l_index2 - 1));
-		let jfirst_N71962: bool = true;
+		let jfirst_N71989: bool = true;
 		for (true) {
-			if ((!jfirst_N71962)) {
+			if ((!jfirst_N71989)) {
 				l_index4 = ji((l_index4 - 1));
 			};
-			jfirst_N71962 = false;
+			jfirst_N71989 = false;
 			if ((!jt(jb((l_index4 > 0))))) {
 				break;
 			};
@@ -201,23 +201,23 @@ fn PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: i64, p_mapArray: i64, p
 				if (jt(jb((jt(jb((l_countX > 10))) && jt(jb((l_countY > 10))))))) {
 					{
 						let l_index5: i64 = ji((l_index3 + 1));
-						let jfirst_N72182: bool = true;
+						let jfirst_N72209: bool = true;
 						for (true) {
-							if ((!jfirst_N72182)) {
+							if ((!jfirst_N72209)) {
 								l_index5 = ji((l_index5 + 1));
 							};
-							jfirst_N72182 = false;
+							jfirst_N72209 = false;
 							if ((!jt(jb((l_index5 < ji((l_index - 1))))))) {
 								break;
 							};
 							{
 								let l_index6: i64 = ji((l_index4 + 1));
-								let jfirst_N72190: bool = true;
+								let jfirst_N72217: bool = true;
 								for (true) {
-									if ((!jfirst_N72190)) {
+									if ((!jfirst_N72217)) {
 										l_index6 = ji((l_index6 + 1));
 									};
-									jfirst_N72190 = false;
+									jfirst_N72217 = false;
 									if ((!jt(jb((l_index6 < ji((l_index2 - 1))))))) {
 										break;
 									};

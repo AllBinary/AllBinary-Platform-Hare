@@ -48,7 +48,7 @@ fn GameMidletEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_eve
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_gameMidletEventListener: i64 = l_eventListenerInterface;
-	jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+	jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

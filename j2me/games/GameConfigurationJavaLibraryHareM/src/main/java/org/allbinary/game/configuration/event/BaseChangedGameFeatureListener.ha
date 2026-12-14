@@ -71,7 +71,7 @@ fn BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: i64, p_game
 };
 fn BaseChangedGameFeatureListener__m_add_1__pO(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
-	jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+	jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -79,7 +79,7 @@ fn BaseChangedGameFeatureListener__m_add_1__pO(this: i64, p_gameFeature: i64) i6
 };
 fn BaseChangedGameFeatureListener__m_remove_1__pO(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
-	jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+	jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -98,7 +98,7 @@ fn BaseChangedGameFeatureListener__m_setChanged_1__pZ(this: i64, p_initialized: 
 };
 fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: i64, p_gameFeature: i64) i64 = {
 	let l_gameFeature: i64 = p_gameFeature;
-	let l_isChanged: i64 = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+	let l_isChanged: i64 = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -110,7 +110,7 @@ fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: i64, p_gameFea
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature));
+	jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -118,7 +118,7 @@ fn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: i64, p_gameFea
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature));
+	jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature));
 	if ((jexc != 0)) {
 		return 0;
 	};

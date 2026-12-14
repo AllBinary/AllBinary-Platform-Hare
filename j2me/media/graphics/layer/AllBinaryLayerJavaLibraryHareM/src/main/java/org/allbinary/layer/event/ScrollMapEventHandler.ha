@@ -48,7 +48,7 @@ fn ScrollMapEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_even
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_scrollMapEventListenerInterface: i64 = (l_eventListenerInterface);
-	jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject);
+	jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -59,7 +59,7 @@ fn PathCacheFactory__m_getSize_0(this: i64) i64 = {
 fn PathCacheFactory__m_add_2__pOO(this: i64, p_pathId: i64, p_list: i64) i64 = {
 	let l_pathId: i64 = p_pathId;
 	let l_list: i64 = p_list;
-	jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
+	jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -67,7 +67,7 @@ fn PathCacheFactory__m_add_2__pOO(this: i64, p_pathId: i64, p_list: i64) i64 = {
 };
 fn PathCacheFactory__m_remove_1__pO(this: i64, p_pathId: i64) i64 = {
 	let l_pathId: i64 = p_pathId;
-	jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId);
+	jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -88,7 +88,7 @@ fn PathCacheFactory__m_removeAll_0(this: i64) i64 = {
 };
 fn PathCacheFactory__m_getOrCreate_1__pO(this: i64, p_pathIdInteger: i64) i64 = {
 	let l_pathIdInteger: i64 = p_pathIdInteger;
-	let l_listCanBeNull: i64 = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
+	let l_listCanBeNull: i64 = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
 	if ((jexc != 0)) {
 		return 0;
 	};

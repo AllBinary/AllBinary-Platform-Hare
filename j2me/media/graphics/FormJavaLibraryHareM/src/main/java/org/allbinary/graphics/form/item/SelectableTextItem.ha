@@ -41,7 +41,7 @@ fn SelectableTextItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

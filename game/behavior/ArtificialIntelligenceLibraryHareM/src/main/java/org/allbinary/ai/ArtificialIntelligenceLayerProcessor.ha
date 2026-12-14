@@ -34,7 +34,7 @@ fn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this: i64, p_allBin
 	let l_layerInterface: i64 = p_layerInterface;
 	let l_index: i64 = p_index;
 	let l_artificialIntelligenceCompositeInterface: i64 = l_layerInterface;
-	jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+	jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
 	if ((jexc != 0)) {
 		return 0;
 	};

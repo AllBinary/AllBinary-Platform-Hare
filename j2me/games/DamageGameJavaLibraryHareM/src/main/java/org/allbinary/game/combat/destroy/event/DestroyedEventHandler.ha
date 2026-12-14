@@ -51,8 +51,8 @@ fn DestroyedEventHandler__new_0() i64 = {
 };
 fn DestroyedEventHandler__m_addListener_1__pO(this: i64, p_collidableDestroyableDamageableLayer: i64) i64 = {
 	let l_collidableDestroyableDamageableLayer: i64 = p_collidableDestroyableDamageableLayer;
-	if (jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) {
-		jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer);
+	if (jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)))) {
+		jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -72,11 +72,11 @@ fn DestroyedEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 };
 fn DestroyedEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
-	jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface);
+	jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -86,9 +86,9 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 =
 	let l_eventObject: i64 = p_eventObject;
 	{
 		let l_index: i64 = jm_size_0(DestroyedEventHandler__uget_list(this));
-		let jfirst_N74330: bool = true;
+		let jfirst_N74345: bool = true;
 		for (true) {
-			jfirst_N74330 = false;
+			jfirst_N74345 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -97,7 +97,7 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 =
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject);
+				jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject);
 				if ((jexc != 0)) {
 					break;
 				};
@@ -119,7 +119,7 @@ fn DestroyedEventHandler__m_fireEvent_1__pO(this: i64, p_eventObject: i64) i64 =
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+	BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -129,7 +129,7 @@ fn DestroyedEventHandler__m_process_2__pOO(this: i64, p_eventObject: i64, p_even
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_destroyedEventListenerInterface: i64 = l_eventListenerInterface;
-	jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject);
+	jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

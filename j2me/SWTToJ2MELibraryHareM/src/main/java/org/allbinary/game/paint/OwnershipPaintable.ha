@@ -96,7 +96,7 @@ fn OwnershipPaintable__m_getBasicColorP_0(this: i64) i64 = {
 };
 fn OwnershipPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

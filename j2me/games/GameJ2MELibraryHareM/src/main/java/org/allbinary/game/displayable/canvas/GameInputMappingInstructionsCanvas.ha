@@ -99,7 +99,7 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: i64, p_cmdList
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setCommandListener_1__hO(this, l_cmdListener);
+	jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -107,11 +107,11 @@ fn GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: i64, p_cmdList
 };
 fn GameInputMappingInstructionsCanvas__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -135,7 +135,7 @@ fn GameInputMappingInstructionsCanvas__m_paint_1__pO(this: i64, p_graphics: i64)
 	if ((jexc != 0)) {
 		return 0;
 	};
-	GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+	GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

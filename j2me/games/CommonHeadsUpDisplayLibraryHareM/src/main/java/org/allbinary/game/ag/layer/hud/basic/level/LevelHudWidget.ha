@@ -74,7 +74,7 @@ fn LevelHudWidget__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+	BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -63,16 +63,16 @@ fn ImageToRotationImageArrayUtil__m_generate_3__pOII(this: i64, p_image: i64, p_
 	};
 	{
 		let l_index: i64 = 1;
-		let jfirst_N70815: bool = true;
+		let jfirst_N70842: bool = true;
 		for (true) {
-			if ((!jfirst_N70815)) {
+			if ((!jfirst_N70842)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N70815 = false;
+			jfirst_N70842 = false;
 			if ((!jt(jb((l_index < l_totalFrames))))) {
 				break;
 			};
-			jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
+			jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))));
 			if ((jexc != 0)) {
 				break;
 			};

@@ -37,7 +37,7 @@ fn UpgradableWideRTSLayerPaintable__new_1(p_upgradableRTSLayerHudPaintable: i64)
 };
 fn UpgradableWideRTSLayerPaintable__m_update_1__pO(this: i64, p_rtsLayer: i64) i64 = {
 	let l_rtsLayer: i64 = p_rtsLayer;
-	RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
+	RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};

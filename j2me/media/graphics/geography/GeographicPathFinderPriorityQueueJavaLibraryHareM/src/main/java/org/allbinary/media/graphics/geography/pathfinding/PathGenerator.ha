@@ -53,7 +53,7 @@ fn PathGenerator__m_getInstanceNoCache_3__pOOI(this: i64, p_geographicMapInterfa
 	let l_geographicMapInterface: i64 = p_geographicMapInterface;
 	let l_pathFindingInfo: i64 = p_pathFindingInfo;
 	let l_totalPaths: i64 = p_totalPaths;
-	let l_geographicMapCellPositionBasicArrayList: i64 = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+	let l_geographicMapCellPositionBasicArrayList: i64 = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -86,7 +86,7 @@ fn PathGenerator__m_create_3__pOOI(this: i64, p_geographicMapInterface: i64, p_p
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_geographicMapCellPositionBasicArrayList: i64 = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+	let l_geographicMapCellPositionBasicArrayList: i64 = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -109,7 +109,7 @@ fn PathGenerator__m_createN_4__pOOIO(this: i64, p_geographicMapInterface: i64, p
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_geographicMapCellPositionBasicArrayList: i64 = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+	let l_geographicMapCellPositionBasicArrayList: i64 = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
 	if ((jexc != 0)) {
 		return 0;
 	};

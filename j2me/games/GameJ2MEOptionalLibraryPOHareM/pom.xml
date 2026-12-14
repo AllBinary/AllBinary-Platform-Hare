@@ -63,7 +63,7 @@
         <module>../../../../workhare/j2me/media/graphics/FormJSEJavaLibraryHareM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryHareM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryHareM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryHareM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryHareM</module>-->
 

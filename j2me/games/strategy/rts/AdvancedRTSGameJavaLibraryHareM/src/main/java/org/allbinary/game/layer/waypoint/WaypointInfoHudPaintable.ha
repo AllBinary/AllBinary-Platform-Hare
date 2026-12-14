@@ -40,7 +40,7 @@ fn WaypointInfoHudPaintable__new_0() i64 = {
 };
 fn WaypointInfoHudPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+	SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -80,11 +80,11 @@ fn WaypointInfoHudPaintable__m_getRtsLayer_0(this: i64) i64 = {
 };
 fn WaypointInfoHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+	SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
+	jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

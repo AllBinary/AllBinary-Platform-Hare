@@ -51,8 +51,8 @@ fn GeographicMapEventHandler__new_0() i64 = {
 };
 fn GeographicMapEventHandler__m_addListener_1__pO(this: i64, p_gameLayer: i64) i64 = {
 	let l_gameLayer: i64 = p_gameLayer;
-	if (jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
-		jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+	if (jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)))) {
+		jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -72,11 +72,11 @@ fn GeographicMapEventHandler__m_removeAllListeners_0(this: i64) i64 = {
 };
 fn GeographicMapEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
-	jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+	jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -85,9 +85,9 @@ fn GeographicMapEventHandler__m_removeListener_1__pO(this: i64, p_eventListenerI
 fn GeographicMapEventHandler__m_fireEvent_0(this: i64) i64 = {
 	{
 		let l_index: i64 = jm_size_0(GeographicMapEventHandler__uget_list(this));
-		let jfirst_N69961: bool = true;
+		let jfirst_N69976: bool = true;
 		for (true) {
-			jfirst_N69961 = false;
+			jfirst_N69976 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};

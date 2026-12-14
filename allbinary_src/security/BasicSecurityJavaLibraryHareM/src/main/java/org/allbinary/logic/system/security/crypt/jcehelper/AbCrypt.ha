@@ -48,7 +48,7 @@ fn AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 = {
 	};
 	for (true) {
 		for (true) {
-			Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
+			Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0());
 			if ((jexc != 0)) {
 				break;
 			};
@@ -77,7 +77,7 @@ fn AbCrypt__m_init_1__pS(this: i64, p_keyAsString: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_secretKey: i64 = jm_generateSecret_1__hO(l_keyFactory, l_keySpec);
+		let l_secretKey: i64 = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec);
 		if ((jexc != 0)) {
 			break;
 		};

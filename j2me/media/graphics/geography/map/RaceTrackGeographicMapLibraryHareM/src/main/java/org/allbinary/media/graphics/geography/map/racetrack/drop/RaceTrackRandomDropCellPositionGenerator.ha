@@ -68,7 +68,7 @@ fn RaceTrackRandomDropCellPositionGenerator__new_0() i64 = {
 fn RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: i64, p_allBinaryGameLayerManager: i64, p_geographicMapInterface: i64) i64 = {
 	let l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
 	let l_geographicMapInterface: i64 = p_geographicMapInterface;
-	RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
+	RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -125,11 +125,11 @@ fn RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this: i64, p_allBinar
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_pickupLayer: i64 = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)));
+	let l_pickupLayer: i64 = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)));
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer);
+	jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};

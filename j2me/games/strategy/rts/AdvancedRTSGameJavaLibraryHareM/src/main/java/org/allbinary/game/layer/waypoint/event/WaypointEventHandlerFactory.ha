@@ -52,12 +52,12 @@ fn WaypointEventHandlerFactory__s_removeAll_0() i64 = {
 	WaypointEventHandlerFactory__clinit();
 	{
 		let l_index: i64 = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1));
-		let jfirst_N67895: bool = true;
+		let jfirst_N69105: bool = true;
 		for (true) {
-			if ((!jfirst_N67895)) {
+			if ((!jfirst_N69105)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N67895 = false;
+			jfirst_N69105 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};

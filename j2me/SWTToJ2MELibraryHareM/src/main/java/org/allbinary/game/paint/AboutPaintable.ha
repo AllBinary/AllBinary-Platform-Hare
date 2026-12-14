@@ -135,7 +135,7 @@ fn AboutPaintable__m_getPaintableArrayInstance_0(this: i64) i64 = {
 };
 fn AboutPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

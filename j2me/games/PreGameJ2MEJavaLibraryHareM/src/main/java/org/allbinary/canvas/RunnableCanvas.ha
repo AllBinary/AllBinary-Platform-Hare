@@ -111,7 +111,7 @@ fn RunnableCanvas__init_3(this: i64, p_commandListener: i64, p_childNameList: i6
 		return 0;
 	};
 	if (jt(jb((l_commandListener != 0)))) {
-		jm_initCommands_1__hO(this, l_commandListener);
+		jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
 		if ((jexc != 0)) {
 			return 0;
 		};

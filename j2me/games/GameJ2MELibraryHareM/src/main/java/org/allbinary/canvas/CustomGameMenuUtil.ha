@@ -35,7 +35,7 @@ fn CustomGameMenuUtil__s_add_1__pO(p_canvas: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	if (jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas))) {
+	if (jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas))) {
 		jexc;
 	} else if (jt(J2MEUtil__s_isHTML_0())) {
 		jexc;

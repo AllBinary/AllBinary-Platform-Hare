@@ -77,11 +77,11 @@ fn CanvasDrawLineString__m_paint_3__pOSI(this: i64, p_graphics: i64, p_string: i
 	let l_graphics: i64 = p_graphics;
 	let l_string: i64 = p_string;
 	let l_line: i64 = p_line;
-	jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this)))))));
+	jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this)))))));
 	if ((jexc != 0)) {
 		return 0;
 	};

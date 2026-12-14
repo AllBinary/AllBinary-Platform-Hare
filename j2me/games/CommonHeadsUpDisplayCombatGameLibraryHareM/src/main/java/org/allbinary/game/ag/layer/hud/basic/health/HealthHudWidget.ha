@@ -138,7 +138,7 @@ fn HealthHudWidget__m_onHealthChange_0(this: i64) i64 = {
 };
 fn HealthHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -154,7 +154,7 @@ fn HealthHudWidget__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 				break;
 			};
 			if (jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))))) {
-				jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+				jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
 				if ((jexc != 0)) {
 					break;
 				};

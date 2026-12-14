@@ -31,7 +31,7 @@ fn VectorBaseRotationAnimation__init_4(this: i64, p_angleInfo: i64, p_currentPoi
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setBasicColorP_1__hO(this, l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -165,7 +165,7 @@ fn VectorBaseRotationAnimation__m_getBasicColorP_0(this: i64) i64 = {
 };
 fn VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: i64, p_basicColor: i64) i64 = {
 	let l_basicColor: i64 = p_basicColor;
-	RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+	RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -46,7 +46,7 @@ fn LogConfigTypeFactory__init_0(this: i64) i64 = {
 		return 0;
 	};
 	LogConfigTypeFactory__initFields(this);
-	jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
+	jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this));
 	if ((jexc != 0)) {
 		return 0;
 	};

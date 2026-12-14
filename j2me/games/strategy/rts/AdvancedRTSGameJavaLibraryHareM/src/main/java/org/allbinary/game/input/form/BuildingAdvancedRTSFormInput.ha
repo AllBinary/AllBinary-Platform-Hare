@@ -46,7 +46,7 @@ fn BuildingAdvancedRTSFormInput__new_2(p_groupInterface: i64, p_isUnitProducer: 
 };
 fn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: i64, p_allBinaryGameLayerManager: i64) i64 = {
 	let l_allBinaryGameLayerManager: i64 = p_allBinaryGameLayerManager;
-	BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+	BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -93,13 +93,13 @@ fn BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: i64, p_rtsPl
 		};
 		return 0;
 	};
-	return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface);
+	return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface);
 };
 fn BuildingAdvancedRTSFormInput__m_add_3__pOOO(this: i64, p_rtsPlayerLayerInterface: i64, p_layerManager: i64, p_layerInterface: i64) i64 = {
 	let l_rtsPlayerLayerInterface: i64 = p_rtsPlayerLayerInterface;
 	let l_layerManager: i64 = p_layerManager;
 	let l_layerInterface: i64 = p_layerInterface;
-	jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
+	jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -113,7 +113,7 @@ fn BuildingAdvancedRTSFormInput__m_add_3__pOOO(this: i64, p_rtsPlayerLayerInterf
 			return 0;
 		};
 	};
-	BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
+	BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

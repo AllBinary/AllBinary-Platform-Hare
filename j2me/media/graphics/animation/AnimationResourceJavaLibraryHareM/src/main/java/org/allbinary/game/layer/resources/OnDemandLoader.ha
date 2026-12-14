@@ -48,7 +48,7 @@ fn OnDemandLoader__m_init_3__pOIS(this: i64, p_imageCache: i64, p_level: i64, p_
 		if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
 			return 0;
 		};
-		jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+		jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -57,7 +57,7 @@ fn OnDemandLoader__m_init_3__pOIS(this: i64, p_imageCache: i64, p_level: i64, p_
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+		jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -72,9 +72,9 @@ fn OnDemandLoader__m_initAll_2__pOS(this: i64, p_imageCache: i64, p_loadingStrin
 	let l_onDemandResources: i64 = 0;
 	{
 		let l_onDemandIndex: i64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-		let jfirst_N70714: bool = true;
+		let jfirst_N70819: bool = true;
 		for (true) {
-			jfirst_N70714 = false;
+			jfirst_N70819 = false;
 			if ((!jt(jb((jr_predec(&l_onDemandIndex) >= 0))))) {
 				break;
 			};
@@ -117,9 +117,9 @@ fn OnDemandLoader__m_initLevel_4__pOOIS(this: i64, p_layerPlacementInterfaceBasi
 	let l_onDemandResources: i64 = 0;
 	{
 		let l_onDemandIndex: i64 = jr_alen(l_onDemandArray);
-		let jfirst_N71338: bool = true;
+		let jfirst_N71443: bool = true;
 		for (true) {
-			jfirst_N71338 = false;
+			jfirst_N71443 = false;
 			if ((!jt(jb((jr_predec(&l_onDemandIndex) >= 0))))) {
 				break;
 			};

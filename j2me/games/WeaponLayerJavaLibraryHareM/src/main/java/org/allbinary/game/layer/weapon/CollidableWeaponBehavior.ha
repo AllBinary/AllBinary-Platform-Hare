@@ -70,7 +70,7 @@ fn CollidableWeaponBehavior__m_init_1__pO(this: i64, p_sourceLayerInterface: i64
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setOwnerLayerInterface_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface);
+	jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -79,9 +79,9 @@ fn CollidableWeaponBehavior__m_init_1__pO(this: i64, p_sourceLayerInterface: i64
 fn CollidableWeaponBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collisionLayer: i64 = p_collisionLayer;
-	if (jt(jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer))) {
+	if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer))) {
 		if (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))))) {
-			return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer);
+			return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer);
 		};
 	};
 	return 0;
@@ -89,7 +89,7 @@ fn CollidableWeaponBehavior__m_isCollision_2__pOO(this: i64, p_ownerLayer: i64, 
 fn CollidableWeaponBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_collisionLayer: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collisionLayer: i64 = p_collisionLayer;
-	CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer);
+	CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -99,10 +99,10 @@ fn CollidableWeaponBehavior__m_collide_2__pOO(this: i64, p_ownerLayer: i64, p_co
 fn CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this: i64, p_ownerLayer: i64, p_collidableInterfaceCompositeInterface: i64) i64 = {
 	let l_ownerLayer: i64 = p_ownerLayer;
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
-	if (jt(jm_isCollidable_1__hO(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface))) {
+	if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface))) {
 		let l_layerInterface: i64 = l_collidableInterfaceCompositeInterface;
 		if (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0))))) {
-			if (jt(jm_isCollision_2__hOO(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface))) {
+			if (jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface))) {
 				return 1;
 			};
 		};
@@ -114,7 +114,7 @@ fn CollidableWeaponBehavior__m_collideInterface_2__pOO(this: i64, p_ownerLayer: 
 	let l_collidableInterfaceCompositeInterface: i64 = p_collidableInterfaceCompositeInterface;
 	let l_ownerDamageableInterface: i64 = l_ownerLayer;
 	let l_damageableInterface: i64 = l_collidableInterfaceCompositeInterface;
-	jm_process_2__hOO(CollidableWeaponBehavior__uget_damageUtil(this), l_ownerDamageableInterface, l_damageableInterface);
+	jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableWeaponBehavior__uget_damageUtil(this), l_ownerDamageableInterface, l_damageableInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

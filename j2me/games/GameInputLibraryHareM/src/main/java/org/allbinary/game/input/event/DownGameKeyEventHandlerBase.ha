@@ -58,8 +58,8 @@ fn DownGameKeyEventHandlerBase__new_0() i64 = {
 };
 fn DownGameKeyEventHandlerBase__m_addListener_1__pO(this: i64, p_playerGameInput: i64) i64 = {
 	let l_playerGameInput: i64 = p_playerGameInput;
-	if (jt(jnot(jm_contains_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
-		jm_add_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+	if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput)))) {
+		jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -79,11 +79,11 @@ fn DownGameKeyEventHandlerBase__m_removeAllListeners_0(this: i64) i64 = {
 };
 fn DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
-	jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+	jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+	BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -91,11 +91,11 @@ fn DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: i64, 
 };
 fn DownGameKeyEventHandlerBase__m_removeListener_1__pO(this: i64, p_eventListenerInterface: i64) i64 = {
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
-	jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+	jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+	BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -116,7 +116,7 @@ fn DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this: i64, p_eventObject: i64)
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+				jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
 				if ((jexc != 0)) {
 					break;
 				};
@@ -138,7 +138,7 @@ fn DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this: i64, p_eventObject: i64)
 	if ((jexc != 0)) {
 		return 0;
 	};
-	BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+	BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -148,7 +148,7 @@ fn DownGameKeyEventHandlerBase__m_process_2__pOO(this: i64, p_eventObject: i64, 
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_downGameKeyEventListenerInterface: i64 = l_eventListenerInterface;
-	jm_onDownGameKeyEvent_1__hO(l_downGameKeyEventListenerInterface, l_eventObject);
+	jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_downGameKeyEventListenerInterface, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

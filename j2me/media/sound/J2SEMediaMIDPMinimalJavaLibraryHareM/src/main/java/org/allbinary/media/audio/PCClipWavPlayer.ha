@@ -33,11 +33,11 @@ fn PCClipWavPlayer__init_1(this: i64, p_inputStream: i64) i64 = {
 		return 0;
 	};
 	for (true) {
-		l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream);
+		l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream);
 		if ((jexc != 0)) {
 			break;
 		};
-		l_clip = jm_create_1__hO(this, l_audioInputStream);
+		l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -78,7 +78,7 @@ fn PCClipWavPlayer__new_1(p_inputStream: i64) i64 = {
 	return this;
 };
 fn PCClipWavPlayer__m_close_0(this: i64) i64 = {
-	jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
+	jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -103,7 +103,7 @@ fn PCClipWavPlayer__m_getContentType_0(this: i64) i64 = {
 	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 };
 fn PCClipWavPlayer__m_start_0(this: i64) i64 = {
-	jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
+	jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -138,14 +138,14 @@ fn PCClipWavPlayer__m_create_1__pO(this: i64, p_audioInputStream: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_open_1__hO(l_clip, l_audioInputStream);
+	jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return l_clip;
 };
 fn PCClipWavPlayer__m_stop_0(this: i64) i64 = {
-	jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
+	jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -215,12 +215,12 @@ fn PCClipWavPlayer__m_update_1__pO(this: i64, p_event: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N85687: bool = true;
+			let jfirst_N85747: bool = true;
 			for (true) {
-				if ((!jfirst_N85687)) {
+				if ((!jfirst_N85747)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N85687 = false;
+				jfirst_N85747 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};

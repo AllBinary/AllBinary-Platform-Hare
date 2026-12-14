@@ -51,7 +51,7 @@ fn AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_graphics: 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics);
+	SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -65,7 +65,7 @@ fn AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_x: i
 	if ((jexc != 0)) {
 		return 0;
 	};
-	SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+	SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -77,7 +77,7 @@ fn AdjustedSpriteIndexedAnimation__m_paint_1__pO(this: i64, p_g: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+	SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -101,7 +101,7 @@ fn VisibleCellPositionsSingleton__m_init_1__pO(this: i64, p_simpleTiledLayer: i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer);
+	jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer);
 	if ((jexc != 0)) {
 		return 0;
 	};

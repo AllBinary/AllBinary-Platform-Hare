@@ -69,7 +69,7 @@ fn HighScoreRunnable__m_run_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+		jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
 		if ((jexc != 0)) {
 			break;
 		};

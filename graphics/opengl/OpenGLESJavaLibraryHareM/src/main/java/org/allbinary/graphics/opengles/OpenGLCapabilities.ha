@@ -292,7 +292,7 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) i64 = {
 		};
 		if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
 			if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+				jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
 				if ((jexc != 0)) {
 					break;
 				};
@@ -313,7 +313,7 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) i64 = {
 				if ((jexc != 0)) {
 					break;
 				};
-				jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+				jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
 				if ((jexc != 0)) {
 					break;
 				};
@@ -331,7 +331,7 @@ fn OpenGLCapabilities__m_initCapabilities_1__pO(this: i64, p_gl: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+			jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
 			if ((jexc != 0)) {
 				break;
 			};
@@ -540,7 +540,7 @@ fn OpenGLCapabilities__m_toString_0(this: i64) i64 = {
 		if ((jexc != 0)) {
 			break;
 		};
-		let l_list: i64 = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+		let l_list: i64 = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
 		if ((jexc != 0)) {
 			break;
 		};
@@ -550,12 +550,12 @@ fn OpenGLCapabilities__m_toString_0(this: i64) i64 = {
 		};
 		{
 			let l_index: i64 = 0;
-			let jfirst_N79144: bool = true;
+			let jfirst_N80327: bool = true;
 			for (true) {
-				if ((!jfirst_N79144)) {
+				if ((!jfirst_N80327)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N79144 = false;
+				jfirst_N80327 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};

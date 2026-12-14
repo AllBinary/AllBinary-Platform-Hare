@@ -30,23 +30,23 @@ fn KeyPressesAI__init_3(this: i64, p_hashtable: i64, p_ownerLayerInterface: i64,
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_objectArray: i64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+	let l_objectArray: i64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	let l_size: i64 = jr_alen(l_objectArray);
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71134: bool = true;
+		let jfirst_N71192: bool = true;
 		for (true) {
-			if ((!jfirst_N71134)) {
+			if ((!jfirst_N71192)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71134 = false;
+			jfirst_N71192 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)));
+			jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -71,12 +71,12 @@ fn KeyPressesAI__m_processAI_1__pO(this: i64, p_allBinaryLayerManager: i64) i64 
 	if (jt(KeyPressesAI__uget_on(this))) {
 		{
 			let l_index: i64 = 0;
-			let jfirst_N71417: bool = true;
+			let jfirst_N71475: bool = true;
 			for (true) {
-				if ((!jfirst_N71417)) {
+				if ((!jfirst_N71475)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N71417 = false;
+				jfirst_N71475 = false;
 				if ((!jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this))))))) {
 					break;
 				};

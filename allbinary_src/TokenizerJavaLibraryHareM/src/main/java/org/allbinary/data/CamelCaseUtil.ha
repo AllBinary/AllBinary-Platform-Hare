@@ -67,7 +67,7 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuil
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+	jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -78,12 +78,12 @@ fn CamelCaseUtil__m_getAsCamelCase_2__pSO(this: i64, p_string: i64, p_stringBuil
 	let l_word: i64 = 0;
 	{
 		let l_i: i64 = 0;
-		let jfirst_N68086: bool = true;
+		let jfirst_N69269: bool = true;
 		for (true) {
-			if ((!jfirst_N68086)) {
+			if ((!jfirst_N69269)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N68086 = false;
+			jfirst_N69269 = false;
 			if ((!jt(jb((l_i < l_size))))) {
 				break;
 			};

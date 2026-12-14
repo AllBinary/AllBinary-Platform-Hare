@@ -138,7 +138,7 @@ fn AllBinaryLayer__m_isVisible_0(this: i64) i64 = {
 };
 fn AllBinaryLayer__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	Layer__m_paint_1__hO(this, l_graphics);
+	Layer__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -312,7 +312,7 @@ fn AllBinaryLayer__m_toString_0(this: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_toStringAppend_1__hO(this, l_stringBuffer);
+	jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -114,12 +114,12 @@ fn PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N79276: bool = true;
+		let jfirst_N79412: bool = true;
 		for (true) {
-			if ((!jfirst_N79276)) {
+			if ((!jfirst_N79412)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N79276 = false;
+			jfirst_N79412 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -192,7 +192,7 @@ fn PacePatrolAI__m_onMovement_1__pO(this: i64, p_trackingEvent: i64) i64 = {
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+	jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
 	if ((jexc != 0)) {
 		return 0;
 	};

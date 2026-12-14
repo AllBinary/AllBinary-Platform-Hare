@@ -43,12 +43,12 @@ fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: i64) i64 = {
 	let l_gameKeyEvent: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N76742: bool = true;
+		let jfirst_N76820: bool = true;
 		for (true) {
-			if ((!jfirst_N76742)) {
+			if ((!jfirst_N76820)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N76742 = false;
+			jfirst_N76820 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -56,7 +56,7 @@ fn DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: i64) i64 = {
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
+			jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()));
 			if ((jexc != 0)) {
 				break;
 			};

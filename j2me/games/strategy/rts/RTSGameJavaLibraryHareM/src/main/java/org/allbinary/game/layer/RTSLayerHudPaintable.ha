@@ -55,7 +55,7 @@ fn RTSLayerHudPaintable__new_0() i64 = {
 };
 fn RTSLayerHudPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+	SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -93,19 +93,19 @@ fn RTSLayerHudPaintable__m_updateSelectionInfo_0(this: i64) i64 = {
 };
 fn RTSLayerHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+	SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	let l_size: i64 = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
 	{
 		let l_index: i64 = 0;
-		let jfirst_N77858: bool = true;
+		let jfirst_N77873: bool = true;
 		for (true) {
-			if ((!jfirst_N77858)) {
+			if ((!jfirst_N77873)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N77858 = false;
+			jfirst_N77873 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

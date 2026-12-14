@@ -48,7 +48,7 @@ fn HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: i64, p_g: i64
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paintXY_3__hOII(this, l_g, l_x, l_y);
+	jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -62,7 +62,7 @@ fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(this, l_g);
+	jm_paint_1__hO__xGraphics(this, l_g);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -70,7 +70,7 @@ fn HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: i64, p_g: i64, p_
 };
 fn HackRotationSpriteIndexedAnimation__m_paint_1__pO(this: i64, p_g: i64) i64 = {
 	let l_g: i64 = p_g;
-	jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
+	jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
 	if ((jexc != 0)) {
 		return 0;
 	};

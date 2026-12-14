@@ -62,7 +62,7 @@ fn ThreadUtil__m_isRunning_1__pO(this: i64, p_thread: i64) i64 = {
 };
 fn ThreadUtil__m_join_1__pO(this: i64, p_thread: i64) i64 = {
 	let l_thread: i64 = p_thread;
-	if (jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread))) {
+	if (jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread))) {
 		jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this));
 		if ((jexc != 0)) {
 			return 0;

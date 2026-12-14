@@ -111,7 +111,7 @@ fn OpenGLESGL11VBOImage__m_initVertices_0(this: i64) i64 = {
 fn OpenGLESGL11VBOImage__m_set_1__pO(this: i64, p_gl: i64) i64 = {
 	let l_gl: i64 = p_gl;
 	let l_gl10: i64 = l_gl;
-	if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10))) {
+	if (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10))) {
 		jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
 		if ((jexc != 0)) {
 			return 0;

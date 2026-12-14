@@ -44,7 +44,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_size: i64 = jm_getSize_1__hO(l_vectorUtil, l_vector);
+	let l_size: i64 = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -68,21 +68,21 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 	let l_command: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N73682: bool = true;
+		let jfirst_N73899: bool = true;
 		for (true) {
-			if ((!jfirst_N73682)) {
+			if ((!jfirst_N73899)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N73682 = false;
+			jfirst_N73899 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+			l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
 			if ((jexc != 0)) {
 				break;
 			};
 			if (jt(jb((jm_getPriority_0(l_command) < l_priorityLimit)))) {
-				let l_aBoolean: i64 = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+				let l_aBoolean: i64 = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
 				if ((jexc != 0)) {
 					break;
 				};
@@ -91,7 +91,7 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 					if ((jexc != 0)) {
 						break;
 					};
-					jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+					jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
 					if ((jexc != 0)) {
 						break;
 					};
@@ -109,12 +109,12 @@ fn CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: i64, p_vector: i64, 
 	let l_size2: i64 = jr_alen(l_textItemArray);
 	{
 		let l_index_d1: i64 = 0;
-		let jfirst_N74217: bool = true;
+		let jfirst_N74434: bool = true;
 		for (true) {
-			if ((!jfirst_N74217)) {
+			if ((!jfirst_N74434)) {
 				l_index_d1 = ji((l_index_d1 + 1));
 			};
-			jfirst_N74217 = false;
+			jfirst_N74434 = false;
 			if ((!jt(jb((l_index_d1 < l_size2))))) {
 				break;
 			};

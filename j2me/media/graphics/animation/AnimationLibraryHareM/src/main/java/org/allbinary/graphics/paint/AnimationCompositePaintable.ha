@@ -34,7 +34,7 @@ fn AnimationCompositePaintable__new_1(p_animationInterface: i64) i64 = {
 };
 fn AnimationCompositePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
+	jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -42,7 +42,7 @@ fn AnimationCompositePaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = 
 };
 fn AnimationCompositePaintable__m_paintThreed_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
+	jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
 	if ((jexc != 0)) {
 		return 0;
 	};

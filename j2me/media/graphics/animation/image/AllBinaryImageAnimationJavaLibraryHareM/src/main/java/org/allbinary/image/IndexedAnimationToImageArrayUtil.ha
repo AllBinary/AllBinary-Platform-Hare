@@ -43,12 +43,12 @@ fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_heigh
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N71234: bool = true;
+		let jfirst_N71261: bool = true;
 		for (true) {
-			if ((!jfirst_N71234)) {
+			if ((!jfirst_N71261)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N71234 = false;
+			jfirst_N71261 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -56,7 +56,7 @@ fn IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: i64, p_heigh
 			if ((jexc != 0)) {
 				break;
 			};
-			jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
+			jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface));
 			if ((jexc != 0)) {
 				break;
 			};

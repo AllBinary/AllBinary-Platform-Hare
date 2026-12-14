@@ -51,7 +51,7 @@ fn GeologicalResourceInfoHudPaintable__new_0() i64 = {
 };
 fn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+	WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -78,9 +78,9 @@ fn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: i64) i64 = 
 	let l_total: i64 = 0;
 	{
 		let l_index: i64 = jm_size_0(l_list);
-		let jfirst_N77123: bool = true;
+		let jfirst_N77138: bool = true;
 		for (true) {
-			jfirst_N77123 = false;
+			jfirst_N77138 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -105,7 +105,7 @@ fn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: i64) i64 = 
 };
 fn GeologicalResourceInfoHudPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics);
+	WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

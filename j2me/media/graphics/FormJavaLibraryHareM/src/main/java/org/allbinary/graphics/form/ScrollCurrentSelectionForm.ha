@@ -62,7 +62,7 @@ fn ScrollCurrentSelectionForm__new_8(p_title: i64, p_items: i64, p_formPaintable
 fn ScrollCurrentSelectionForm__m_init_2__pOO(this: i64, p_rectangle: i64, p_formType: i64) i64 = {
 	let l_rectangle: i64 = p_rectangle;
 	let l_formType: i64 = p_formType;
-	ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType);
+	ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -133,12 +133,12 @@ fn ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: i64) i64 = {
 	let l_item: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75084: bool = true;
+		let jfirst_N75104: bool = true;
 		for (true) {
-			if ((!jfirst_N75084)) {
+			if ((!jfirst_N75104)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75084 = false;
+			jfirst_N75104 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -180,12 +180,12 @@ fn ScrollCurrentSelectionForm__m_processVerticalForm_0(this: i64) i64 = {
 	let l_item2: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N75641: bool = true;
+		let jfirst_N75661: bool = true;
 		for (true) {
-			if ((!jfirst_N75641)) {
+			if ((!jfirst_N75661)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N75641 = false;
+			jfirst_N75661 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
@@ -233,7 +233,7 @@ fn ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this: i64, p_in
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;
 	let l_dy: i64 = p_dy;
-	return jm_getDiffX_1__hO(this, l_item);
+	return jm_getDiffX_1__hO__xABCustomItem(this, l_item);
 };
 fn ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
 	let l_index: i64 = p_index;
@@ -247,7 +247,7 @@ fn ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this: i64, p_index: i
 	let l_item: i64 = p_item;
 	let l_dx: i64 = p_dx;
 	let l_dy: i64 = p_dy;
-	return ji((jm_getDiffX_1__hO(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)));
+	return ji((jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)));
 };
 fn ScrollCurrentSelectionForm__m_getDiffX_1__pO(this: i64, p_item: i64) i64 = {
 	let l_item: i64 = p_item;
@@ -286,12 +286,12 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 		let l_item: i64 = 0;
 		{
 			let l_index: i64 = 0;
-			let jfirst_N77097: bool = true;
+			let jfirst_N77117: bool = true;
 			for (true) {
-				if ((!jfirst_N77097)) {
+				if ((!jfirst_N77117)) {
 					l_index = ji((l_index + 1));
 				};
-				jfirst_N77097 = false;
+				jfirst_N77117 = false;
 				if ((!jt(jb((l_index < l_size))))) {
 					break;
 				};
@@ -299,25 +299,25 @@ fn ScrollCurrentSelectionForm__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 				if ((jexc != 0)) {
 					break;
 				};
-				let l_diffX: i64 = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this));
+				let l_diffX: i64 = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this), ScrollCurrentSelectionForm__uget_dy(this));
 				if ((jexc != 0)) {
 					break;
 				};
 				if (jt(jb((l_index == jm_getSelectedIndex_0(this))))) {
-					l_delta = jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+					l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
 					if ((jexc != 0)) {
 						break;
 					};
-					jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+					jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
 					if ((jexc != 0)) {
 						break;
 					};
 				} else {
-					l_delta = jm_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
+					l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY);
 					if ((jexc != 0)) {
 						break;
 					};
-					jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
+					jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY);
 					if ((jexc != 0)) {
 						break;
 					};

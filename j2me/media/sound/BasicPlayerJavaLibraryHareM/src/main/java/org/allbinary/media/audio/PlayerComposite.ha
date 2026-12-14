@@ -52,7 +52,7 @@ fn PlayerComposite__new_2(p_player: i64, p_repeatTime: i64) i64 = {
 };
 fn PlayerComposite__m_addPlayerListener_1__pO(this: i64, p_playerListener: i64) i64 = {
 	let l_playerListener: i64 = p_playerListener;
-	jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+	jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -60,7 +60,7 @@ fn PlayerComposite__m_addPlayerListener_1__pO(this: i64, p_playerListener: i64) 
 };
 fn PlayerComposite__m_removePlayerListener_1__pO(this: i64, p_playerListener: i64) i64 = {
 	let l_playerListener: i64 = p_playerListener;
-	jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+	jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
 	if ((jexc != 0)) {
 		return 0;
 	};

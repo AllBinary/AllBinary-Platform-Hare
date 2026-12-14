@@ -69,7 +69,7 @@ fn StartIntermissionPaintable__init_4(this: i64, p_gameCanvas: i64, p_stringArra
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setBasicColorP_1__hO(this, l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -111,7 +111,7 @@ fn StartIntermissionPaintable__m_updateMeasurement_1__pO(this: i64, p_graphics: 
 };
 fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -134,12 +134,12 @@ fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_beginWidth: i64 = 0;
 	{
 		let l_index: i64 = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1));
-		let jfirst_N83722: bool = true;
+		let jfirst_N83800: bool = true;
 		for (true) {
-			if ((!jfirst_N83722)) {
+			if ((!jfirst_N83800)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N83722 = false;
+			jfirst_N83800 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -163,7 +163,7 @@ fn StartIntermissionPaintable__m_paint_1__pO(this: i64, p_graphics: i64) i64 = {
 		return 0;
 	};
 	StartIntermissionPaintable__uset_hasChanged(this, 0);
-	jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+	jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -180,12 +180,12 @@ fn StartIntermissionPaintable__m_update_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1));
-		let jfirst_N84468: bool = true;
+		let jfirst_N84546: bool = true;
 		for (true) {
-			if ((!jfirst_N84468)) {
+			if ((!jfirst_N84546)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N84468 = false;
+			jfirst_N84546 = false;
 			if ((!jt(jb((l_index >= 1))))) {
 				break;
 			};

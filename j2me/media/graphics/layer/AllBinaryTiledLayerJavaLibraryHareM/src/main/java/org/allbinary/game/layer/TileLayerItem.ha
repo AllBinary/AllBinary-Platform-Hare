@@ -69,7 +69,7 @@ fn TileLayerItem__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, p_y: i
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+	jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

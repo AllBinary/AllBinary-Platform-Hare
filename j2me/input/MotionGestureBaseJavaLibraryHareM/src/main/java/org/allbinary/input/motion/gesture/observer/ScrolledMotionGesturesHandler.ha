@@ -48,7 +48,7 @@ fn ScrolledMotionGesturesHandler__m_process_2__pOO(this: i64, p_eventObject: i64
 	let l_eventObject: i64 = p_eventObject;
 	let l_eventListenerInterface: i64 = p_eventListenerInterface;
 	let l_baseMotionGestureEventListener: i64 = l_eventListenerInterface;
-	jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+	jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject);
 	if ((jexc != 0)) {
 		return 0;
 	};

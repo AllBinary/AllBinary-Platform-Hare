@@ -62,7 +62,7 @@ fn Points20kPickedUpLayerInterfaceFactory__s_getInstance_0() i64 = {
 };
 fn Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(this: i64, p_sourceLayerInterface: i64) i64 = {
 	let l_sourceLayerInterface: i64 = p_sourceLayerInterface;
-	jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+	jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

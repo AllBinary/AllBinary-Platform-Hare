@@ -30,9 +30,9 @@ fn ComparableObject__new_0() i64 = {
 };
 fn ComparableObject__m_compareTo_1__pO(this: i64, p_anyType: i64) i64 = {
 	let l_anyType: i64 = p_anyType;
-	if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+	if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
 		return ((-1));
-	} else if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+	} else if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) {
 		return 1;
 	};
 	return 0;

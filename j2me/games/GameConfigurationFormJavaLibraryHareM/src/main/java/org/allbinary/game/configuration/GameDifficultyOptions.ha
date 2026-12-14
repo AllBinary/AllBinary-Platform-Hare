@@ -37,7 +37,7 @@ fn GameDifficultyOptions__init_5(this: i64, p_commandListener: i64, p_title: i64
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_initCommands_1__hO(this, l_commandListener);
+	jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -103,7 +103,7 @@ fn GameDifficultyOptions__m_initCommands_1__pO(this: i64, p_cmdListener: i64) i6
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setCommandListener_1__hO(this, l_cmdListener);
+	jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -128,7 +128,7 @@ fn GameDifficultyOptions__m_add_3__pOSI(this: i64, p_list: i64, p_name: i64, p_o
 	let l_list: i64 = p_list;
 	let l_name: i64 = p_name;
 	let l_option: i64 = p_option;
-	let l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+	let l_choiceGroup: i64 = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -161,12 +161,12 @@ fn GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: i64, p_list: i64, p_nam
 	let l_anyType: i64 = 0;
 	{
 		let l_index: i64 = 0;
-		let jfirst_N80069: bool = true;
+		let jfirst_N80178: bool = true;
 		for (true) {
-			if ((!jfirst_N80069)) {
+			if ((!jfirst_N80178)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N80069 = false;
+			jfirst_N80178 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};

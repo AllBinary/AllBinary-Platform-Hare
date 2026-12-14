@@ -122,7 +122,7 @@ fn AllBinaryGameLayer__m_onChangeEvent_1__pO(this: i64, p_layerManagerEvent: i64
 };
 fn AllBinaryGameLayer__m_paintFirst_1__pO(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics);
+	jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};

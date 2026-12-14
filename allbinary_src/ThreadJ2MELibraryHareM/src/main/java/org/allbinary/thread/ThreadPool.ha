@@ -173,16 +173,16 @@ fn ThreadPool__m_runTaskWithPriority_1__pO(this: i64, p_task: i64) i64 = {
 				return 0;
 			};
 			if (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))))) {
-				jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+				jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task);
 				if ((jexc != 0)) {
 					return 0;
 				};
 			} else {
-				let l_index_d1: i64 = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
+				let l_index_d1: i64 = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable);
 				if ((jexc != 0)) {
 					return 0;
 				};
-				jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index_d1, l_task);
+				jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index_d1, l_task);
 				if ((jexc != 0)) {
 					return 0;
 				};
@@ -205,7 +205,7 @@ fn ThreadPool__m_runTask_1__pO(this: i64, p_task: i64) i64 = {
 			};
 		};
 		if (jt(jb((l_task != 0)))) {
-			jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task);
+			jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task);
 			if ((jexc != 0)) {
 				return 0;
 			};

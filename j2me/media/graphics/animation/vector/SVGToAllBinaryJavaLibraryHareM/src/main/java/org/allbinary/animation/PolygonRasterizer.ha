@@ -56,12 +56,12 @@ fn PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this: i64, p_svgPath: i64, p_p
 	};
 	{
 		let l_i: i64 = 0;
-		let jfirst_N66171: bool = true;
+		let jfirst_N66157: bool = true;
 		for (true) {
-			if ((!jfirst_N66171)) {
+			if ((!jfirst_N66157)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N66171 = false;
+			jfirst_N66157 = false;
 			if ((!jt(jb((l_i < jr_alen(l_pixelBuffer)))))) {
 				break;
 			};
@@ -107,12 +107,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i64, p_polyY
 	let l_maxY: i64 = 0;
 	{
 		let l_i: i64 = 0;
-		let jfirst_N66781: bool = true;
+		let jfirst_N66767: bool = true;
 		for (true) {
-			if ((!jfirst_N66781)) {
+			if ((!jfirst_N66767)) {
 				l_i = ji((l_i + 1));
 			};
-			jfirst_N66781 = false;
+			jfirst_N66767 = false;
 			if ((!jt(jb((l_i < l_numPoints))))) {
 				break;
 			};
@@ -153,24 +153,24 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i64, p_polyY
 	};
 	{
 		let l_scanY: i64 = l_minY;
-		let jfirst_N67299: bool = true;
+		let jfirst_N67285: bool = true;
 		for (true) {
-			if ((!jfirst_N67299)) {
+			if ((!jfirst_N67285)) {
 				l_scanY = ji((l_scanY + 1));
 			};
-			jfirst_N67299 = false;
+			jfirst_N67285 = false;
 			if ((!jt(jb((l_scanY <= l_maxY))))) {
 				break;
 			};
 			let l_intersectCount: i64 = 0;
 			{
 				let l_i_d1: i64 = 0;
-				let jfirst_N67334: bool = true;
+				let jfirst_N67320: bool = true;
 				for (true) {
-					if ((!jfirst_N67334)) {
+					if ((!jfirst_N67320)) {
 						l_i_d1 = ji((l_i_d1 + 1));
 					};
-					jfirst_N67334 = false;
+					jfirst_N67320 = false;
 					if ((!jt(jb((l_i_d1 < l_numPoints))))) {
 						break;
 					};
@@ -201,23 +201,23 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i64, p_polyY
 			};
 			{
 				let l_i_d2: i64 = 0;
-				let jfirst_N67936: bool = true;
+				let jfirst_N67922: bool = true;
 				for (true) {
-					if ((!jfirst_N67936)) {
+					if ((!jfirst_N67922)) {
 						l_i_d2 = ji((l_i_d2 + 1));
 					};
-					jfirst_N67936 = false;
+					jfirst_N67922 = false;
 					if ((!jt(jb((l_i_d2 < ji((l_intersectCount - 1))))))) {
 						break;
 					};
 					{
 						let l_j: i64 = ji((l_i_d2 + 1));
-						let jfirst_N67944: bool = true;
+						let jfirst_N67930: bool = true;
 						for (true) {
-							if ((!jfirst_N67944)) {
+							if ((!jfirst_N67930)) {
 								l_j = ji((l_j + 1));
 							};
-							jfirst_N67944 = false;
+							jfirst_N67930 = false;
 							if ((!jt(jb((l_j < l_intersectCount))))) {
 								break;
 							};
@@ -247,12 +247,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i64, p_polyY
 			};
 			{
 				let l_i_d3: i64 = 0;
-				let jfirst_N68295: bool = true;
+				let jfirst_N68281: bool = true;
 				for (true) {
-					if ((!jfirst_N68295)) {
+					if ((!jfirst_N68281)) {
 						l_i_d3 = ji((l_i_d3 + 2));
 					};
-					jfirst_N68295 = false;
+					jfirst_N68281 = false;
 					if ((!jt(jb((l_i_d3 < l_intersectCount))))) {
 						break;
 					};
@@ -276,12 +276,12 @@ fn PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: i64, p_polyX: i64, p_polyY
 					let l_rowOffset: i64 = ji((l_scanY * l_width));
 					{
 						let l_pixelX: i64 = l_startX;
-						let jfirst_N68580: bool = true;
+						let jfirst_N68566: bool = true;
 						for (true) {
-							if ((!jfirst_N68580)) {
+							if ((!jfirst_N68566)) {
 								l_pixelX = ji((l_pixelX + 1));
 							};
-							jfirst_N68580 = false;
+							jfirst_N68566 = false;
 							if ((!jt(jb((l_pixelX <= l_endX))))) {
 								break;
 							};

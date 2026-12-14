@@ -22,7 +22,7 @@ fn GameScrollMenuPaintable__init_4(this: i64, p_mainDemoStatePaintable: i64, p_o
 		return 0;
 	};
 	GameScrollMenuPaintable__initFields(this);
-	jm_setColor_1__hO(this, l_basicColor);
+	jm_setColor_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -67,11 +67,11 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: i64) i64 =
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+	jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -79,12 +79,12 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: i64) i64 =
 	let l_stringComponent: i64 = 0;
 	{
 		let l_index: i64 = ji((jm_size_0(l_scrollSelectionForm) - 1));
-		let jfirst_N74560: bool = true;
+		let jfirst_N74595: bool = true;
 		for (true) {
-			if ((!jfirst_N74560)) {
+			if ((!jfirst_N74595)) {
 				l_index = ji((l_index - 1));
 			};
-			jfirst_N74560 = false;
+			jfirst_N74595 = false;
 			if ((!jt(jb((l_index >= 0))))) {
 				break;
 			};
@@ -97,7 +97,7 @@ fn GameScrollMenuPaintable__m_setColor_1__pO(this: i64, p_basicColor: i64) i64 =
 				break;
 			};
 			if (jt(jb((l_stringComponent != 0)))) {
-				jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+				jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
 				if ((jexc != 0)) {
 					break;
 				};

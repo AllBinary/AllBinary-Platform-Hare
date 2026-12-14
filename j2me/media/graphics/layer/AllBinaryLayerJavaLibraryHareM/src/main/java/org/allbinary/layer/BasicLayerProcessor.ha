@@ -51,8 +51,8 @@ fn BasicLayerProcessor__new_0() i64 = {
 };
 fn BasicLayerProcessor__m_add_1__pO(this: i64, p_layerInterface: i64) i64 = {
 	let l_layerInterface: i64 = p_layerInterface;
-	if (jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
-		jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+	if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
+		jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
 		if ((jexc != 0)) {
 			return 0;
 		};

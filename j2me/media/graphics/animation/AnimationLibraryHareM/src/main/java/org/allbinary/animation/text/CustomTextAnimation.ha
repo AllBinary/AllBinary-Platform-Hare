@@ -54,7 +54,7 @@ fn CustomTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, 
 	let l_graphics: i64 = p_graphics;
 	let l_x: i64 = p_x;
 	let l_y: i64 = p_y;
-	jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
+	jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -66,11 +66,11 @@ fn CustomTextAnimation__m_paintXY_3__pOII(this: i64, p_graphics: i64, p_x: i64, 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+	TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+	jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -95,7 +95,7 @@ fn CustomTextAnimation__m_setScale_2__pDD(this: i64, p_scaleX: i64, p_scaleY: i6
 fn CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this: i64, p_text: i64, p_textChangeListener: i64) i64 = {
 	let l_text: i64 = p_text;
 	let l_textChangeListener: i64 = p_textChangeListener;
-	TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener);
+	TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener);
 	if ((jexc != 0)) {
 		return 0;
 	};

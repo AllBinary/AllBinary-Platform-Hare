@@ -40,7 +40,7 @@ fn CommonGameInitialization__m_init_3__pOOI(this: i64, p_abeClientInformation: i
 	let l_abeClientInformation: i64 = p_abeClientInformation;
 	let l_commandListener: i64 = p_commandListener;
 	let l_level: i64 = p_level;
-	BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level);
+	BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level);
 	if ((jexc != 0)) {
 		return 0;
 	};

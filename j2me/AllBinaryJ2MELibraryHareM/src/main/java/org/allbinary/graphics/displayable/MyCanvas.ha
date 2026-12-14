@@ -106,16 +106,16 @@ fn MyCanvas__m_getCommandStack_0(this: i64) i64 = {
 };
 fn MyCanvas__m_isCommand_1__pO(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
-	return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command);
+	return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
 };
 fn MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
-	if (jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)))) {
-		jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command);
+	if (jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)))) {
+		jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
 		if ((jexc != 0)) {
 			return 0;
 		};
-		Canvas__m_addCommand_1__hO(this, l_command);
+		Canvas__m_addCommand_1__hO__xCommand(this, l_command);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -124,11 +124,11 @@ fn MyCanvas__m_addCommand_1__pO(this: i64, p_command: i64) i64 = {
 };
 fn MyCanvas__m_removeCommand_1__pO(this: i64, p_command: i64) i64 = {
 	let l_command: i64 = p_command;
-	jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command);
+	jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command);
 	if ((jexc != 0)) {
 		return 0;
 	};
-	Canvas__m_removeCommand_1__hO(this, l_command);
+	Canvas__m_removeCommand_1__hO__xCommand(this, l_command);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -141,16 +141,16 @@ fn MyCanvas__m_removeAllCommands_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = 0;
-		let jfirst_N80596: bool = true;
+		let jfirst_N80708: bool = true;
 		for (true) {
-			if ((!jfirst_N80596)) {
+			if ((!jfirst_N80708)) {
 				l_index = ji((l_index + 1));
 			};
-			jfirst_N80596 = false;
+			jfirst_N80708 = false;
 			if ((!jt(jb((l_index < l_size))))) {
 				break;
 			};
-			Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
+			Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -163,7 +163,7 @@ fn MyCanvas__m_removeAllCommands_0(this: i64) i64 = {
 };
 fn MyCanvas__m_setCommandListener_1__pO(this: i64, p_l: i64) i64 = {
 	let l_l: i64 = p_l;
-	Canvas__m_setCommandListener_1__hO(this, l_l);
+	Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l);
 	if ((jexc != 0)) {
 		return 0;
 	};

@@ -57,7 +57,7 @@ fn AbstractArrayListPool__m_remove_1__pO(this: i64, p_key: i64) i64 = {
 };
 fn AbstractArrayListPool__m_add_1__pO(this: i64, p_cacheableInterface: i64) i64 = {
 	let l_cacheableInterface: i64 = p_cacheableInterface;
-	jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+	jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
 	if ((jexc != 0)) {
 		return 0;
 	};

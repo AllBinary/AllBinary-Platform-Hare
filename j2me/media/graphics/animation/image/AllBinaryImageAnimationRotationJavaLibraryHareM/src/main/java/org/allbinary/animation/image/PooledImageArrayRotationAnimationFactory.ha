@@ -65,7 +65,7 @@ fn PooledImageArrayRotationAnimationFactory__init_7(this: i64, p_image: i64, p_w
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_imageArray: i64 = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
+	let l_imageArray: i64 = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
 	if ((jexc != 0)) {
 		return 0;
 	};

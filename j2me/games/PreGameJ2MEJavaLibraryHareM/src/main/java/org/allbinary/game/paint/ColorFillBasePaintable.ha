@@ -24,7 +24,7 @@ fn ColorFillBasePaintable__init_1(this: i64, p_basicColor: i64) i64 = {
 		return 0;
 	};
 	ColorFillBasePaintable__initFields(this);
-	jm_setBasicColorP_1__hO(this, l_basicColor);
+	jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
 	if ((jexc != 0)) {
 		return 0;
 	};

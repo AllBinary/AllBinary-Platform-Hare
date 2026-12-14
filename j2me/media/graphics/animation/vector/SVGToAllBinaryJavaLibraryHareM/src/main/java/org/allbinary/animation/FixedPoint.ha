@@ -48,11 +48,11 @@ fn FixedPoint__s_getInstance_0() i64 = {
 	FixedPoint__clinit();
 	return FixedPoint__sget_instance();
 };
-fn FixedPoint__m_toFixed_1__pD(this: i64, p_val: i64) i64 = {
+fn FixedPoint__m_toFixed_1__pD__xdouble(this: i64, p_val: i64) i64 = {
 	let l_val: i64 = p_val;
 	return jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))));
 };
-fn FixedPoint__m_toFixed_1__pD(this: i64, p_val: i64) i64 = {
+fn FixedPoint__m_toFixed_1__pD__xfloat(this: i64, p_val: i64) i64 = {
 	let l_val: i64 = p_val;
 	return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))));
 };
