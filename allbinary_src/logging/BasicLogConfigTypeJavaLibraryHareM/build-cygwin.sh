@@ -25,7 +25,8 @@
 #   a timeout, a nonzero exit or System.exit in an initializer fails). The generator's exit status is checked, no retries,
 #   no sed/awk. newt2: a program over 4 MB is checked as a run program (main and what it reaches) plus check parts that
 #   compile every other function (HareProgramGenerator splitProgram, hare_wsl_check.sh); a duplicate function fails.
-# hare and the program run in WSL (wsl.exe -d Ubuntu-26.04, hare_wsl_check.sh); the generator runs here (Windows Java).
+# hare and the program run in WSL (wsl.exe -d Ubuntu-26.04, hare_wsl_check.sh; since the Tier 2 filter fix s1 on the remote PC
+# fudd1 through hare_wsl_remote.sh, HARE_WSL_HOST=local for this computer's WSL); the generator runs here (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -48,6 +49,13 @@ generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/ma
 wsl_check="/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/hare/hare_wsl_check.sh"
 wsl="/cygdrive/c/Windows/System32/wsl.exe"
 distribution="${HARE_WSL_DISTRIBUTION:-Ubuntu-26.04}"
+# Hare Tier 2 filter fix s1 (2026-12-17, Mojo s4 / Hack s1 pattern): WSL runs on the remote Windows PC fudd1. HARE_WSL_HOST
+# (default fudd1) selects the transport of the same WSL call: hare_wsl_remote.sh (HARE_WSL_REMOTE overrides) copies the inputs
+# to C:/allbinary_remote/hare/build/<artifactId> there with scp, runs the call there through ssh + wsl.exe, stops what is
+# left of the module there when it did not pass, and copies harec.log and run.out back, with the remote exit status (a lost
+# connection fails); HARE_WSL_HOST=local runs this computer's wsl.exe as before
+wsl_host="${HARE_WSL_HOST:-fudd1}"
+wsl_remote="$(cygpath -u "${HARE_WSL_REMOTE:-G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/hare/hare_wsl_remote.sh}")"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Hare sources: $source_dir"
@@ -156,8 +164,17 @@ fi
 # The run output the WSL half copies back (emptied first: an old one never counts)
 : > "$object_dir/run.out"
 # A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build
-timeout -k 30 "${HARE_WSL_TIMEOUT:-900}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
-status=$?
+if [ "$wsl_host" = "local" ]; then
+    timeout -k 30 "${HARE_WSL_TIMEOUT:-900}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+else
+    timeout -k 30 "${HARE_WSL_TIMEOUT:-900}" bash "$wsl_remote" "$distribution" "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+    if [ "$status" = "124" ] || [ "$status" = "137" ]; then
+        # The transport itself was timed out or killed: stop what is left of this module on fudd1 (never a pass)
+        HARE_WSL_STOP_ONLY=1 bash "$wsl_remote" "$distribution" "$artifact" >> "$object_dir/wsl.out" 2>&1
+    fi
+fi
 tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0
 if [ "$status" != "0" ]; then
