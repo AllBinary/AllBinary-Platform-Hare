@@ -68,7 +68,7 @@ fn AllBinaryMidlet__init_0(this: i64) i64 = {
 		return 0;
 	};
 	AllBinaryMidlet__initFields(this);
-	jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str("AllBinaryMidlet::AllBinaryMidlet"));
+	jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_CONSTRUCTOR(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str("AllBinaryMidlet::AllBinaryMidlet"));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -94,7 +94,13 @@ fn AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this: i64, p_newDisplay: i6
 		if ((jexc != 0)) {
 			return 0;
 		};
-		jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
+		if (jt(jb((l_title == 0)))) {
+			l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+			if ((jexc != 0)) {
+				return 0;
+			};
+		};
+		jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -124,14 +130,14 @@ fn AllBinaryMidlet__m_isDestroyed_0(this: i64) i64 = {
 	return AllBinaryMidlet__uget_midletDestroyed(this);
 };
 fn AllBinaryMidlet__m_startApp_0(this: i64) i64 = {
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+	ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return 0;
 };
 fn AllBinaryMidlet__m_pauseApp_0(this: i64) i64 = {
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+	ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -146,11 +152,11 @@ fn AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64) i64 = {
 	let l_unconditional: i64 = p_unconditional;
 	let l_METHOD_NAME: i64 = jr_str("AllBinaryMidlet::destroyApp");
 	for (true) {
-		jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME);
+		jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME);
 		if ((jexc != 0)) {
 			break;
 		};
-		PreLogUtil__s_put_3__hSOS(Memory__s_getInfo_0(), this, l_METHOD_NAME);
+		PreLogUtil__s_put_3__hSOS__xString_0_String(Memory__s_getInfo_0(), this, l_METHOD_NAME);
 		if ((jexc != 0)) {
 			break;
 		};
@@ -163,7 +169,7 @@ fn AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64) i64 = {
 	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
 		let l_e: i64 = jexc;
 		jexc = 0;
-		jm_put_4__hSOSU(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e);
+		jm_put_4__hSOSU__xString_0_String_0(AllBinaryMidlet__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e);
 		if ((jexc != 0)) {
 			return 0;
 		};
@@ -175,7 +181,7 @@ fn AllBinaryMidlet__m_destroyApp_1__pZ(this: i64, p_unconditional: i64) i64 = {
 };
 fn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: i64, p_hashtable: i64) i64 = {
 	let l_hashtable: i64 = p_hashtable;
-	jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"));
+	jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -183,14 +189,14 @@ fn AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: i64, p_ha
 	return 0;
 };
 fn AllBinaryMidlet__m_getStartStateHashtable_0(this: i64) i64 = {
-	jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str("getStartStateHashtable"));
+	jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), AllBinaryMidlet__uget_hashtable(this)))), this, jr_str("getStartStateHashtable"));
 	if ((jexc != 0)) {
 		return 0;
 	};
 	return AllBinaryMidlet__uget_hashtable(this);
 };
 fn AllBinaryMidlet__m_getCurrentStateHashtable_0(this: i64) i64 = {
-	jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str("getStateHashtable"));
+	jm_putF_3__hSOS__xString_0_String(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, jr_str("getStateHashtable"));
 	if ((jexc != 0)) {
 		return 0;
 	};

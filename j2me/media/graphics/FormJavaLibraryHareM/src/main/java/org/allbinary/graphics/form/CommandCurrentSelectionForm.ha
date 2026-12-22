@@ -2,12 +2,23 @@
 // jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 // jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 let CommandCurrentSelectionForm__sinit: i64 = 0;
+let CommandCurrentSelectionForm__sv_BUTTON_GAP: i64 = 0;
+fn CommandCurrentSelectionForm__sget_BUTTON_GAP() i64 = {
+	CommandCurrentSelectionForm__clinit();
+	return CommandCurrentSelectionForm__sv_BUTTON_GAP;
+};
+fn CommandCurrentSelectionForm__sset_BUTTON_GAP(v: i64) i64 = {
+	CommandCurrentSelectionForm__clinit();
+	CommandCurrentSelectionForm__sv_BUTTON_GAP = v;
+	return v;
+};
 fn CommandCurrentSelectionForm__clinit() i64 = {
 	if ((CommandCurrentSelectionForm__sinit != 0)) {
 		return 0;
 	};
 	CommandCurrentSelectionForm__sinit = 1;
 	ScrollCurrentSelectionForm__clinit();
+	CommandCurrentSelectionForm__sv_BUTTON_GAP = 3;
 	return 0;
 };
 fn CommandCurrentSelectionForm__initFields(this: i64) i64 = {
@@ -20,6 +31,28 @@ fn CommandCurrentSelectionForm__initFields(this: i64) i64 = {
 		return 0;
 	};
 	return 0;
+};
+fn CommandCurrentSelectionForm__m_centeredLeft_1__pI(this: i64, p_width: i64) i64 = {
+	let l_width: i64 = p_width;
+	return jidiv((ji((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width))), 2);
+};
+fn CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_dx: i64 = p_dx;
+	let l_dy: i64 = p_dy;
+	let l_buttonWidth: i64 = ji((ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))) - CommandCurrentSelectionForm__sget_BUTTON_GAP()));
+	if ((jexc != 0)) {
+		return 0;
+	};
+	return ji((ji((ji((jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(this))) + CommandCurrentSelectionForm__sget_BUTTON_GAP()));
+};
+fn CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: i64, p_index: i64, p_item: i64, p_dx: i64, p_dy: i64) i64 = {
+	let l_index: i64 = p_index;
+	let l_item: i64 = p_item;
+	let l_dx: i64 = p_dx;
+	let l_dy: i64 = p_dy;
+	return jm_centeredLeft_1__hU(this, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))));
 };
 fn CommandCurrentSelectionForm__init_6(this: i64, p_title: i64, p_items: i64, p_border: i64, p_moveForSmallScreen: i64, p_backgroundBasicColor: i64, p_foregroundBasicColor: i64) i64 = {
 	let l_title: i64 = p_title;
@@ -54,7 +87,7 @@ fn CommandCurrentSelectionForm__new_6(p_title: i64, p_items: i64, p_border: i64,
 };
 fn CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this: i64, p_graphics: i64) i64 = {
 	let l_graphics: i64 = p_graphics;
-	jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this));
+	jm_updateAll_2__hOU__xGraphics_0(this, l_graphics, jm_getAllitems_0(this));
 	if ((jexc != 0)) {
 		return 0;
 	};
@@ -71,9 +104,9 @@ fn CommandCurrentSelectionForm__m_initAnimations_0(this: i64) i64 = {
 	};
 	{
 		let l_index: i64 = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-		let jfirst_N78154: bool = true;
+		let jfirst_N78812: bool = true;
 		for (true) {
-			jfirst_N78154 = false;
+			jfirst_N78812 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -88,9 +121,9 @@ fn CommandCurrentSelectionForm__m_initAnimations_0(this: i64) i64 = {
 	};
 	{
 		let l_index_d1: i64 = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-		let jfirst_N78268: bool = true;
+		let jfirst_N78926: bool = true;
 		for (true) {
-			jfirst_N78268 = false;
+			jfirst_N78926 = false;
 			if ((!jt(jb((jr_predec(&l_index_d1) >= 0))))) {
 				break;
 			};
@@ -109,13 +142,13 @@ fn CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: i64, p_item
 	let l_items: i64 = p_items;
 	{
 		let l_index: i64 = jr_alen(l_items);
-		let jfirst_N78407: bool = true;
+		let jfirst_N79065: bool = true;
 		for (true) {
-			jfirst_N78407 = false;
+			jfirst_N79065 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
-			jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index));
+			jm_addAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -143,7 +176,7 @@ fn CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this: i64, p_i
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_adjustedBorder: i64 = 3;
+	let l_adjustedBorder: i64 = CommandCurrentSelectionForm__sget_BUTTON_GAP();
 	let l_offset: i64 = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
 	let l_rectWidth: i64 = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
 	let l_rectHeight: i64 = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
@@ -177,9 +210,9 @@ fn CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this
 	let l_items: i64 = p_items;
 	{
 		let l_index: i64 = jr_alen(l_items);
-		let jfirst_N79592: bool = true;
+		let jfirst_N80262: bool = true;
 		for (true) {
-			jfirst_N79592 = false;
+			jfirst_N80262 = false;
 			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
 				break;
 			};
@@ -187,7 +220,7 @@ fn CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this
 			if ((jexc != 0)) {
 				break;
 			};
-			jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index));
+			jm_updateAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index));
 			if ((jexc != 0)) {
 				break;
 			};
@@ -215,7 +248,7 @@ fn CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this: i64, 
 	if ((jexc != 0)) {
 		return 0;
 	};
-	let l_adjustedBorder: i64 = 3;
+	let l_adjustedBorder: i64 = CommandCurrentSelectionForm__sget_BUTTON_GAP();
 	let l_offset: i64 = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))));
 	let l_rectWidth: i64 = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
 	let l_rectHeight: i64 = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder));
